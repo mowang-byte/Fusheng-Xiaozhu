@@ -451,9 +451,9 @@ func show_title() -> void:
     help_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     extras.add_child(help_btn)
     box.add_child(_button("退出", _quit_game))
-    status_label = _text("WASD 行走 · E 互动 · Esc 暂停\nF1 帮助 · G 成长 · C 农历", 11, INK)
+    status_label = _text("WASD 行走 · E 互动 · Esc 暂停\n不必急着完成一切，慢慢来。", 11, INK)
     box.add_child(status_label)
-    var footer := _text("V1.4  ·  一园一景 · 浮生有味", 10, Color("#f3dfba"))
+    var footer := _text("V1.5  ·  山野归乡 · 一屋四时", 10, Color("#f3dfba"))
     footer.position = Vector2(0, 331)
     footer.size = Vector2(640, 16)
     menu_root.add_child(footer)
@@ -474,12 +474,12 @@ func show_intro()->void:
     var panel := _open_subpage("intro","序 · 归乡")
     if panel==null:return
     var lines := [
-        "春水初涨，你沿着旧石径回到山脚。",
-        "山风吹过屋檐，荒田未耕，炉火未燃。",
-        "你带着几件旧农具和一袋种子，",
-        "从一口井、一畦田和一日三餐重新开始。",
-        "今日先打理院落，饮水、播种，安排休息。",
-        "等有了第一笔收入，再去认识村中邻人。"
+        "远山初青，你沿着旧石径回到故乡。",
+        "门扉吱呀一声，屋檐下积着去年的落叶。",
+        "行囊里只有八文钱、几件旧农具和两颗种子。",
+        "没有人催你赶路，也没有人规定你该成为什么样。",
+        "先在井边喝口水，给自己找一处安身的地方。",
+        "往后这一屋四时，便由你自己慢慢写。"
     ]
     for i in lines.size():
         var line:=_text(lines[i],15,INK)
@@ -502,7 +502,7 @@ func show_pause() -> void:
     var pause_title := _text("小憩", 28, INK)
     pause_title.add_theme_font_override("font",TITLE_FONT)
     box.add_child(pause_title)
-    box.add_child(_text(Game.get_date_text() + "  " + Game.get_time_text() + {"home":"  ·  家园","village":"  ·  村庄","forest":"  ·  林地","yard":"  ·  后院","shop":"  ·  店铺","estate":"  ·  山庄","shrine":"  ·  古渡祠","tea_hills":"  ·  茶山","creek_valley":"  ·  溪谷"}.get(Game.current_map, "") + "  ·  V1.4", 13, INK))
+    box.add_child(_text(Game.get_date_text() + "  " + Game.get_time_text() + {"home":"  ·  家园","village":"  ·  村庄","forest":"  ·  林地","yard":"  ·  后院","shop":"  ·  店铺","estate":"  ·  山庄","shrine":"  ·  古渡祠","tea_hills":"  ·  茶山","creek_valley":"  ·  溪谷"}.get(Game.current_map, "") + "  ·  V1.5", 13, INK))
     box.add_child(_button("继续游戏", close_pause))
     box.add_child(_button("保存进度", func():
         _status("已保存当前进度" if Game.save_game() else "保存失败，请稍后重试")

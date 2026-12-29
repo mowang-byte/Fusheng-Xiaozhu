@@ -1,5 +1,6 @@
 extends CanvasLayer
 ## 宣纸竹简风 HUD：只读取共享 Game 状态，全部交易/物品逻辑由 Game 完成。
+const OPENING_GUIDE=preload("res://scripts/opening_v15.gd")
 const CX := 640
 const CY := 360
 const CREAM := Color("#fff9e9")
@@ -104,6 +105,7 @@ var festival_reason: Label
 var festival_join: Button
 var clock_label: Label
 var coins_label: Label
+var hotbar_strip: Panel
 var slot_buttons: Array[Button] = []
 var slot_counts: Array[Label] = []
 var status_label: Label
@@ -291,6 +293,11 @@ var panel_tex: Texture2D
 var slot_tex: Texture2D
 var selected_tex: Texture2D
 var opening_world: Node
+var opening_panel: Panel
+var opening_title: Label
+var opening_body: Label
+var menus_toggle: Button
+var full_menu_override: bool = false
 var icons: Dictionary = {}
 
 func _ready() -> void:
@@ -310,7 +317,7 @@ func _ready() -> void:
 	Game.day_started.connect(_day_notice)
 	_refresh()
 	if Game.day == 1 and Game.minute == 360 and not bool(Game.progression_status().get("legacy",false)):
-		_on_notice("新居尚待修缮 · G 成长目标 · 先种白菜、采野果和井边饮水")
+		_on_notice("归乡 · 从一口井水开始，慢慢安顿下来。")
 	elif Game.day == 3 and Game.minute == 500 and not Game.first_sale_rewarded:
 		_on_notice("先到成熟菜地 E 收白菜 → 货箱 E 出售；F1 帮助 · M 山河图")
 
@@ -349,7 +356,7 @@ func attach_world(world: Node) -> void:
 	if world.has_signal("request_encounter"):
 		world.connect("request_encounter",open_encounter)
 	if world.has_signal("request_progression"):
-		world.connect("request_progression",open_progression)
+		world.connect("request_progression",_open_from_repair_post)
 	if world.has_signal("request_market"):
 		world.connect("request_market",open_market)
 	if world.has_signal("request_village_shop"):
@@ -358,6 +365,10 @@ func attach_world(world: Node) -> void:
 		world.connect("request_garden",open_garden)
 	if world.has_signal("request_garden_visitor"):
 		world.connect("request_garden_visitor",open_garden_visitor)
+
+func _open_from_repair_post()->void:
+	var guide:=OPENING_GUIDE.choose(Game)
+	open_progression("repair" if str(guide.get("id","")) in ["repair","meal","repair_later"] else "goals")
 
 func has_modal() -> bool:
 	return modal != ""
@@ -753,6 +764,7 @@ func _build_hud() -> void:
 	task_body.autowrap_mode = TextServer.AUTOWRAP_ARBITRARY
 	task_body.add_theme_constant_override("line_spacing",-2)
 	var strip := _panel(root, Rect2(156, 316, 328, 42))
+	hotbar_strip=strip
 	for i in range(8):
 		var b := _button(strip, "", Rect2(4+i*40, 2, 40, 38))
 		b.tooltip_text = str(i+1)
@@ -784,6 +796,22 @@ func _build_hud() -> void:
 	add_child(notice_timer)
 	controls_label = _label(root, "WASD 移动 E 互动 F 喝水 B 背包", Rect2(5,343,150,14), 8, CREAM)
 	controls_label.add_theme_constant_override("outline_size",2)
+	opening_panel=_panel(root,Rect2(210,4,265,52))
+	opening_panel.name="OpeningGuide"
+	opening_title=_label(opening_panel,"",Rect2(9,3,247,20),13,INK)
+	opening_title.add_theme_font_override("font",heading_font)
+	opening_body=_label(opening_panel,"",Rect2(9,23,247,24),10,DIM)
+	opening_body.autowrap_mode=TextServer.AUTOWRAP_WORD_SMART
+	opening_panel.hide()
+	menus_toggle=_button(root,"更多",Rect2(492,328,68,26))
+	menus_toggle.name="OpeningMenusToggle"
+	menus_toggle.add_theme_font_size_override("font_size",11)
+	menus_toggle.tooltip_text="显示完整工具菜单；不改变游戏进度"
+	menus_toggle.pressed.connect(func():
+		full_menu_override=not full_menu_override
+		_refresh())
+	menus_toggle.hide()
+
 
 func _toggle_task() -> void:
 	task_body.visible = not task_body.visible
@@ -849,6 +877,7 @@ func _refresh() -> void:
 		"tea_hills","creek_valley":controls_label.text="WASD · E 采集/发现 · M 山河图"
 		_: controls_label.text = "WASD 移动 E 互动 F 喝水 B 背包"
 	_refresh_progress_hint()
+	_refresh_opening_guide()
 	task_body.text = _next_step_compact()
 	for i in range(slot_buttons.size()):
 		var id: String = Game.hotbar[i]
@@ -907,6 +936,40 @@ func _refresh() -> void:
 	elif modal == "sidequest":
 		_refresh_sidequest()
 
+func _refresh_opening_guide()->void:
+	if not is_instance_valid(opening_panel):return
+	var guide:Dictionary=OPENING_GUIDE.choose(Game)
+	var quiet_home:bool=Game.current_map=="home" and Game.active_game and not bool(Game.progression.get("legacy",false))
+	var simple:bool=quiet_home and not full_menu_override
+	opening_panel.visible=simple
+	menus_toggle.visible=quiet_home
+	menus_toggle.text="简洁指引" if full_menu_override else "更多菜单"
+	# Full mode keeps the existing main HUD unchanged; place toggle above
+	# the route button, not over the hotbar.
+	route_button.visible=not simple
+	menus_toggle.position=Vector2(492,300) if quiet_home and full_menu_override else Vector2(492,328)
+	map_button.visible=not simple
+	social_button.visible=not simple
+	story_button.visible=not simple
+	progress_button.visible=not simple
+	crop_button.visible=not simple and Game.current_map=="home"
+	quest_panel.visible=not simple
+	if simple:
+		opening_title.text="归乡 · "+str(guide.title) if not guide.is_empty() else "小筑日常 · 自在浮生"
+		opening_body.text=str(guide.body) if not guide.is_empty() else "今日可以种田、出门访友，或者悠闲度过。"
+		controls_label.text="WASD 行走 · E 互动"
+	# Hide empty advanced hotbar slots in quiet view. Tools and B always remain.
+	var shown:int=0
+	for i in slot_buttons.size():
+		var item:String=Game.hotbar[i]
+		var visible_slot:bool=not simple or i<4 or i==7 or Game.item_count(item)>0
+		slot_buttons[i].visible=visible_slot
+		if visible_slot:
+			slot_buttons[i].position.x=4+shown*40
+			shown+=1
+	hotbar_strip.size.x=8+shown*40
+	hotbar_strip.position.x=(CX-hotbar_strip.size.x)/2.0
+	# Always retain F1 and all keyboard shortcuts. The guide is presentation only.
 func _on_notice(message: String) -> void:
 	if not is_inside_tree() or not is_instance_valid(notice_label) or not is_instance_valid(notice_timer) or not notice_timer.is_inside_tree():
 		return
@@ -1169,7 +1232,7 @@ func open_sleep() -> void:
 	var state:Dictionary=Game.progression_status()
 	var h:Dictionary=state.get("home_effects",{})
 	var legacy:bool=bool(state.get("legacy",false))
-	var prompt := _story_text(box,"当前住处：%s\n休息至明日清晨，体力至少%d、饱腹%d、水分%d、健康+%d。浇过水的作物成长，并自动保存。" % [str(state.get("home_name","")),100 if legacy else int(h.get("stamina_floor",0)),40 if legacy else int(h.get("hunger_floor",0)),40 if legacy else int(h.get("thirst_floor",0)),10 if legacy else int(h.get("heal",0))], Rect2(15,40,320,83),12)
+	var prompt := _story_text(box,("今夜就让山风守着小屋。\n" if OPENING_GUIDE.active(Game) else "")+"当前住处：%s\n休息至明日清晨，体力至少%d、饱腹%d、水分%d、健康+%d。浇过水的作物成长，并自动保存。" % [str(state.get("home_name","")),100 if legacy else int(h.get("stamina_floor",0)),40 if legacy else int(h.get("hunger_floor",0)),40 if legacy else int(h.get("thirst_floor",0)),10 if legacy else int(h.get("heal",0))], Rect2(15,40,320,83),12)
 	var cancel := _button(box,"再逛一会",Rect2(15,137,150,28))
 	cancel.pressed.connect(close_modal)
 	var yes := _button(box,"安心休息",Rect2(177,137,158,28))
@@ -3135,6 +3198,8 @@ func _refresh_route_map()->void:
 
 # Determine a real next goal from persistent game progress; never change it.
 func _next_step_info()->Dictionary:
+	var opening:Dictionary=OPENING_GUIDE.choose(Game)
+	if not opening.is_empty():return opening
 	var growth:Dictionary=Game.progression_status()
 	if not bool(growth.get("legacy",false)):
 		var survival:Dictionary=_survival_next(growth)

@@ -8,6 +8,8 @@ signal request_travel(map_id: String)
 signal request_npc(npc_id: String)
 signal request_progression
 
+const OPENING_GUIDE:=preload("res://scripts/opening_v15.gd")
+const OPENING_MARKER:=preload("res://scripts/opening_marker_v15.gd")
 const EXPANSION:=preload("res://scripts/world_expansion.gd")
 const TILE := 32
 const SIZE := Vector2i(20, 12)
@@ -60,6 +62,7 @@ var petals: Array[Sprite2D] = []
 var hint: Label
 var field_hint:Label
 var marker: Line2D
+var opening_marker: Node2D
 var night: CanvasModulate
 var direction := "down"
 var cat_follow := 0.0
@@ -83,6 +86,11 @@ func _ready() -> void:
 	_build_expansion()
 	_build_player()
 	_build_feedback()
+	opening_marker=OPENING_MARKER.new()
+	opening_marker.name="OpeningWaymark"
+	opening_marker.z_index=7
+	opening_marker.hide()
+	add_child(opening_marker)
 	night = CanvasModulate.new()
 	add_child(night)
 	Game.field_changed.connect(_refresh_field)
@@ -593,10 +601,34 @@ func _refresh_world() -> void:
 	_refresh_gather_nodes()
 	if stump:
 		stump.modulate=Color(1,1,1,0.3) if Game.stump_chopped else Color.WHITE
+	_update_opening_marker()
 	if night:
 		night.color=preload("res://scripts/world_lighting.gd").ambient(Game.minute if Game.active_game else 540)
 		for glow in lamp_glows:
 			glow.modulate.a=preload("res://scripts/world_lighting.gd").lantern_strength(Game.minute if Game.active_game else 540)
+
+func _update_opening_marker() -> void:
+	if not is_instance_valid(opening_marker):return
+	var guide:Dictionary=OPENING_GUIDE.choose(Game)
+	var target:String=str(guide.get("marker",""))
+	opening_marker.hide()
+	if target.is_empty() or Game.world_frozen:return
+	var pos:=Vector2.ZERO
+	var found:=false
+	if target=="field":
+		var index:int=int(guide.get("field",-1))
+		if index>=0 and index<Game.fields.size():
+			pos=Vector2(_field_cell(index)*TILE)+Vector2(16,16)
+			found=true
+	else:
+		for entry in _interactables:
+			if entry.id==target:
+				pos=entry.pos
+				found=true
+				break
+	if found:
+		opening_marker.position=pos
+		opening_marker.show()
 
 func _on_day(_day: int) -> void:
 	_refresh_world()
@@ -622,12 +654,14 @@ func _physics_process(delta: float) -> void:
 		player.velocity=Vector2.ZERO
 		player_sprite.play("idle_"+direction)
 		marker.hide()
+		if is_instance_valid(opening_marker):opening_marker.hide()
 		hint.hide()
 		field_hint.hide()
 		frozen_before=true
 		return
 	if frozen_before:
 		frozen_before=false
+		_update_opening_marker()
 		# Key from previous UI is processed only after a fresh event.
 	var axis := Input.get_vector("move_left","move_right","move_up","move_down")
 	if axis.length_squared()>0:

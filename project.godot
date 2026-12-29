@@ -1,10 +1,10 @@
-; 《浮生小筑》V1.4
+; 《浮生小筑》V1.5
 config_version=5
 
 [application]
 config/name="浮生小筑"
 config/description="国风像素田园生活 · 一园一景、四季田园与山川人事"
-config/version="1.4.0"
+config/version="1.5.0-dev"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 config/use_custom_user_dir=true
