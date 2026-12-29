@@ -1,0 +1,48 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new survival Main home
+PASS home 1612 total real terrain cells, preserves 240 legacy cells
+PASS home true expanded camera limits
+PASS home spawn camera centered on character
+PASS new survival home has real ruined house sprite
+PASS 06:00 dawn is readable warm light
+PASS actual camera-transformed mouse tills original field
+PASS actual E repair post opens progression modal
+PASS actual stage 1 repair transaction
+PASS visible house stage 1 and new courtyard decorations
+PASS actual stage 2 repair transaction
+PASS visible house stage 2 and new courtyard decorations
+PASS actual stage 3 repair transaction
+PASS visible house stage 3 and new courtyard decorations
+PASS player genuinely walks south beyond old boundary; scrolling centered camera
+PASS player genuinely walks west beyond old boundary
+PASS actual E discovery at reachable blossom vista
+PASS save negative exploration position
+PASS Continue restores negative explored coordinate and discovery
+PASS camera centered after negative coordinate Continue
+PASS new extended river stops real movement
+PASS second actual bridge crosses expanded river
+PASS second bridge walkable in reverse
+PASS actual old E route to village
+PASS village 1612 total real terrain cells, preserves 240 legacy cells
+PASS village true expanded camera limits
+PASS village spawn camera centered on character
+PASS physical southeast village market exploration
+PASS actual E discovers village market
+PASS actual old E route to forest
+PASS forest 1612 total real terrain cells, preserves 240 legacy cells
+PASS forest true expanded camera limits
+PASS forest spawn camera centered on character
+PASS physical forest external trail to northwestern falls
+PASS actual E discovers forest falls
+PASS actual waterfall independent frame animation
+PASS real bag freezes extension animation
+PASS real late night remains blue and dark
+PASS actual extension snowy ground and camera-independent weather
+PASS spring restores extension source exactly
+PASS actual old E route to estate
+PASS actual old E route to forest
+PASS actual old E route to village
+PASS actual old E route to home
+PASS all three discoveries persist after map roundtrip
+V11 WORLD 45/45 passed

@@ -1,3 +1,9 @@
+## V1.5.0-dev — 山野归乡
+- Added: read-only contextual opening guide and diegetic waypoint; quiet home HUD with compact available tool slots; optional full menu.
+- Refined: return-home intro, first sleep copy, repair sign route and early crop/water/food/sale guidance.
+- Added: Godot Web export preset, static artifact rebuild/verification, opening regression and screenshots.
+- Preserved: all V1.4 systems, schema13, legacy rules and unlocked controls.
+
 # 变更记录
 ## 0.1.0 — 2026-12-28
 ### 新增

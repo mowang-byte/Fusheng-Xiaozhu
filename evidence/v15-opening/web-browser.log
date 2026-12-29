@@ -1,0 +1,8 @@
+BROWSER log Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+BROWSER log OpenGL API OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium)) - Compatibility - Using Device: WebKit - WebKit WebGL
+BROWSER log Build configuration: Emscripten 6.0.12, single-threaded, no GDExtension support.
+BROWSER warning [.WebGL-0x1c14050cb200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+BROWSER warning [.WebGL-0x1c14050cb200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+BROWSER warning [.WebGL-0x1c14050cb200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+BROWSER warning [.WebGL-0x1c14050cb200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+Web requests verified: [["index.html",200],["index.png",200],["chunk-loader.js",200],["index.js",200],["chunks/index.wasm.00.bin",200],["chunks/v15-index.pck.00.bin",200],["chunks/index.wasm.01.bin",200],["chunks/v15-index.pck.01.bin",200],["chunks/index.wasm.02.bin",200],["chunks/v15-index.pck.02.bin",200],["chunks/v15-index.pck.03.bin",200],["chunks/v15-index.pck.04.bin",200],["chunks/v15-index.pck.05.bin",200],["index.audio.position.worklet.js",200],["index.audio.worklet.js",200]]

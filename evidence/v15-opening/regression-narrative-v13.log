@@ -1,0 +1,150 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS true new game resource scarcity
+PASS all eight narrative lines and seven routine residents
+PASS quest resident and concrete stages lin_shared_tea
+PASS valid step action hear
+PASS valid discovery hear
+PASS valid step action find
+PASS valid discovery find
+PASS real cost wild_tea
+PASS valid step action share
+PASS valid discovery share
+PASS real cost wild_tea_brew
+PASS real reward tea_seed
+PASS real cost wild_tea
+PASS real reward radish_seed
+PASS quest resident and concrete stages lu_bridge_knots
+PASS valid step action inspect
+PASS valid discovery inspect
+PASS valid step action reed
+PASS valid discovery reed
+PASS real cost river_reed
+PASS real cost wood
+PASS valid step action design
+PASS valid discovery design
+PASS real cost reed_basket
+PASS real reward rope
+PASS real reward plank
+PASS real cost stone
+PASS real reward plank
+PASS quest resident and concrete stages yue_herb_atlas
+PASS valid step action observe
+PASS valid discovery observe
+PASS real cost river_reed
+PASS valid step action choice
+PASS valid discovery choice
+PASS real cost mountain_medicine
+PASS real reward herbal_wrap
+PASS real reward tea_seed
+PASS real cost fiber
+PASS real reward herbal_wrap
+PASS real reward radish_seed
+PASS quest resident and concrete stages tea_first_cup
+PASS valid step action meet
+PASS valid discovery meet
+PASS valid step action sample
+PASS valid discovery sample
+PASS real cost wild_tea
+PASS valid step action taste
+PASS valid discovery taste
+PASS real cost wild_tea_brew
+PASS real reward tea_seed
+PASS real reward herb
+PASS real cost wild_tea
+PASS real reward tea_seed
+PASS real reward fiber
+PASS quest resident and concrete stages tea_winter_gift
+PASS valid step action prepare
+PASS valid discovery prepare
+PASS real cost tea_packet
+PASS valid step action pack
+PASS valid discovery pack
+PASS real cost reed_basket
+PASS real reward tea_seed
+PASS real reward wild_tea_brew
+PASS real cost tea_packet
+PASS real reward tea_seed
+PASS real reward bun
+PASS quest resident and concrete stages boat_ferry_rope
+PASS valid step action visit
+PASS valid discovery visit
+PASS valid step action material
+PASS valid discovery material
+PASS real cost river_reed
+PASS real cost fiber
+PASS valid step action keep
+PASS valid discovery keep
+PASS real cost reed_basket
+PASS real reward fish
+PASS real reward rope
+PASS real cost wood
+PASS real reward fish
+PASS real reward plank
+PASS quest resident and concrete stages boat_listen_water
+PASS valid step action fish
+PASS valid discovery fish
+PASS real reward firewood
+PASS valid step action meal
+PASS valid discovery meal
+PASS real cost grilled_fish
+PASS real reward lotus_seed
+PASS real reward bun
+PASS real cost fish
+PASS real reward lotus_seed
+PASS real reward firewood
+PASS quest resident and concrete stages herbalist_slow_pace
+PASS valid step action meet
+PASS valid discovery meet
+PASS valid step action look
+PASS valid discovery look
+PASS real cost mountain_medicine
+PASS valid step action lesson
+PASS valid discovery lesson
+PASS real cost mountain_tonic
+PASS real reward herbal_wrap
+PASS real reward tea_seed
+PASS real cost herb
+PASS real reward mountain_tonic
+PASS real reward herbal_wrap
+PASS wrong map prevents narrative/gather/discover mutation
+PASS real first-day gardening
+PASS connected home-village-tea mountain path
+PASS 茶师 actual location guide
+PASS first conversation advances original narrative
+PASS second step gated by actual landscape/harvest
+PASS actual first tea mountain discovery and harvest
+PASS daily gathering and one-time discovery limits
+PASS first tea material debit exactly one
+PASS the real pavilion supplies one leaf
+PASS unowned alternate branch not accepted
+PASS real final choice consumes both leaves, grants usable seeds
+PASS all original steps and branch persist
+PASS mutually exclusive branch and reward replay blocked
+PASS real second region travel from tea village through forest
+PASS two creek landmarks
+PASS two actual creek resource actions
+PASS boatman narrative starts after seeing ferry
+PASS boatman second stage uses harvested reeds / fiber
+PASS second full narrative choice using home wood
+PASS herbalist distinguishes and consumes actual herbs
+PASS third complete quest awards a real medicine
+PASS return from creek without unrelated unlocks
+PASS real home craft from gathered creek materials
+PASS return to trade with new product
+PASS new exploration/crafting feeds market
+PASS full round trip
+PASS real overnight reset
+PASS revisit mountain next morning
+PASS repeatable node resets once on new day
+PASS new trail supplies actual bamboo fiber
+PASS return with two-region field observations
+PASS field notebook reserves the final reed sample
+PASS distinct cross-region notebook consumes the actual herb sample
+PASS return from second harvest
+PASS new wild tea craft from actual materials
+PASS new tea drink has recovery effect
+PASS none of four new stories forces main/business/estate
+PASS native saved narrative/choices/resources/crop/relations exact reload
+NARRATIVE_METRICS day=2 money=55 discoveries=["tea_view", "tea_pavilion", "creek_bridge", "creek_ferry"] quests={ "boat_ferry_rope": { "history": [{ "choice_id": "", "day": 1, "step_id": "visit" }, { "choice_id": "", "day": 1, "step_id": "material" }, { "choice_id": "wood", "day": 1, "step_id": "keep" }], "step": 3 }, "boat_listen_water": { "history": [], "step": 0 }, "herbalist_slow_pace": { "history": [{ "choice_id": "", "day": 1, "step_id": "meet" }, { "choice_id": "", "day": 1, "step_id": "look" }, { "choice_id": "care", "day": 1, "step_id": "lesson" }], "step": 3 }, "lin_shared_tea": { "history": [], "step": 0 }, "lu_bridge_knots": { "history": [], "step": 0 }, "tea_first_cup": { "history": [{ "choice_id": "", "day": 1, "step_id": "meet" }, { "choice_id": "", "day": 1, "step_id": "sample" }, { "choice_id": "fresh", "day": 1, "step_id": "taste" }], "step": 3 }, "tea_winter_gift": { "history": [], "step": 0 }, "yue_herb_atlas": { "history": [{ "choice_id": "", "day": 2, "step_id": "observe" }, { "choice_id": "medicine", "day": 2, "step_id": "choice" }], "step": 2 } } relations={ "lin": 0, "lu": 0, "yue": 6, "tea_master": 9, "boatman": 9, "herbalist": 9 }
+V13_NARRATIVE 146/146

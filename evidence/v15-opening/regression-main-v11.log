@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS fresh title only shows preview
+PASS actual title settings
+PASS new independent ambient default
+PASS actual ambient slider and mute
+PASS ambient independent saved preferences
+PASS settings Esc no game save created
+PASS new game opens non-mutating intro
+PASS intro has not written save
+PASS Esc cancels intro
+PASS skip enters game
+PASS real user start starts survival
+PASS new start no stale UI
+PASS actual started game creates save
+PASS return title
+PASS existing save overwrite confirmation
+PASS confirmed intro still preserves save bytes
+PASS intro cancel preserves old save
+PASS continue opens new schema survival without intro
+PASS continue does not rewrite save
+PASS affirmative intro enters survival
+PASS explicit legacy fixture works only test API
+PASS village actual route
+PASS forest estate shrine route season
+PASS shop remains indoor
+PASS yard return route
+V1.1 MAIN MENU 25/25

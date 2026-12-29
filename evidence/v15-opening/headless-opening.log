@@ -1,0 +1,32 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title enters atmospheric intro without auto-start
+PASS actual intro enters game
+PASS real sparse start unchanged
+PASS one goal and simplified compact hotbar
+PASS real well waypoint
+PASS full menu accessible at any time
+PASS genuine movement toward well
+PASS real F drinks then advances goal automatically
+PASS actual E gathers berries
+PASS actual B opens bag
+PASS real consume changes next guide
+PASS two real seed clicks, next missing water
+PASS world E fills watering can
+PASS real waterings lead to roof materials
+PASS real wood collection
+PASS stone and first day rest cue
+PASS actual sleep interaction
+PASS real next day seedlings
+PASS next morning material permits repair without goal claim
+PASS E repair post opens right tab, no menu chase
+PASS repair real materials consumed
+PASS second sleep matures cabbage
+PASS E harvest real cabbage
+PASS actual E trade
+PASS actual first sale
+PASS guide naturally ends after shelter and first sale without dumping menus
+PASS ordinary save succeeds
+PASS same schema unchanged by guide
+PASS legacy start stays full normal HUD
+V15 OPENING 29/29

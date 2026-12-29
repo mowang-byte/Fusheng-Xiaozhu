@@ -1,0 +1,45 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title exposes new game
+PASS new game optional prologue
+PASS true survival start no rich fixture
+PASS optional compact progression hint
+PASS next goal actual drinking
+PASS G opens current three actionable goals
+PASS initial water objective unavailable
+PASS all 30 goals paginated three per page
+PASS second page actual click
+PASS actual wheel scroll changes objective page
+PASS track grouping actual button
+PASS repair day lock and materials visible
+PASS emergency food threshold
+PASS all three genuine unlock gates
+PASS inventory input cannot replace frozen progression
+PASS Esc restores gameplay
+PASS true well F drinking
+PASS water achievement actual claim enabled
+PASS water reward actual once
+PASS duplicate claim refused
+PASS actual resource gathering via E
+PASS new bag capacity feedback
+PASS actual food consumption goal
+PASS real two seed plant objective through tool mouse
+PASS real E fill can
+PASS real watering with mouse
+PASS actual door sleep UI
+PASS real sleep advances day2
+PASS real repair post E
+PASS gathered resources + day2 enables repair
+PASS actual repair deducts and raises house level
+PASS next repair stays locked by day
+PASS actual game-clock hunger enables emergency meal
+PASS emergency meal actual and once/day
+PASS help uses live progression
+PASS all modal lifecycle unfreezes
+PASS real E yard route
+PASS locked build menu displays real day gate
+PASS real E shop route
+PASS locked shop displays actual day gate
+PASS real E estate route
+PASS locked estate displays actual day gate
+HUD_V11 passes=42 failures=0
