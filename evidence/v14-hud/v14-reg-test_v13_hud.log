@@ -1,0 +1,48 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS normal new title survival entry
+PASS L seven scheduled residents
+PASS actual residents page 2
+PASS new tea resident relation and real location
+PASS Esc returns same resident page
+PASS eight real sidequests in notebook
+PASS global notebook read-only, cannot cross-location advance
+PASS M nine maps eight true routes
+PASS new tea route and actual resources
+PASS actual E village
+PASS actual moving Lin E personality and schedule
+PASS actual NPC sidequest step1 eligible
+PASS step1 committed; next discovery requirement blocks
+PASS Esc actual sidequest returns NPC
+PASS permanent village merchant E independent of moving Lin
+PASS permanent shop Esc returns world not NPC
+PASS real north road E enters tea hills
+PASS new map HUD hint
+PASS actual scenic discovery
+PASS actual E wild tea collection
+PASS same day repeat gather rejected
+PASS actual new tea master E
+PASS tea master actual sidequest interaction
+PASS tea hills actual return E
+PASS tea discovery and gathered inventory make step2 ready
+PASS step2 actual consumes and pays
+PASS branch selection required
+PASS branch select alone no debit/reward
+PASS complete actual natural sidequest selected durable branch
+PASS completed choice visible no duplicate reward
+PASS notebook records completed sidequest
+PASS read-only durable choice recap
+PASS actual game clock changes resident routine
+PASS L schedule reads live core routine
+PASS village E forest
+PASS forest E creek valley
+PASS actual creek reed gather
+PASS actual creek bridge discovery
+PASS new boatman actual E
+PASS upgrades actual home/day location locks
+PASS creek actual return E
+PASS valid materials/day unlock actual upgrades
+PASS actual tool investment deducts real balance
+PASS reservoir actual capacity propagates hotbar
+PASS all new panels Esc unfreezes
+HUD_V13 passes=45 failures=0

@@ -1,0 +1,414 @@
+{
+  "hoe": {
+    "name": "锄头",
+    "description": "开垦荒地，每次耗体力2",
+    "stack": 1,
+    "kind": "tool"
+  },
+  "axe": {
+    "name": "斧头",
+    "description": "砍院边枯木，每次耗体力5",
+    "stack": 1,
+    "kind": "tool"
+  },
+  "watering_can": {
+    "name": "水壶",
+    "description": "井边装水，给作物浇水",
+    "stack": 1,
+    "kind": "tool"
+  },
+  "cabbage_seed": {
+    "name": "白菜种子",
+    "description": "播种在空耕地，每天浇水才能成长",
+    "stack": 99,
+    "buy": 4,
+    "kind": "seed"
+  },
+  "wood": {
+    "name": "木材",
+    "description": "从枯木砍取，也可出售",
+    "stack": 99,
+    "sell": 3,
+    "kind": "material"
+  },
+  "fish": {
+    "name": "鱼",
+    "description": "鲜鱼，可于灶台烹饪；不能生吃",
+    "stack": 99,
+    "kind": "food"
+  },
+  "bun": {
+    "name": "包子",
+    "description": "恢复饱腹25、体力10",
+    "stack": 99,
+    "kind": "food",
+    "effects": {
+      "hunger": 25,
+      "stamina": 10
+    }
+  },
+  "cabbage": {
+    "name": "白菜",
+    "description": "成熟作物，可售出12文",
+    "stack": 99,
+    "sell": 12,
+    "kind": "crop"
+  },
+  "bag": {
+    "name": "背包",
+    "description": "查看24格背包",
+    "kind": "action"
+  },
+  "herb": {
+    "name": "草药",
+    "description": "配置草药包或烹饪菜汤",
+    "stack": 99,
+    "kind": "material"
+  },
+  "fiber": {
+    "name": "竹纤维",
+    "description": "编织草绳或配置草药包",
+    "stack": 99,
+    "kind": "material"
+  },
+  "berry": {
+    "name": "野莓",
+    "description": "直接食用：饱腹+10，水分+5",
+    "stack": 99,
+    "kind": "food",
+    "effects": {
+      "hunger": 10,
+      "thirst": 5
+    }
+  },
+  "stone": {
+    "name": "石材",
+    "description": "院中拾取的石材，后续可用于建造",
+    "stack": 99,
+    "kind": "material"
+  },
+  "firewood": {
+    "name": "柴火",
+    "description": "灶台烹饪用燃料",
+    "stack": 99,
+    "kind": "material"
+  },
+  "rope": {
+    "name": "草绳",
+    "description": "制作钓竿用",
+    "stack": 99,
+    "kind": "material"
+  },
+  "fishing_rod": {
+    "name": "钓竿",
+    "description": "在河边钓点按E每日钓一条鱼",
+    "stack": 1,
+    "kind": "tool"
+  },
+  "herbal_wrap": {
+    "name": "草药包",
+    "description": "使用恢复健康25",
+    "stack": 99,
+    "kind": "medicine",
+    "effects": {
+      "health": 25
+    }
+  },
+  "grilled_fish": {
+    "name": "烤鱼",
+    "description": "食用恢复饱腹40、体力15",
+    "stack": 99,
+    "kind": "food",
+    "effects": {
+      "hunger": 40,
+      "stamina": 15
+    }
+  },
+  "veggie_soup": {
+    "name": "菜汤",
+    "description": "食用恢复饱腹30、水分30",
+    "stack": 99,
+    "kind": "food",
+    "effects": {
+      "hunger": 30,
+      "thirst": 30
+    }
+  },
+  "berry_dish": {
+    "name": "烤野莓",
+    "description": "食用恢复饱腹20、体力5",
+    "stack": 99,
+    "kind": "food",
+    "effects": {
+      "hunger": 20,
+      "stamina": 5
+    }
+  },
+  "wooden_blade": {
+    "name": "木剑",
+    "description": "装备后攻击提高8点",
+    "stack": 1,
+    "kind": "tool",
+    "equip_slot": "weapon",
+    "attack_bonus": 8
+  },
+  "woven_vest": {
+    "name": "护衣",
+    "description": "装备后防护提高3点",
+    "stack": 1,
+    "kind": "tool",
+    "equip_slot": "armor",
+    "armor_bonus": 3
+  },
+  "wild_hide": {
+    "name": "野皮",
+    "description": "林地掉落，可用于制作护衣",
+    "stack": 99,
+    "kind": "material"
+  },
+  "spirit_herb": {
+    "name": "灵草",
+    "description": "使用恢复健康15点",
+    "stack": 99,
+    "kind": "medicine",
+    "effects": {
+      "health": 15
+    }
+  },
+  "chick": {
+    "name": "雏鸡",
+    "description": "放入后院鸡舍，喂谷料后长成成鸡",
+    "stack": 99,
+    "kind": "animal"
+  },
+  "feed": {
+    "name": "谷料",
+    "description": "鸡舍每只鸡每天消耗一份",
+    "stack": 99,
+    "kind": "material"
+  },
+  "egg": {
+    "name": "鸡蛋",
+    "description": "成年鸡喂养后次日产出，可在林婶商铺销售",
+    "stack": 99,
+    "kind": "material"
+  },
+  "plank": {
+    "name": "木板",
+    "description": "经营工坊订单加工，可上架售卖。",
+    "stack": 99,
+    "kind": "material"
+  },
+  "dried_herb": {
+    "name": "干草药",
+    "description": "经营工坊加工成品，可上架售卖。",
+    "stack": 99,
+    "kind": "material"
+  },
+  "egg_basket": {
+    "name": "鸡蛋篮",
+    "description": "经营工坊制作的小篮鸡蛋，可上架售卖。",
+    "stack": 99,
+    "kind": "material"
+  },
+  "radish_seed": {
+    "name": "萝卜种子",
+    "description": "春秋快速收成，可生食或腌渍。",
+    "stack": 99,
+    "buy": 3,
+    "kind": "seed"
+  },
+  "radish": {
+    "name": "白萝卜",
+    "description": "春秋快速收成，可生食或腌渍。",
+    "stack": 99,
+    "sell": 9,
+    "kind": "crop",
+    "effects": {
+      "hunger": 8,
+      "thirst": 5
+    }
+  },
+  "rice_seed": {
+    "name": "稻种",
+    "description": "夏季水田作物，每日需两份水，稻米可磨粉。",
+    "stack": 99,
+    "buy": 7,
+    "kind": "seed"
+  },
+  "rice": {
+    "name": "稻米",
+    "description": "夏季水田作物，每日需两份水，稻米可磨粉。",
+    "stack": 99,
+    "sell": 12,
+    "kind": "crop"
+  },
+  "lotus_seed": {
+    "name": "藕种",
+    "description": "夏秋莲藕，适合熬汤，亦可生食。",
+    "stack": 99,
+    "buy": 6,
+    "kind": "seed"
+  },
+  "lotus_root": {
+    "name": "莲藕",
+    "description": "夏秋莲藕，适合熬汤，亦可生食。",
+    "stack": 99,
+    "sell": 14,
+    "kind": "crop",
+    "effects": {
+      "hunger": 12,
+      "thirst": 5
+    }
+  },
+  "sweet_potato_seed": {
+    "name": "红薯苗",
+    "description": "秋季耐储作物，多产，可烤制。",
+    "stack": 99,
+    "buy": 5,
+    "kind": "seed"
+  },
+  "sweet_potato": {
+    "name": "红薯",
+    "description": "秋季耐储作物，多产，可烤制。",
+    "stack": 99,
+    "sell": 10,
+    "kind": "crop",
+    "effects": {
+      "hunger": 10
+    }
+  },
+  "tea_seed": {
+    "name": "茶籽",
+    "description": "四季茶树，采茶后重新播种，可制茶包。",
+    "stack": 99,
+    "buy": 6,
+    "kind": "seed"
+  },
+  "tea_leaf": {
+    "name": "茶叶",
+    "description": "四季茶树，采茶后重新播种，可制茶包。",
+    "stack": 99,
+    "sell": 13,
+    "kind": "crop"
+  },
+  "rice_flour": {
+    "name": "米粉",
+    "description": "稻米磨成粉，后续制作米糕。",
+    "stack": 99,
+    "sell": 16,
+    "kind": "material"
+  },
+  "rice_cake": {
+    "name": "桂香米糕",
+    "description": "米粉与柴火蒸制，饱腹38。",
+    "stack": 99,
+    "sell": 24,
+    "kind": "food",
+    "effects": {
+      "hunger": 38,
+      "stamina": 8
+    }
+  },
+  "pickled_radish": {
+    "name": "腌萝卜",
+    "description": "萝卜与草药腌制，饱腹24。",
+    "stack": 99,
+    "sell": 22,
+    "kind": "food",
+    "effects": {
+      "hunger": 24
+    }
+  },
+  "lotus_soup": {
+    "name": "莲藕羹",
+    "description": "莲藕、草药与柴火慢熬，补饱腹水分。",
+    "stack": 99,
+    "sell": 30,
+    "kind": "food",
+    "effects": {
+      "hunger": 36,
+      "thirst": 25,
+      "health": 5
+    }
+  },
+  "roasted_sweet_potato": {
+    "name": "烤红薯",
+    "description": "红薯烤熟，饱腹35。",
+    "stack": 99,
+    "sell": 18,
+    "kind": "food",
+    "effects": {
+      "hunger": 35,
+      "stamina": 5
+    }
+  },
+  "tea_packet": {
+    "name": "青茶包",
+    "description": "两份茶叶加工成茶包，可冲泡。",
+    "stack": 99,
+    "sell": 29,
+    "kind": "material"
+  },
+  "tea_drink": {
+    "name": "清茶",
+    "description": "茶包和柴火冲泡，解渴45。",
+    "stack": 99,
+    "sell": 38,
+    "kind": "food",
+    "effects": {
+      "thirst": 45,
+      "stamina": 8
+    }
+  },
+  "wild_tea": {
+    "name": "野茶叶",
+    "description": "茶山每日采集，可泡茶饮。",
+    "stack": 99,
+    "kind": "material",
+    "sell": 5
+  },
+  "river_reed": {
+    "name": "溪苇",
+    "description": "溪谷每日采集，可编织苇篮。",
+    "stack": 99,
+    "kind": "material",
+    "sell": 4
+  },
+  "mountain_medicine": {
+    "name": "山药草",
+    "description": "溪谷山野珍草，可制山草药汤。",
+    "stack": 99,
+    "kind": "material",
+    "sell": 7
+  },
+  "wild_tea_brew": {
+    "name": "野茶饮",
+    "description": "山间野茶与柴火煮制，恢复水分35、体力10。",
+    "stack": 99,
+    "kind": "food",
+    "sell": 12,
+    "effects": {
+      "thirst": 35,
+      "stamina": 10
+    }
+  },
+  "reed_basket": {
+    "name": "苇编篮",
+    "description": "溪苇与竹纤维编织，可用于交易或赠物。",
+    "stack": 99,
+    "kind": "material",
+    "sell": 16
+  },
+  "mountain_tonic": {
+    "name": "山草药汤",
+    "description": "药草与草药调制，健康恢复30、水分5。",
+    "stack": 99,
+    "kind": "medicine",
+    "sell": 19,
+    "effects": {
+      "health": 30,
+      "thirst": 5
+    }
+  }
+}

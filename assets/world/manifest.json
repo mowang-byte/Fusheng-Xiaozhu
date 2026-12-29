@@ -1,0 +1,439 @@
+{
+  "origin": "Original procedural pixel artwork generated for Fusheng; no reference image reused or sampled.",
+  "tile_size": 32,
+  "anchor_convention": "pixel bottom-center unless top-left specified",
+  "sprites": {
+    "grass_0": {
+      "file": "grass_0.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "grass_1": {
+      "file": "grass_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "grass_2": {
+      "file": "grass_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "grass_3": {
+      "file": "grass_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_0": {
+      "file": "path_0.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_1": {
+      "file": "path_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_2": {
+      "file": "path_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_3": {
+      "file": "path_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_edge_n": {
+      "file": "path_edge_n.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_edge_e": {
+      "file": "path_edge_e.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_edge_s": {
+      "file": "path_edge_s.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "path_edge_w": {
+      "file": "path_edge_w.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "water_0": {
+      "file": "water_0.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "water_1": {
+      "file": "water_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "water_2": {
+      "file": "water_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "water_3": {
+      "file": "water_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "bank_left": {
+      "file": "bank_left.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "bank_right": {
+      "file": "bank_right.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "rough_soil": {
+      "file": "rough_soil.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "soil_dry": {
+      "file": "soil_dry.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "soil_wet": {
+      "file": "soil_wet.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "cabbage": {
+      "file": "cabbage.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "sapling": {
+      "file": "sapling.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "seed": {
+      "file": "seed.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "flowers": {
+      "file": "flowers.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "rock": {
+      "file": "rock.png",
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -14,
+        -8,
+        28,
+        8
+      ]
+    },
+    "peach_tree": {
+      "file": "peach_tree.png",
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -12,
+        -17,
+        24,
+        14
+      ]
+    },
+    "bamboo": {
+      "file": "bamboo.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -28,
+        -13,
+        56,
+        12
+      ]
+    },
+    "well": {
+      "file": "well.png",
+      "size": [
+        64,
+        72
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -27,
+        -31,
+        54,
+        28
+      ]
+    },
+    "bridge": {
+      "file": "bridge.png",
+      "size": [
+        128,
+        64
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "crate": {
+      "file": "crate.png",
+      "size": [
+        40,
+        40
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -16,
+        -17,
+        32,
+        17
+      ]
+    },
+    "barrel": {
+      "file": "barrel.png",
+      "size": [
+        32,
+        40
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -12,
+        -14,
+        24,
+        14
+      ]
+    },
+    "jar": {
+      "file": "jar.png",
+      "size": [
+        32,
+        40
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -11,
+        -15,
+        22,
+        15
+      ]
+    },
+    "deadwood": {
+      "file": "deadwood.png",
+      "size": [
+        60,
+        40
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -24,
+        -10,
+        48,
+        10
+      ]
+    },
+    "fence_h": {
+      "file": "fence_h.png",
+      "size": [
+        64,
+        28
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "fence_v": {
+      "file": "fence_v.png",
+      "size": [
+        24,
+        64
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "lantern": {
+      "file": "lantern.png",
+      "size": [
+        20,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "house": {
+      "file": "house.png",
+      "size": [
+        192,
+        160
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": [
+        -82,
+        -42,
+        164,
+        36
+      ]
+    },
+    "stool": {
+      "file": "stool.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "shelf": {
+      "file": "shelf.png",
+      "size": [
+        40,
+        56
+      ],
+      "anchor": "bottom-center",
+      "collision_hint": null
+    },
+    "lantern_glow": {
+      "file": "lantern_glow.png",
+      "size": [
+        48,
+        48
+      ],
+      "anchor": "center",
+      "collision_hint": null
+    },
+    "petals": {
+      "file": "petals.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    },
+    "stepping_stones": {
+      "file": "stepping_stones.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "collision_hint": null
+    }
+  }
+}

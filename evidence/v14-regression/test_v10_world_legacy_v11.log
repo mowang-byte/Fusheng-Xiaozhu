@@ -1,0 +1,70 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new Main spring original
+PASS home widespread frost via independent authored grass
+ATLAS home pixel_count=1374040 sampled_grass=9774 changed_grass=9774 changed_other=0 old_size=(640, 416) winter_size=(640, 416)
+PASS home every sampled non-grass pixel unchanged, all grass replaced
+PASS home spring restores exact atlas and original trees
+PASS home winter reapplies cached atlas
+PASS actual winter snowflake and visible drifts
+PASS moving snowflakes
+PASS real B bag freezes particles
+PASS Esc resumes weather
+PASS winter home water physically blocks
+PASS actual E route to village
+PASS previous world/season/overlay released: village
+PASS village widespread frost via independent authored grass
+ATLAS village pixel_count=1438718 sampled_grass=12096 changed_grass=12096 changed_other=0 old_size=(640, 384) winter_size=(640, 384)
+PASS village every sampled non-grass pixel unchanged, all grass replaced
+PASS village spring restores exact atlas and original trees
+PASS village winter reapplies cached atlas
+PASS actual E route to shop
+PASS previous world/season/overlay released: shop
+PASS shop indoor never frost or precipitation
+PASS actual E route to village
+PASS previous world/season/overlay released: village
+PASS actual E route to forest
+PASS previous world/season/overlay released: forest
+PASS forest widespread frost via independent authored grass
+ATLAS forest pixel_count=1308736 sampled_grass=10300 changed_grass=10300 changed_other=0 old_size=(640, 384) winter_size=(640, 384)
+PASS forest every sampled non-grass pixel unchanged, all grass replaced
+PASS forest spring restores exact atlas and original trees
+PASS forest winter reapplies cached atlas
+PASS actual E route to estate
+PASS previous world/season/overlay released: estate
+PASS estate widespread frost via independent authored grass
+ATLAS estate pixel_count=173467 sampled_grass=10835 changed_grass=10835 changed_other=0 old_size=(640, 384) winter_size=(640, 384)
+PASS estate every sampled non-grass pixel unchanged, all grass replaced
+PASS estate spring restores exact atlas and original trees
+PASS estate winter reapplies cached atlas
+PASS actual E route to shrine
+PASS previous world/season/overlay released: shrine
+PASS shrine widespread frost via independent authored grass
+ATLAS shrine pixel_count=182674 sampled_grass=11364 changed_grass=11364 changed_other=0 old_size=(640, 384) winter_size=(640, 384)
+PASS shrine every sampled non-grass pixel unchanged, all grass replaced
+PASS shrine spring restores exact atlas and original trees
+PASS shrine winter reapplies cached atlas
+PASS winter shrine creek remains impassable
+PASS winter shrine bridge remains passable
+PASS actual E route to estate
+PASS previous world/season/overlay released: estate
+PASS actual E route to forest
+PASS previous world/season/overlay released: forest
+PASS actual E route to village
+PASS previous world/season/overlay released: village
+PASS actual E route to home
+PASS previous world/season/overlay released: home
+PASS actual E route to yard
+PASS previous world/season/overlay released: yard
+PASS yard widespread frost via independent authored grass
+ATLAS yard pixel_count=206848 sampled_grass=12928 changed_grass=12928 changed_other=0 old_size=(640, 384) winter_size=(640, 384)
+PASS yard every sampled non-grass pixel unchanged, all grass replaced
+PASS yard spring restores exact atlas and original trees
+PASS yard winter reapplies cached atlas
+PASS actual E route to home
+PASS previous world/season/overlay released: home
+PASS winter save for title and Continue
+PASS title frees all runtime season/world nodes
+PASS Continue restores real saved winter atlas
+PASS final spring restore exact source
+V10 WORLD 61/61 passed

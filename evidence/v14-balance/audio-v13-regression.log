@@ -1,0 +1,22 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS imported PCM stereo loop tea_terrace
+PASS imported PCM stereo loop creek_run
+PASS tea hill rustling daytime
+PASS tea hill night crickets
+PASS daytime creek flow
+PASS twilight creek remains audible
+PASS rain override tea hillside
+PASS winter override creek
+PASS real route to tea hills
+PASS bounded transition to tea terrace
+PASS one completed tea ambience
+PASS exact forward sample seam
+PASS freeze stops steps, pauses ambience
+PASS resume retains same tea layer
+PASS real connected path from tea mountains to creek
+PASS bounded transition to creek
+PASS one stable creek ambience
+PASS same persistent pastoral music
+PASS graceful shutdown drains both layers and music
+V13_AUDIO 19/19

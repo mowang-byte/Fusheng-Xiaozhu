@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home art still valid
+PASS village art including new trail sign valid
+PASS actual forest TileMapLayer and foot sorting
+PASS all forest textures have actual independent resources (no fallback)
+PASS 2 independent fantasy enemy sprites, idle/walk frames
+PASS forest camera follows player's CharacterBody
+PASS actual health bars initialized
+PASS actual bar follows core HP
+PASS defeated enemy hides and pending loot bag appears
+PASS empty bag hides on state change
+PASS real forest night tint
+V04 VISUAL RESULT 11/11 passed

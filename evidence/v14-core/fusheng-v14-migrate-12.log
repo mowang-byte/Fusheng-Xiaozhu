@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS genuine old archive schema
+PASS all original keys exact, earlier additive defaults, new garden unexpanded
+PASS load byte-preserving
+PASS schema13 save and byte-identical old backup
+RESULT source v12 migrate: 4/4
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS independent exact schema13 restart
+PASS corrupt new main recovers genuine old backup
+PASS recovery preserves old backup and canonical state
+PASS subsequent normal save rotates canonical backup
+RESULT source v12 restart: 4/4

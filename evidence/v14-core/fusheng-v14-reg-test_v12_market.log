@@ -1,0 +1,50 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual market config 12 goods/18 contracts and legal payout/cost ranges
+PASS catalog counts
+PASS fresh strict state
+PASS fixed cabbage price unaffected
+PASS today price stable despite successful sales
+PASS supply depresses tomorrow price
+PASS daily transition idempotent
+PASS scarcity restores demand price
+PASS strict JSON roundtrip accepts integral persisted fields
+PASS tampered history price rejected
+PASS out-of-bound supply rejected
+PASS fake completed contract rejected
+PASS first-week available genuine radish order
+PASS missing material rejected
+PASS module commit once (Game owns debit)
+PASS same weekly contract cannot repeat
+PASS expired previous-week contract rejected
+PASS new week state valid
+PASS 224-day deterministic all-contract rotation / price bounds / strict history
+PASS natural fresh survival inventory
+PASS buy seeds with only earned/starting coins
+PASS plant two actual crops
+PASS water all via real watering can and sleep
+PASS day2 genuine radish harvest
+PASS travel to market
+PASS actual market deliver requested goods and payout
+PASS repeated delivery changes no saved state
+PASS reinvest earned contract coins
+PASS actual day3 crop growth
+PASS harvest real four crops
+PASS real raw crop + herb craft chain
+PASS return village market with processed goods
+PASS real cabbage contract without changing cabbage fixed price
+PASS processed order unlocked by genuine reputation
+PASS three natural deliveries, independent reputation
+PASS natural 30-day checkpoint, cross-season balance and bounded history
+PASS 112-day natural farming/trading stress, no coin/items injected
+PASS actual price updates + rolling history after 112 days
+PASS new market save reload exact
+NATURAL 112 DAYS harvested plots=256 sold=332 coins=3248 reputation=27 completed=14
+PASS invalid ID atomic
+PASS missing stock atomic
+PASS coin-cap delivery rejection preserves stock/rep
+PASS wrong map rejection no mutation
+PASS full bag and insufficient order atomic
+PASS existing stack can complete full-bag order
+PASS full-bag valid delivery removes only requested goods, exact coin payout
+V1.2 MARKET 46/46

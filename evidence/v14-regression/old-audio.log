@@ -1,0 +1,31 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS one persistent music player and one transient voice only
+PASS dedicated Music/SFX buses
+PASS imported 54-second loop enabled
+PASS music started once
+PASS imported one-shot water
+PASS imported one-shot harvest
+PASS imported one-shot coin
+PASS imported one-shot confirm
+PASS imported one-shot reject
+PASS Music mute independent, keeps timeline
+PASS SFX volume updates bus
+PASS music unmute retains same player
+PASS zero percent is true mute
+PASS new game loaded/reset silent
+PASS actual well fill triggers water effect
+PASS real field watering triggers water cue
+PASS rejected duplicate watering triggers reject
+PASS real crop harvest cue
+PASS real first sale triggers coin cue
+PASS duplicate cue suppressed without stacking
+PASS generic UI confirmation cue available
+PASS unknown cue ignored
+PASS actual Game travel routes across all seven maps
+PASS map travel keeps one music player and never restarts
+PASS music timeline monotonic across route sequence
+PASS game modal freeze does not reset soundscape
+AudioServer output device=Default playback_before=0.83733332157135 after=1.11466670036316 driver requested Dummy
+PASS explicit shutdown stops and releases streams
+V10_AUDIO checks=27 failures=0

@@ -1,0 +1,2 @@
+V1.2 copies of V1.1 legacy HUD compatibility fixtures. All behavioral assertions are unchanged. Only intentional catalog expansion count assertions are updated (craft 9, cook 7, merchant buy 13 / sell 20, build 11, business 22), and .tscn script paths point to these copies. All old entries stay ordered first so existing actual pointer clicks remain valid.
+The V1.1 normal survival UI test is also copied; only its 24-goal pagination assertion is intentionally adjusted to 30 goals / 10 pages for the new market and diversity objectives.

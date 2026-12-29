@@ -1,0 +1,185 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS initial calendar and original UI
+PASS calendar exact fields
+PASS deterministic first-year weather absolute day 1
+PASS deterministic first-year weather absolute day 2
+PASS deterministic first-year weather absolute day 3
+PASS deterministic first-year weather absolute day 4
+PASS deterministic first-year weather absolute day 5
+PASS deterministic first-year weather absolute day 6
+PASS deterministic first-year weather absolute day 7
+PASS deterministic first-year weather absolute day 8
+PASS deterministic first-year weather absolute day 9
+PASS deterministic first-year weather absolute day 10
+PASS deterministic first-year weather absolute day 11
+PASS deterministic first-year weather absolute day 12
+PASS deterministic first-year weather absolute day 13
+PASS deterministic first-year weather absolute day 14
+PASS deterministic first-year weather absolute day 15
+PASS deterministic first-year weather absolute day 16
+PASS deterministic first-year weather absolute day 17
+PASS deterministic first-year weather absolute day 18
+PASS deterministic first-year weather absolute day 19
+PASS deterministic first-year weather absolute day 20
+PASS deterministic first-year weather absolute day 21
+PASS deterministic first-year weather absolute day 22
+PASS deterministic first-year weather absolute day 23
+PASS deterministic first-year weather absolute day 24
+PASS deterministic first-year weather absolute day 25
+PASS deterministic first-year weather absolute day 26
+PASS deterministic first-year weather absolute day 27
+PASS deterministic first-year weather absolute day 28
+PASS deterministic first-year weather absolute day 29
+PASS deterministic first-year weather absolute day 30
+PASS deterministic first-year weather absolute day 31
+PASS deterministic first-year weather absolute day 32
+PASS deterministic first-year weather absolute day 33
+PASS deterministic first-year weather absolute day 34
+PASS deterministic first-year weather absolute day 35
+PASS deterministic first-year weather absolute day 36
+PASS deterministic first-year weather absolute day 37
+PASS deterministic first-year weather absolute day 38
+PASS deterministic first-year weather absolute day 39
+PASS deterministic first-year weather absolute day 40
+PASS deterministic first-year weather absolute day 41
+PASS deterministic first-year weather absolute day 42
+PASS deterministic first-year weather absolute day 43
+PASS deterministic first-year weather absolute day 44
+PASS deterministic first-year weather absolute day 45
+PASS deterministic first-year weather absolute day 46
+PASS deterministic first-year weather absolute day 47
+PASS deterministic first-year weather absolute day 48
+PASS deterministic first-year weather absolute day 49
+PASS deterministic first-year weather absolute day 50
+PASS deterministic first-year weather absolute day 51
+PASS deterministic first-year weather absolute day 52
+PASS deterministic first-year weather absolute day 53
+PASS deterministic first-year weather absolute day 54
+PASS deterministic first-year weather absolute day 55
+PASS deterministic first-year weather absolute day 56
+PASS deterministic first-year weather absolute day 57
+PASS deterministic first-year weather absolute day 58
+PASS deterministic first-year weather absolute day 59
+PASS deterministic first-year weather absolute day 60
+PASS deterministic first-year weather absolute day 61
+PASS deterministic first-year weather absolute day 62
+PASS deterministic first-year weather absolute day 63
+PASS deterministic first-year weather absolute day 64
+PASS deterministic first-year weather absolute day 65
+PASS deterministic first-year weather absolute day 66
+PASS deterministic first-year weather absolute day 67
+PASS deterministic first-year weather absolute day 68
+PASS deterministic first-year weather absolute day 69
+PASS deterministic first-year weather absolute day 70
+PASS deterministic first-year weather absolute day 71
+PASS deterministic first-year weather absolute day 72
+PASS deterministic first-year weather absolute day 73
+PASS deterministic first-year weather absolute day 74
+PASS deterministic first-year weather absolute day 75
+PASS deterministic first-year weather absolute day 76
+PASS deterministic first-year weather absolute day 77
+PASS deterministic first-year weather absolute day 78
+PASS deterministic first-year weather absolute day 79
+PASS deterministic first-year weather absolute day 80
+PASS deterministic first-year weather absolute day 81
+PASS deterministic first-year weather absolute day 82
+PASS deterministic first-year weather absolute day 83
+PASS deterministic first-year weather absolute day 84
+PASS deterministic first-year weather absolute day 85
+PASS deterministic first-year weather absolute day 86
+PASS deterministic first-year weather absolute day 87
+PASS deterministic first-year weather absolute day 88
+PASS deterministic first-year weather absolute day 89
+PASS deterministic first-year weather absolute day 90
+PASS deterministic first-year weather absolute day 91
+PASS deterministic first-year weather absolute day 92
+PASS deterministic first-year weather absolute day 93
+PASS deterministic first-year weather absolute day 94
+PASS deterministic first-year weather absolute day 95
+PASS deterministic first-year weather absolute day 96
+PASS deterministic first-year weather absolute day 97
+PASS deterministic first-year weather absolute day 98
+PASS deterministic first-year weather absolute day 99
+PASS deterministic first-year weather absolute day 100
+PASS deterministic first-year weather absolute day 101
+PASS deterministic first-year weather absolute day 102
+PASS deterministic first-year weather absolute day 103
+PASS deterministic first-year weather absolute day 104
+PASS deterministic first-year weather absolute day 105
+PASS deterministic first-year weather absolute day 106
+PASS deterministic first-year weather absolute day 107
+PASS deterministic first-year weather absolute day 108
+PASS deterministic first-year weather absolute day 109
+PASS deterministic first-year weather absolute day 110
+PASS deterministic first-year weather absolute day 111
+PASS deterministic first-year weather absolute day 112
+PASS season/year boundary 28
+PASS season/year boundary 29
+PASS season/year boundary 56
+PASS season/year boundary 57
+PASS season/year boundary 84
+PASS season/year boundary 85
+PASS season/year boundary 112
+PASS season/year boundary 113
+PASS season/year boundary 225
+PASS natural sleep starts rain on scheduled day
+PASS rain applied after prior-day growth; mature untouched, dry seedling wetted
+PASS new seed in rain wets without cost
+PASS rain-wetted seed rejects repeat manual water with no loss
+PASS rain natural growth once, markers clear on dry next day
+PASS winter snow visual only, no watering
+PASS frozen clock does not change weather/calendar
+PASS actual midnight crosses year once
+PASS rain rollover executes wages, animals, resources, NPC daily reset once
+PASS next tick no extra daily settlement
+PASS off-date festival schedule
+PASS outside village rejects festival
+PASS wrong date festival no loss
+PASS active festival spring_lantern
+PASS not enough materials fails spring_lantern
+PASS join while modal frozen exact materials/coins spring_lantern
+PASS everyone +3 and claimed spring_lantern
+PASS same-year repeat rejected spring_lantern
+PASS active festival summer_river
+PASS not enough materials fails summer_river
+PASS join while modal frozen exact materials/coins summer_river
+PASS everyone +3 and claimed summer_river
+PASS same-year repeat rejected summer_river
+PASS active festival autumn_harvest
+PASS not enough materials fails autumn_harvest
+PASS join while modal frozen exact materials/coins autumn_harvest
+PASS everyone +3 and claimed autumn_harvest
+PASS same-year repeat rejected autumn_harvest
+PASS active festival winter_warm
+PASS not enough materials fails winter_warm
+PASS join while modal frozen exact materials/coins winter_warm
+PASS everyone +3 and claimed winter_warm
+PASS same-year repeat rejected winter_warm
+PASS next year new festival key and previous claims preserved
+PASS social status and birthday config
+PASS season/stage dialog and first talk +1
+PASS repeat conversation no extra relation
+PASS ordinary liked gift +4
+PASS same-day gift and wrong gift preserve inventory
+PASS Lin birthday summer12
+PASS birthday liked gift +8 crosses stage
+PASS dialogue changes in summer
+PASS Lu autumn18 birthday +8
+PASS Yue spring14 birthday +8 next year
+PASS relationship caps at100
+PASS relation 25 friendly threshold
+PASS social reward can't claim remotely
+PASS first milestone bun exactly
+PASS second milestone coin exactly
+PASS third milestone medicinal wrap and exhausted status
+PASS no repeated or below-threshold claims
+PASS full bag leaves social reward eligible and unclaimed
+PASS empty slot allows deferred reward
+PASS save schema13
+PASS reload full calendar/festival/social/old data
+PASS schema rejects weather mismatched date
+PASS schema rejects future-year festival claim
+PASS schema rejects skipped threshold claim
+PASS schema rejects duplicate threshold claim
+RESULT 182/182 passed

@@ -1,0 +1,39 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS initial world position unchanged
+PASS five forage visuals and twelve original fields
+PASS E away from resource cannot gather
+PASS F away from well refuses
+PASS F at well restores thirst only
+PASS E at well retains V0.1 filling can
+PASS low stamina E keeps resource unspent
+PASS near herb exposes real prompt
+PASS E gathers herb exactly
+PASS depleted herb prompt
+PASS authored depleted herb art swaps
+PASS daily limit herb
+PASS near fiber exposes real prompt
+PASS E gathers fiber exactly
+PASS depleted fiber prompt
+PASS authored depleted fiber art swaps
+PASS daily limit fiber
+PASS near berry exposes real prompt
+PASS E gathers berry exactly
+PASS depleted berry prompt
+PASS authored depleted berry art swaps
+PASS daily limit berry
+PASS walk actual bridge to east bank
+PASS walk south into stone reach
+PASS E gathers east-bank stone
+PASS walk bridge back west
+PASS E fishing without rod refuses
+PASS E fishing with rod catches once
+PASS daily fishing limit
+PASS E emits both production station signals
+PASS frozen station does not emit
+PASS frozen well cannot drink
+PASS sleep refreshes all gathering nodes
+PASS sleep restores resource art and fishing marker
+PASS frozen E cannot spend fresh resource
+PASS E gathers herb again next day
+V0.2 WORLD 36/36 passed

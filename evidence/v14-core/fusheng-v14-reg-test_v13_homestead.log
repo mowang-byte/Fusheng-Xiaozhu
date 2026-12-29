@@ -1,0 +1,29 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS homestead config valid, two tracks/four tiers
+PASS default old behavior exact
+PASS early unlock rejected
+PASS material shortfall rejected
+PASS exact quote
+PASS expected tier commit, repeated ID rejected
+PASS tools tier2 real conservative cost
+PASS reservoir cannot skip level and tier1 capacity
+PASS tier2 capacity and rain benefit
+PASS strict JSON state and invalid levels rejected
+PASS natural day1 zero investment
+PASS 60-day natural farm and voluntary upgrades no injected resources
+PASS natural farmer earns both base functional upgrades
+PASS natural farmer completes all four investments
+PASS investment independent from shop/estate/story
+NATURAL homestead 60 days harvest=306 sold=374 coins=1732 purchased={ "tools:1": 8, "reservoir:1": 13, "reservoir:2": 23, "tools:2": 32 }
+PASS reject skipped tier atomic
+PASS wrong map rejected atomic
+PASS actual Game tool purchases
+PASS actual chop costs 3 not 5 after tool upgrade
+PASS actual reservoir tier1 capacity
+PASS actual fill reaches 9
+PASS actual tier2 fill reaches 12
+PASS repeat purchase no debit
+PASS actual dawn rain refill
+PASS schema12 save reload exact with expanded water
+V1.3 HOMESTEAD 25/25

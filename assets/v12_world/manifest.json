@@ -1,0 +1,641 @@
+{
+  "origin": "Original native-pixel assets for Fusheng, no external source or sampled reference",
+  "assets": {
+    "v12_world/crop_radish_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_radish_seedling.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_radish_mature.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_rice_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_rice_seedling.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_rice_mature.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_lotus_root_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_lotus_root_seedling.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_lotus_root_mature.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_sweet_potato_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_sweet_potato_seedling.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_sweet_potato_mature.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_tea_leaf_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_tea_leaf_seedling.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/crop_tea_leaf_mature.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_radish.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_rice.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_lotus_root.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_sweet_potato.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_tea_leaf.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_radish_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_rice_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_lotus_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_sweet_potato_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_tea_seed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_rice_flour.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_rice_cake.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_pickled_radish.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_lotus_soup.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_roasted_sweet_potato.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_tea_packet.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_tea_drink.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/build_moon_gate.png": {
+      "size": [
+        64,
+        72
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/build_bamboo_screen.png": {
+      "size": [
+        32,
+        44
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/build_stone_lantern.png": {
+      "size": [
+        24,
+        46
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/build_lotus_basin.png": {
+      "size": [
+        64,
+        56
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/build_moon_gate.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_moon_gate.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/build_bamboo_screen.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_bamboo_screen.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/build_stone_lantern.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_stone_lantern.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/build_lotus_basin.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_ui/item_lotus_basin.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_rice_sack.png": {
+      "size": [
+        32,
+        36
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_basket.png": {
+      "size": [
+        32,
+        30
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_tea_crate.png": {
+      "size": [
+        40,
+        30
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/farm_rice_water.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        170
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/farm_lotus_water.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        170
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_tea_drying.png": {
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_grain_mill.png": {
+      "size": [
+        48,
+        42
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_pickle_crate.png": {
+      "size": [
+        42,
+        36
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    },
+    "v12_world/market_bamboo_sign.png": {
+      "size": [
+        32,
+        46
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "Original V1.2 native-pixel painting"
+    }
+  }
+}

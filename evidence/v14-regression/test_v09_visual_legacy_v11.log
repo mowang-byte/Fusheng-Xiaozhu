@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual new game story defaults
+PASS actual initial ripe fields harvested
+PASS actual first sale and copper
+PASS real resources over two dawns
+PASS E storyteller opens actual first chapter
+PASS chapter1 alternate path awards actual wood and coins
+PASS real herb quest handover
+PASS real shop purchased with harvest proceeds
+PASS second actual E story
+PASS chapter2 alternate actual relation and copper reward
+PASS buy estate with naturally acquired resources
+PASS actual Seventh map E and visit state
+PASS shrine rendering uses real independent assets
+PASS third chapter at actual stone
+PASS chapter3 alternate ending rewards real items and coin
+PASS spring_water true interaction and legal time
+PASS spring_water actual reward and no duplicate
+PASS forgotten_letter true interaction and legal time
+PASS forgotten_letter actual reward and no duplicate
+PASS traveler true interaction and legal time
+PASS traveler actual reward and no duplicate
+PASS traveler actual input consumed and medicine reward produced
+PASS journal after completed story and encounters
+PASS actual shrine snowy weather
+PASS actual return and story state exact
+V09 VISUAL RESULT 25/25 passed

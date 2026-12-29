@@ -1,0 +1,1 @@
+V1.1 compatibility fixtures: exact copies of the ten preceding HUD tests. The only GDScript change is Main.start_new(persist, true) to explicitly launch the pre-V1.1 legacy rich start state. Tests in the original directory are unmodified. The scene script resource path points into this directory. This fixture does not change the normal player entry (survival).

@@ -1,0 +1,37 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS actual imported basin loop
+PASS actual imported visitor bell
+PASS empty garden has no water sound
+PASS actual water feature changes clear daylight ambience
+PASS rain takes precedence
+PASS winter takes precedence
+PASS night insects take precedence
+PASS actual garden route
+PASS real garden starts existing environment
+PASS real basin constructed for fixture
+PASS actual basin triggers bounded transition
+PASS single persistent garden basin
+PASS actual basin removed
+PASS removed basin no longer makes water noise
+PASS actual theme build ["garden_arch", 4, 2]
+PASS actual theme build ["pebble_path", 4, 3]
+PASS actual theme build ["pebble_path", 5, 3]
+PASS actual theme build ["stepping_stone", 5, 4]
+PASS actual theme build ["stone_lantern", 6, 4]
+PASS actual theme invitation
+PASS invitation does not emit false arrival
+PASS actual next day
+PASS before09 no visitor bell
+PASS actual present visitor triggers one ceramic bell
+PASS real map re-entry during same visit
+PASS re-entry cannot replay same visitor arrival
+PASS actual visitor relay
+PASS reward does not duplicate arrival
+PASS fresh earlier save rearms visitor sound
+PASS no music restarts
+PASS audio shutdown drains all
+V14_GARDEN_AUDIO 31/31

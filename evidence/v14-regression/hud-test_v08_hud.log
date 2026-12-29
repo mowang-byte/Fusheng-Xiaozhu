@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS real E from home to village
+PASS real E from village to forest
+PASS real E from forest to estate
+PASS estate HUD map and hint
+PASS deed E opens management, frozen
+PASS unowned and insufficient material disabled
+PASS B/E cannot penetrate frozen estate modal
+PASS disabled buy unchanged
+PASS real material counts enable purchase
+PASS purchase level 1 deducts 120
+PASS level 1 locks coop and mill
+PASS farm and lumber real construction
+PASS facility disable
+PASS facility enable
+PASS real level 2→3 and max limit
+PASS hire steward through real UI
+PASS dismiss steward actual
+PASS rehire actual
+PASS all four facilities completed through clicks
+PASS no feed cannot deposit
+PASS deposit five and withdraw one actual
+PASS deposit real wood transfers rather than copies
+PASS withdraw five actual
+PASS empty warehouse and no-store route shown
+PASS auto ship toggled through UI
+PASS pre-production report empty
+PASS Esc unfreezes estate panel
+PASS actual cross-day production and no-store fallback
+PASS collect one actual
+PASS collect all actual
+PASS last daily report visible
+PASS close daily report
+PASS estate E return to forest
+PASS forest E return to village
+PASS village E to shop
+PASS shop purchased through management click
+PASS egg auto-ship transfers to actual owned shop on next day
+HUD_V08 passes=37 failures=0

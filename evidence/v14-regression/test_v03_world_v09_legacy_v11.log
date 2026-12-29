@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS fresh Main starts home
+PASS walk actual home bridge east
+PASS walk into new route-sign reach
+PASS E route sign reconstructs actual village
+PASS village spawn, physics and independent tile layer
+PASS all three original NPCs preserved plus V09 storyteller and animated player
+PASS travel preserves actual home gameplay state
+PASS walk entrance into Lin reach
+PASS E opens actual NPC dialog and freezes movement
+PASS NPC modal freezes village physics
+PASS Esc resumes village
+PASS shop foundation physical collision
+PASS walk through non-solid NPC position
+PASS Lu at carpenter interactable by E
+PASS Yue at garden interactable by E
+PASS save legal village position
+PASS title preview does not write saved village location
+PASS continue restores actual village and NPC state
+PASS walk to return sign
+PASS E return reconstructs correct home east-bank spawn
+PASS roundtrip preserves home and village state
+V0.3 WORLD 21/21 passed

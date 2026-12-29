@@ -1,0 +1,27 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS E factory opens all ten recipes
+PASS new equipment appended with old four recipes intact
+PASS craft rope via real UI
+PASS wooden blade recipe displays materials and output
+PASS craft wooden blade via UI
+PASS craft woven vest via UI
+PASS disabled repeated craft no duplicate
+PASS bag opens 24 slots and freezes
+PASS base attack and armor visible
+PASS select weapon offers equip
+PASS weapon equipped without copying/consuming
+PASS equipment view refreshes attack
+PASS equipment slot locates item; unequip retains inventory
+PASS armor equipped without copy
+PASS armor bonus visible
+PASS armor removed inventory preserved
+PASS spirit herb consumable
+PASS actual herb use restores 15
+PASS Esc bag unfreezes
+PASS E from home to village
+PASS E village to forest
+PASS forest mapped HUD shows attack/loot controls
+PASS forest bag retains gear and freezes
+PASS E forest return hides forest hint
+HUD_V04 passes=24 failures=0

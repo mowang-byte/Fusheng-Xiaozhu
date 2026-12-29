@@ -1,0 +1,445 @@
+{
+  "version": 1,
+  "price_floor_percent": 75,
+  "price_ceiling_percent": 130,
+  "supply_decay_percent": 60,
+  "price_step_percent": 4,
+  "supply_cap": 120,
+  "sales_cap": 1000000,
+  "history_days": 14,
+  "reputation_cap": 9999,
+  "week_days": 7,
+  "rotation": {
+    "starter": 2,
+    "artisan": 1,
+    "premium": 1
+  },
+  "goods": {
+    "radish": {
+      "name": "白萝卜",
+      "base_price": 9,
+      "demand": {
+        "spring": 6,
+        "summer": 4,
+        "autumn": 7,
+        "winter": 5
+      }
+    },
+    "rice": {
+      "name": "稻米",
+      "base_price": 12,
+      "demand": {
+        "spring": 4,
+        "summer": 8,
+        "autumn": 5,
+        "winter": 4
+      }
+    },
+    "lotus_root": {
+      "name": "莲藕",
+      "base_price": 14,
+      "demand": {
+        "spring": 4,
+        "summer": 7,
+        "autumn": 7,
+        "winter": 4
+      }
+    },
+    "sweet_potato": {
+      "name": "红薯",
+      "base_price": 10,
+      "demand": {
+        "spring": 4,
+        "summer": 4,
+        "autumn": 8,
+        "winter": 6
+      }
+    },
+    "tea_leaf": {
+      "name": "茶叶",
+      "base_price": 13,
+      "demand": {
+        "spring": 5,
+        "summer": 7,
+        "autumn": 6,
+        "winter": 5
+      }
+    },
+    "rice_flour": {
+      "name": "米粉",
+      "base_price": 16,
+      "demand": {
+        "spring": 4,
+        "summer": 6,
+        "autumn": 6,
+        "winter": 5
+      }
+    },
+    "rice_cake": {
+      "name": "桂香米糕",
+      "base_price": 24,
+      "demand": {
+        "spring": 5,
+        "summer": 6,
+        "autumn": 7,
+        "winter": 8
+      }
+    },
+    "pickled_radish": {
+      "name": "腌萝卜",
+      "base_price": 22,
+      "demand": {
+        "spring": 6,
+        "summer": 5,
+        "autumn": 6,
+        "winter": 7
+      }
+    },
+    "lotus_soup": {
+      "name": "莲藕羹",
+      "base_price": 30,
+      "demand": {
+        "spring": 5,
+        "summer": 5,
+        "autumn": 7,
+        "winter": 8
+      }
+    },
+    "roasted_sweet_potato": {
+      "name": "烤红薯",
+      "base_price": 18,
+      "demand": {
+        "spring": 4,
+        "summer": 4,
+        "autumn": 7,
+        "winter": 8
+      }
+    },
+    "tea_packet": {
+      "name": "青茶包",
+      "base_price": 29,
+      "demand": {
+        "spring": 6,
+        "summer": 6,
+        "autumn": 7,
+        "winter": 6
+      }
+    },
+    "tea_drink": {
+      "name": "清茶",
+      "base_price": 38,
+      "demand": {
+        "spring": 5,
+        "summer": 8,
+        "autumn": 6,
+        "winter": 7
+      }
+    }
+  },
+  "contracts": [
+    {
+      "id": "cabbage_crate",
+      "title": "邻里鲜菜篮",
+      "description": "村里厨房每日需要鲜菜；交付自家收成，建立第一份信任。",
+      "item_id": "cabbage",
+      "quantity": 2,
+      "payout": 28,
+      "group": "starter",
+      "rep_required": 0,
+      "rep_reward": 1,
+      "min_day": 1,
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "radish_basket",
+      "title": "清脆萝卜筐",
+      "description": "春秋萝卜鲜脆，供乡亲做小菜。",
+      "item_id": "radish",
+      "quantity": 2,
+      "payout": 24,
+      "group": "starter",
+      "rep_required": 0,
+      "rep_reward": 2,
+      "min_day": 1,
+      "seasons": [
+        "spring",
+        "autumn"
+      ]
+    },
+    {
+      "id": "tea_leaf_basket",
+      "title": "新采茶叶",
+      "description": "茶摊收两份鲜茶，期待新芽与清香。",
+      "item_id": "tea_leaf",
+      "quantity": 2,
+      "payout": 32,
+      "group": "starter",
+      "rep_required": 0,
+      "rep_reward": 2,
+      "min_day": 1,
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "rice_sack",
+      "title": "夏日稻米",
+      "description": "夏日新稻晒干，送来一小袋谷米。",
+      "item_id": "rice",
+      "quantity": 3,
+      "payout": 44,
+      "group": "starter",
+      "rep_required": 0,
+      "rep_reward": 2,
+      "min_day": 29,
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "lotus_basket",
+      "title": "池塘鲜藕",
+      "description": "莲藕丰产时，村民订来熬汤。",
+      "item_id": "lotus_root",
+      "quantity": 2,
+      "payout": 35,
+      "group": "starter",
+      "rep_required": 0,
+      "rep_reward": 2,
+      "min_day": 29,
+      "seasons": [
+        "summer",
+        "autumn"
+      ]
+    },
+    {
+      "id": "sweet_root_basket",
+      "title": "秋收红薯",
+      "description": "秋收耐储红薯，分给集市邻里。",
+      "item_id": "sweet_potato",
+      "quantity": 3,
+      "payout": 38,
+      "group": "starter",
+      "rep_required": 0,
+      "rep_reward": 2,
+      "min_day": 57,
+      "seasons": [
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "pickled_radish_single",
+      "title": "腌菜小坛",
+      "description": "一份腌萝卜，需付出腌渍材料与手艺。",
+      "item_id": "pickled_radish",
+      "quantity": 1,
+      "payout": 28,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 2,
+      "min_day": 2,
+      "seasons": [
+        "spring",
+        "autumn"
+      ]
+    },
+    {
+      "id": "tea_packet_single",
+      "title": "一包清茶",
+      "description": "茶摊求一包加工好的青茶。",
+      "item_id": "tea_packet",
+      "quantity": 1,
+      "payout": 36,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 2,
+      "min_day": 2,
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "tea_drink_single",
+      "title": "茶摊热饮",
+      "description": "一盏冲泡好的清茶，带去集市。",
+      "item_id": "tea_drink",
+      "quantity": 1,
+      "payout": 47,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 2,
+      "min_day": 2,
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "rice_flour_order",
+      "title": "细磨米粉",
+      "description": "两份米粉给糕点铺，得真实磨制。",
+      "item_id": "rice_flour",
+      "quantity": 2,
+      "payout": 40,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 2,
+      "min_day": 29,
+      "seasons": [
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "rice_cake_order",
+      "title": "桂香米糕",
+      "description": "糕饼铺需一份蒸好的桂香米糕。",
+      "item_id": "rice_cake",
+      "quantity": 1,
+      "payout": 31,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 2,
+      "min_day": 29,
+      "seasons": [
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "lotus_soup_order",
+      "title": "莲藕暖羹",
+      "description": "送一碗真正烹煮好的藕羹。",
+      "item_id": "lotus_soup",
+      "quantity": 1,
+      "payout": 38,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 3,
+      "min_day": 29,
+      "seasons": [
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "roasted_sweet_order",
+      "title": "炉边烤红薯",
+      "description": "两份烤红薯犒劳摊主。",
+      "item_id": "roasted_sweet_potato",
+      "quantity": 2,
+      "payout": 45,
+      "group": "artisan",
+      "rep_required": 1,
+      "rep_reward": 3,
+      "min_day": 57,
+      "seasons": [
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "tea_packet_bulk",
+      "title": "茶舍长期供货",
+      "description": "老顾客只向可靠商户订两包青茶。",
+      "item_id": "tea_packet",
+      "quantity": 2,
+      "payout": 73,
+      "group": "premium",
+      "rep_required": 5,
+      "rep_reward": 4,
+      "min_day": 8,
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "tea_drink_bulk",
+      "title": "茶会待客",
+      "description": "按时做两盏清茶迎客，重在长期信誉。",
+      "item_id": "tea_drink",
+      "quantity": 2,
+      "payout": 96,
+      "group": "premium",
+      "rep_required": 7,
+      "rep_reward": 4,
+      "min_day": 8,
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "rice_cake_bulk",
+      "title": "节气点心",
+      "description": "三份米糕用于村里的节气点心。",
+      "item_id": "rice_cake",
+      "quantity": 3,
+      "payout": 93,
+      "group": "premium",
+      "rep_required": 6,
+      "rep_reward": 4,
+      "min_day": 29,
+      "seasons": [
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "lotus_soup_bulk",
+      "title": "藕羹宴席",
+      "description": "两碗藕羹需要完整的烹饪链。",
+      "item_id": "lotus_soup",
+      "quantity": 2,
+      "payout": 77,
+      "group": "premium",
+      "rep_required": 6,
+      "rep_reward": 4,
+      "min_day": 29,
+      "seasons": [
+        "summer",
+        "autumn",
+        "winter"
+      ]
+    },
+    {
+      "id": "winter_sweet_bulk",
+      "title": "冬日暖炉",
+      "description": "丰收储存的红薯烤制后暖邻里。",
+      "item_id": "roasted_sweet_potato",
+      "quantity": 3,
+      "payout": 68,
+      "group": "premium",
+      "rep_required": 5,
+      "rep_reward": 4,
+      "min_day": 57,
+      "seasons": [
+        "autumn",
+        "winter"
+      ]
+    }
+  ]
+}

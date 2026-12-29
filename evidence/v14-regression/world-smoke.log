@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: CharacterBody2D runtime player
+PASS: 32px TileMapLayer
+PASS: rightward walking
+PASS: normalized diagonal
+PASS: river collision
+PASS: bridge crosses river
+PASS: house collision
+PASS: frozen world
+WORLD SMOKE: 0 failures

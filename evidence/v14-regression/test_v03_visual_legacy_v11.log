@@ -1,0 +1,11 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home uses no fallback textures including exit sign
+PASS actual Main entered separate village tile map
+PASS all village runtime textures exist
+PASS village foot-sort and physical player
+PASS 3 independent NPC sprites with idle frames and portraits
+PASS village active camera is attached to player
+PASS village night tint and lantern lights
+PASS return home recreates original art without fallbacks
+V03 VISUAL RESULT 8/8 passed

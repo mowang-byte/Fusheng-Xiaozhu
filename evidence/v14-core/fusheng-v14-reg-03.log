@@ -1,0 +1,60 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new game home and original start
+PASS six NPCs and three original quests, zero relationships
+PASS all previous plus V1.2 shop offerings
+PASS shop buy above sell price
+PASS invalid and repeated map rejected atomically
+PASS modal blocks travel
+PASS travel to village spawn
+PASS travel preserves all non-map state including farms/resources/time/inventory
+PASS first conversation +1: lin
+PASS repeat talk no extra points: lin
+PASS first conversation +1: lu
+PASS repeat talk no extra points: lu
+PASS first conversation +1: yue
+PASS repeat talk no extra points: yue
+PASS invalid NPC/wrong gift no loss
+PASS lin likes cabbage: consumes one and +4
+PASS lu likes wood
+PASS yue likes herb
+PASS daily gift limit no loss
+PASS return home spawn
+PASS home state preserved across both maps
+PASS next day resets talk and gift flags
+PASS relationships persist days
+PASS next-day conversation grants relation
+PASS relationship cap 100
+PASS talk cap 100
+PASS NPC quest lookup
+PASS must accept before completion: q_lin_meal
+PASS accept q_lin_meal
+PASS accept not repeated: q_lin_meal
+PASS missing materials atomic failure: q_lin_meal
+PASS must accept before completion: q_lu_wood
+PASS accept q_lu_wood
+PASS accept not repeated: q_lu_wood
+PASS missing materials atomic failure: q_lu_wood
+PASS must accept before completion: q_yue_herb
+PASS accept q_yue_herb
+PASS accept not repeated: q_yue_herb
+PASS missing materials atomic failure: q_yue_herb
+PASS invalid quest does not mutate
+PASS lin quest consumes item and gives exact reward in NPC modal
+PASS multi-material quest atomic consumption and capped relation
+PASS yue quest consumes two herbs for 20
+PASS all three quest completion flags
+PASS quest reward cannot repeat
+PASS quests persist across map/day
+PASS village first cabbage shares original reward
+PASS shop buy price and material count
+PASS shop sell below buy (no arbitrage)
+PASS invalid shop IDs/qty preserve state
+PASS insufficient stock no charge
+PASS insufficient copper no loss
+PASS subsequent home sale 12 only after shop reward
+PASS full pack shop buy preserves copper and inventory
+PASS save version 13 village data
+PASS load map, player position, relations, quests and all original state exactly
+PASS serialized version 13
+RESULT 57/57 passed

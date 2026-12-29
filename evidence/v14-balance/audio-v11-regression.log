@@ -1,0 +1,50 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS fixed ambience crossfade pair, separate single step and action voices
+PASS dedicated Ambient and action SFX bus
+PASS imported original 20s ambient birds
+PASS imported original 20s ambient rain
+PASS imported original 20s ambient river
+PASS imported original 20s ambient night_insects
+PASS imported original 20s ambient forest_wind
+PASS imported original 20s ambient winter_wind
+PASS imported original 20s ambient summer_field
+PASS imported original action step_ground
+PASS imported original action step_wood
+PASS imported original action step_stone
+PASS imported original action tool
+PASS imported original action build
+PASS imported original action reward
+PASS spring daytime bird layer
+PASS outdoor rain priority
+PASS shrine stream layer
+PASS woodland wind layer
+PASS summer separate field insects
+PASS dusk insects
+PASS winter suppresses warm insect ambience
+PASS shop/title no exterior bed
+PASS actual new game home starts one bird loop
+PASS ambient real forward full sample loop
+PASS menu freeze pauses ambient timeline locally
+PASS menu prevents footsteps; music continuous
+RESUME timeline paused=false stream_paused=false playing=true p0=1.48800003528595 p1=1.49866664409637 resumed=1.87199997901917 current=birds
+PASS resume continues ambient without restart
+PASS actual movement hook step voice
+PASS step burst and idle suppressed
+PASS wood footsteps distinct
+PASS stone footsteps distinct
+PASS real hoe action emits tool cue
+PASS construction/reward/transaction distinct classifications
+PASS actual map travel village
+ROUTE context current=birds target=birds layers=1 weather=sun season=spring minute=360
+PASS same day ambience not restarted on village map
+PASS actual map travel shop
+PASS indoor shop fades exterior out
+PASS real forest map resolves wind
+PASS bounded crossfade to night
+PASS crossfade retires outgoing layer
+PASS music uninterrupted across contexts
+PASS ambient mute independent of Music
+PASS ambient volume percent controls own bus
+PASS explicit shutdown releases all five voices
+V11_AUDIO checks=45 failures=0 device=Default

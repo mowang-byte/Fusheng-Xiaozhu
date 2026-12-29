@@ -1,0 +1,18 @@
+{
+  "boar": {
+    "id": "boar",
+    "name": "野猪",
+    "health": 35,
+    "damage": 8,
+    "speed": 40,
+    "loot": {"id": "wild_hide", "count": 2}
+  },
+  "spirit": {
+    "id": "spirit",
+    "name": "山灵",
+    "health": 28,
+    "damage": 7,
+    "speed": 35,
+    "loot": {"id": "spirit_herb", "count": 1}
+  }
+}

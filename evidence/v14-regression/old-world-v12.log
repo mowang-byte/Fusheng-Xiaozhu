@@ -1,0 +1,90 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual Main new home
+PASS radish existing starter tilled plot retained
+PASS radish authoritative seed assignment
+PASS radish true seed placed and correct independent texture
+PASS radish real watered soil stage 1
+PASS radish mature and actual seedling stage texture where duration permits
+PASS radish near-field E names actual mature crop
+PASS radish actual E harvest increments real inventory and clears plant
+PASS rice existing starter tilled plot retained
+PASS rice authoritative seed assignment
+PASS rice true seed placed and correct independent texture
+PASS out-of-season growing rice retained and visibly indicated
+PASS rice real watered soil stage 1
+PASS rice true paddy water overlay
+PASS rice real watered soil stage 2
+PASS rice true paddy water overlay
+PASS rice real watered soil stage 3
+PASS rice true paddy water overlay
+PASS rice real watered soil stage 4
+PASS rice true paddy water overlay
+PASS rice mature and actual seedling stage texture where duration permits
+PASS rice near-field E names actual mature crop
+PASS rice actual E harvest increments real inventory and clears plant
+PASS lotus_root existing starter tilled plot retained
+PASS lotus_root authoritative seed assignment
+PASS lotus_root true seed placed and correct independent texture
+PASS lotus_root real watered soil stage 1
+PASS lotus_root true paddy water overlay
+PASS lotus_root real watered soil stage 2
+PASS lotus_root true paddy water overlay
+PASS lotus_root real watered soil stage 3
+PASS lotus_root true paddy water overlay
+PASS lotus_root mature and actual seedling stage texture where duration permits
+PASS lotus_root near-field E names actual mature crop
+PASS lotus_root actual E harvest increments real inventory and clears plant
+PASS sweet_potato existing starter tilled plot retained
+PASS sweet_potato authoritative seed assignment
+PASS sweet_potato true seed placed and correct independent texture
+PASS sweet_potato real watered soil stage 1
+PASS sweet_potato real watered soil stage 2
+PASS sweet_potato real watered soil stage 3
+PASS sweet_potato mature and actual seedling stage texture where duration permits
+PASS sweet_potato near-field E names actual mature crop
+PASS sweet_potato actual E harvest increments real inventory and clears plant
+PASS tea_leaf actual camera-transformed hoe click
+PASS tea_leaf authoritative seed assignment
+PASS tea_leaf true seed placed and correct independent texture
+PASS tea_leaf real watered soil stage 1
+PASS tea_leaf real watered soil stage 2
+PASS tea_leaf real watered soil stage 3
+PASS tea_leaf mature and actual seedling stage texture where duration permits
+PASS tea_leaf near-field E names actual mature crop
+PASS tea_leaf actual E harvest increments real inventory and clears plant
+PASS actual E route village
+PASS physical extended village WASD reaches market contract board
+PASS actual E opens market panel and freezes
+PASS actual E route home
+PASS real repair unlocks yard construction fixture
+PASS actual E route yard
+PASS catalog selects moon_gate
+PASS moon_gate actual preview asset eligible
+PASS moon_gate fixed direction respects config
+PASS moon_gate actual placement and solid body
+PASS moon_gate exact authored texture and physical footprint
+PASS catalog selects bamboo_screen
+PASS bamboo_screen actual preview asset eligible
+PASS bamboo_screen fixed direction respects config
+PASS bamboo_screen actual placement and solid body
+PASS bamboo_screen exact authored texture and physical footprint
+PASS catalog selects stone_lantern
+PASS stone_lantern actual preview asset eligible
+PASS stone_lantern fixed direction respects config
+PASS stone_lantern actual placement and solid body
+PASS stone_lantern exact authored texture and physical footprint
+PASS catalog selects lotus_basin
+PASS lotus_basin actual preview asset eligible
+PASS lotus_basin fixed direction respects config
+PASS lotus_basin actual placement and solid body
+PASS lotus_basin exact authored texture and physical footprint
+PASS actual character collision on moon gate solid footprint
+PASS built stone lantern lights at actual evening
+PASS daylight turns lantern glow off
+PASS moon_gate actual X removes state, art and collider
+PASS bamboo_screen actual X removes state, art and collider
+PASS stone_lantern actual X removes state, art and collider
+PASS lotus_basin actual X removes state, art and collider
+PASS legacy R rotates and real click places bench
+V12 WORLD 87/87 passed

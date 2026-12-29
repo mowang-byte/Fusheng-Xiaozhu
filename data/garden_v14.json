@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "expansion": {
+    "cost_coins": 420,
+    "materials": {
+      "wood": 8,
+      "stone": 6
+    },
+    "min_day": 12,
+    "home_level": 2
+  },
+  "visitor_cooldown_days": 7,
+  "visit_start_minute": 540,
+  "visit_end_minute": 1080,
+  "themes": [
+    {
+      "id": "moon_path",
+      "name": "月门曲径",
+      "description": "月门引人入园，曲折路面与一盏灯相伴。必须真有连通拐弯的路径，灯也须在同一段路旁。",
+      "anchor_kinds": [
+        "moon_gate",
+        "garden_arch"
+      ],
+      "anchor_label": "一座月洞门或园门",
+      "conditions": [
+        {
+          "type": "chain",
+          "label": "门旁连通至少3格步道，且有一处转弯",
+          "kinds": [
+            "stone_path",
+            "pebble_path",
+            "stepping_stone"
+          ],
+          "min_cells": 3,
+          "max_dist": 1,
+          "turn": true
+        },
+        {
+          "type": "near_chain",
+          "label": "同一条曲径1格内有一盏园灯",
+          "kinds": [
+            "stone_lantern",
+            "lamp",
+            "hanging_lantern"
+          ],
+          "max_dist": 1,
+          "min_count": 1
+        }
+      ],
+      "reward": {
+        "items": {
+          "stone": 2,
+          "fiber": 1
+        }
+      },
+      "visitor": {
+        "npc_id": "lu",
+        "name": "陆木匠",
+        "reward": {
+          "items": {
+            "wood": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "tea_retreat",
+      "name": "竹影茶席",
+      "description": "竹屏蔽风，近旁可坐，茶席旁有花香。所有景物须围绕同一张茶席。",
+      "anchor_kinds": [
+        "tea_table"
+      ],
+      "anchor_label": "一张茶席",
+      "conditions": [
+        {
+          "type": "near",
+          "label": "茶席1格内有竹屏或竹格",
+          "kinds": [
+            "bamboo_screen",
+            "bamboo_lattice"
+          ],
+          "max_dist": 1,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "茶席1格内有歇脚长凳",
+          "kinds": [
+            "bench"
+          ],
+          "max_dist": 1,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "茶席2格内有花盆或花圃",
+          "kinds": [
+            "flower_pot",
+            "flower_bed"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        }
+      ],
+      "reward": {
+        "items": {
+          "tea_seed": 2,
+          "wild_tea": 1
+        }
+      },
+      "visitor": {
+        "npc_id": "tea_master",
+        "name": "顾青",
+        "reward": {
+          "items": {
+            "tea_seed": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "lotus_view",
+      "name": "莲亭听水",
+      "description": "亭边亲近水景，留步道赏莲；花木添景。按亭与莲盆真实占地边缘计算距离。",
+      "anchor_kinds": [
+        "viewing_pavilion"
+      ],
+      "anchor_label": "一座观景亭",
+      "conditions": [
+        {
+          "type": "near",
+          "label": "亭边1至2格内有莲盆",
+          "kinds": [
+            "lotus_basin"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "亭边1格内有步道",
+          "kinds": [
+            "stone_path",
+            "pebble_path",
+            "stepping_stone"
+          ],
+          "max_dist": 1,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "亭边2格内有花水相衬",
+          "kinds": [
+            "flower_bed",
+            "flower_pot"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        }
+      ],
+      "reward": {
+        "items": {
+          "lotus_seed": 2,
+          "stone": 2
+        }
+      },
+      "visitor": {
+        "npc_id": "boatman",
+        "name": "许渡",
+        "reward": {
+          "items": {
+            "river_reed": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "rock_flower",
+      "name": "山石花径",
+      "description": "山石为景，花与柳围绕，不是各摆一处。石旁留踏步接近。",
+      "anchor_kinds": [
+        "garden_rock"
+      ],
+      "anchor_label": "一组园林山石",
+      "conditions": [
+        {
+          "type": "near",
+          "label": "山石2格内有花圃",
+          "kinds": [
+            "flower_bed"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "山石2格内有柳树盆景",
+          "kinds": [
+            "willow_planter"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "山石1格内有可踏步道",
+          "kinds": [
+            "stone_path",
+            "pebble_path",
+            "stepping_stone"
+          ],
+          "max_dist": 1,
+          "min_count": 1
+        }
+      ],
+      "reward": {
+        "items": {
+          "herb": 2,
+          "fiber": 1
+        }
+      },
+      "visitor": {
+        "npc_id": "herbalist",
+        "name": "闻竹",
+        "reward": {
+          "items": {
+            "herb": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "lantern_walk",
+      "name": "灯影夹道",
+      "description": "一对园灯夹住园门两边，脚下连通步道。两灯必须位于门的相反侧，不能堆在一侧。",
+      "anchor_kinds": [
+        "garden_arch",
+        "moon_gate"
+      ],
+      "anchor_label": "一座园门",
+      "conditions": [
+        {
+          "type": "opposite",
+          "label": "园门相反两侧各有灯，边缘距离均不超过2格",
+          "kinds": [
+            "hanging_lantern",
+            "stone_lantern",
+            "lamp"
+          ],
+          "max_dist": 2
+        },
+        {
+          "type": "chain",
+          "label": "园门旁连通至少3格步道",
+          "kinds": [
+            "stone_path",
+            "pebble_path",
+            "stepping_stone"
+          ],
+          "max_dist": 1,
+          "min_cells": 3,
+          "turn": false
+        }
+      ],
+      "reward": {
+        "items": {
+          "wood": 2,
+          "stone": 2
+        }
+      },
+      "visitor": {
+        "npc_id": "lin",
+        "name": "林婶",
+        "reward": {
+          "items": {
+            "radish_seed": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "bamboo_courtyard",
+      "name": "竹屏幽径",
+      "description": "相接的两道竹篱成荫，花盆与步道贴近屏风，形成小小的庭院转角。",
+      "anchor_kinds": [
+        "bamboo_lattice",
+        "bamboo_screen"
+      ],
+      "anchor_label": "一面竹屏或竹格",
+      "conditions": [
+        {
+          "type": "near",
+          "label": "竹屏1格内有第二面独立竹屏",
+          "kinds": [
+            "bamboo_lattice",
+            "bamboo_screen"
+          ],
+          "max_dist": 1,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "竹屏2格内有花盆或花圃",
+          "kinds": [
+            "flower_pot",
+            "flower_bed"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        },
+        {
+          "type": "near",
+          "label": "竹屏2格内有步道",
+          "kinds": [
+            "stone_path",
+            "pebble_path",
+            "stepping_stone"
+          ],
+          "max_dist": 2,
+          "min_count": 1
+        }
+      ],
+      "reward": {
+        "items": {
+          "fiber": 3,
+          "tea_seed": 1
+        }
+      },
+      "visitor": {
+        "npc_id": "yue",
+        "name": "阿月",
+        "reward": {
+          "items": {
+            "fiber": 1
+          }
+        }
+      }
+    }
+  ]
+}

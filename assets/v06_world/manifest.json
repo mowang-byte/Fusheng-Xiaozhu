@@ -1,0 +1,324 @@
+{
+  "source": "原创程序化像素绘制，以 A.png 配色、透视与木作风格为参考，未复用参考图像素",
+  "generation": "Python3 + Pillow; native deterministic pixel grid",
+  "tile_size": 32,
+  "sprites": {
+    "shop_floor": {
+      "file": "shop_floor.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "室内暖木铺地砖，可连续拼接",
+      "collision_hint": null
+    },
+    "shop_floor_1": {
+      "file": "shop_floor_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "室内暖木铺地砖，可连续拼接",
+      "collision_hint": null
+    },
+    "shop_floor_2": {
+      "file": "shop_floor_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "室内暖木铺地砖，可连续拼接",
+      "collision_hint": null
+    },
+    "shop_floor_3": {
+      "file": "shop_floor_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "室内暖木铺地砖，可连续拼接",
+      "collision_hint": null
+    },
+    "shop_wall": {
+      "file": "shop_wall.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "白灰粉墙与木梁细纹 32 tile",
+      "collision_hint": null
+    },
+    "shop_wall_1": {
+      "file": "shop_wall_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "白灰粉墙与木梁细纹 32 tile",
+      "collision_hint": null
+    },
+    "shop_wall_2": {
+      "file": "shop_wall_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "白灰粉墙与木梁细纹 32 tile",
+      "collision_hint": null
+    },
+    "shop_baseboard": {
+      "file": "shop_baseboard.png",
+      "size": [
+        32,
+        16
+      ],
+      "anchor": "top-left",
+      "description": "木踢脚线独立壁面装饰",
+      "collision_hint": null
+    },
+    "shop_window": {
+      "file": "shop_window.png",
+      "size": [
+        48,
+        52
+      ],
+      "anchor": "bottom-center",
+      "description": "室内窗格，木格纹与青绿色天光",
+      "collision_hint": null
+    },
+    "shop_lantern": {
+      "file": "shop_lantern.png",
+      "size": [
+        20,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "独立店内红灯笼",
+      "collision_hint": null
+    },
+    "shop_counter": {
+      "file": "shop_counter.png",
+      "size": [
+        160,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "宽长收银木柜台：厚台面、五面嵌板、账册和小算盘",
+      "collision_hint": [
+        -73,
+        -26,
+        146,
+        22
+      ]
+    },
+    "shop_shelf": {
+      "file": "shop_shelf.png",
+      "size": [
+        90,
+        76
+      ],
+      "anchor": "bottom-center",
+      "description": "三层深木货架，预留真实库存独立显示位",
+      "collision_hint": [
+        -38,
+        -16,
+        76,
+        13
+      ]
+    },
+    "shelf": {
+      "file": "shelf.png",
+      "size": [
+        90,
+        76
+      ],
+      "anchor": "bottom-center",
+      "description": "三层深木货架，预留真实库存独立显示位",
+      "collision_hint": [
+        -38,
+        -16,
+        76,
+        13
+      ],
+      "alias_of": "shop_shelf"
+    },
+    "shop_worktable": {
+      "file": "shop_worktable.png",
+      "size": [
+        96,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "产线木案台：金棕台面、木坯、铁锤手锯夹具",
+      "collision_hint": [
+        -42,
+        -26,
+        84,
+        22
+      ]
+    },
+    "worktable": {
+      "file": "worktable.png",
+      "size": [
+        96,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "产线木案台：金棕台面、木坯、铁锤手锯夹具",
+      "collision_hint": [
+        -42,
+        -26,
+        84,
+        22
+      ],
+      "alias_of": "shop_worktable"
+    },
+    "shop_cashbox": {
+      "file": "shop_cashbox.png",
+      "size": [
+        28,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "古式钱箱，黄铜包角与锁扣",
+      "collision_hint": null
+    },
+    "cashbox": {
+      "file": "cashbox.png",
+      "size": [
+        28,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "古式钱箱，黄铜包角与锁扣",
+      "collision_hint": null,
+      "alias_of": "shop_cashbox"
+    },
+    "shop_ledger": {
+      "file": "shop_ledger.png",
+      "size": [
+        40,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "招工公告与账本墙面架，纸页和木框，无烘焙文本",
+      "collision_hint": [
+        -14,
+        -8,
+        28,
+        7
+      ]
+    },
+    "ledger_board": {
+      "file": "ledger_board.png",
+      "size": [
+        40,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "招工公告与账本墙面架，纸页和木框，无烘焙文本",
+      "collision_hint": [
+        -14,
+        -8,
+        28,
+        7
+      ],
+      "alias_of": "shop_ledger"
+    },
+    "shop_sign": {
+      "file": "shop_sign.png",
+      "size": [
+        36,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "村庄店门路线牌，彩篷柜台纹样与箭头",
+      "collision_hint": [
+        -12,
+        -6,
+        24,
+        5
+      ]
+    },
+    "shop_exit": {
+      "file": "shop_exit.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "店内返村木构门洞和石槛，独立通行入口",
+      "collision_hint": [
+        [
+          -38,
+          -10,
+          18,
+          8
+        ],
+        [
+          21,
+          -10,
+          17,
+          8
+        ]
+      ]
+    },
+    "shop_mat": {
+      "file": "shop_mat.png",
+      "size": [
+        64,
+        40
+      ],
+      "anchor": "bottom-center",
+      "description": "店铺长织毯：青釉绿、暖金边、三朵菱形纹，不挡路",
+      "collision_hint": null
+    },
+    "shop_goods": {
+      "file": "shop_goods.png",
+      "size": [
+        32,
+        24
+      ],
+      "anchor": "bottom-center",
+      "description": "独立通用库存木包裹/布袋（店内有货时叠加）",
+      "collision_hint": null
+    },
+    "shop_goods_produce": {
+      "file": "shop_goods_produce.png",
+      "size": [
+        32,
+        24
+      ],
+      "anchor": "bottom-center",
+      "description": "独立生鲜篮货物层",
+      "collision_hint": null
+    },
+    "shop_goods_timber": {
+      "file": "shop_goods_timber.png",
+      "size": [
+        32,
+        24
+      ],
+      "anchor": "bottom-center",
+      "description": "独立木料/木板存货层",
+      "collision_hint": null
+    },
+    "shop_goods_eggs": {
+      "file": "shop_goods_eggs.png",
+      "size": [
+        32,
+        24
+      ],
+      "anchor": "bottom-center",
+      "description": "独立蛋篮库存层",
+      "collision_hint": null
+    }
+  }
+}

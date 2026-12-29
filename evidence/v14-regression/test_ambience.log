@@ -1,0 +1,12 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS four-direction 2 idle / 4 walk / 3 tool frames
+PASS E interaction enables pet follow
+PASS cat follows moving player
+PASS chickens have independent peck animation
+PASS active camera follows player
+PASS night tint and lantern glow activate
+PASS morning resets tint and lantern
+PASS no fallback textures used by courtyard
+PASS foot-level Y sorting enabled
+AMBIENCE RESULT 9/9 passed

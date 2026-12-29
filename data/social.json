@@ -1,0 +1,150 @@
+{
+  "titles": [
+    {
+      "threshold": 0,
+      "name": "初识"
+    },
+    {
+      "threshold": 10,
+      "name": "熟悉"
+    },
+    {
+      "threshold": 25,
+      "name": "友好"
+    },
+    {
+      "threshold": 50,
+      "name": "至交"
+    }
+  ],
+  "milestones": [
+    {
+      "threshold": 10,
+      "reward_id": "bun",
+      "reward_count": 1,
+      "reward_coins": 0
+    },
+    {
+      "threshold": 25,
+      "reward_id": "",
+      "reward_count": 0,
+      "reward_coins": 25
+    },
+    {
+      "threshold": 50,
+      "reward_id": "herbal_wrap",
+      "reward_count": 1,
+      "reward_coins": 0
+    }
+  ],
+  "npcs": {
+    "lin": {
+      "birthday": {
+        "season": "summer",
+        "day": 12
+      },
+      "season_dialogue": {
+        "spring": "春雨贵如油，菜苗很快就能长起来。",
+        "summer": "暑气重，做完农事记得去井边喝水。",
+        "autumn": "秋货正当时，铺里热闹着呢。",
+        "winter": "天冷，给自己留点热饭和柴火。"
+      },
+      "title_dialogue": {
+        "初识": "以后常来坐坐。",
+        "熟悉": "咱们已经熟啦。",
+        "友好": "你来，婶子就高兴。",
+        "至交": "这里也是你的歇脚处。"
+      }
+    },
+    "lu": {
+      "birthday": {
+        "season": "autumn",
+        "day": 18
+      },
+      "season_dialogue": {
+        "spring": "春日正宜修理屋舍，木料得晒干。",
+        "summer": "木器怕潮，夏雨后要通风。",
+        "autumn": "秋干正适合做精致的木活。",
+        "winter": "雪天待在屋里慢慢刨木，暖和。"
+      },
+      "title_dialogue": {
+        "初识": "有空可以看看木工。",
+        "熟悉": "下回来跟我聊聊你的院子。",
+        "友好": "我很喜欢你打理的庭院。",
+        "至交": "老友，今日一起喝杯热茶。"
+      }
+    },
+    "yue": {
+      "birthday": {
+        "season": "spring",
+        "day": 14
+      },
+      "season_dialogue": {
+        "spring": "春草新生，雨后药香更浓。",
+        "summer": "溪水凉快，采药也要避开正午。",
+        "autumn": "秋天适合把草药晒干留作储备。",
+        "winter": "雪后山路湿滑，出门留心脚下。"
+      },
+      "title_dialogue": {
+        "初识": "愿你安康。",
+        "熟悉": "又见面啦！",
+        "友好": "见到你我就想聊聊新发现。",
+        "至交": "你是我很珍惜的朋友。"
+      }
+    },
+    "tea_master": {
+      "birthday": {
+        "season": "spring",
+        "day": 22
+      },
+      "season_dialogue": {
+        "spring": "山尖初茶细嫩，采后别让它闷在竹篓里。",
+        "summer": "正午叶热，清晨来山上最好。",
+        "autumn": "秋茶香厚，适合与邻人慢慢品。",
+        "winter": "茶芽休息了，坡地也该休息。"
+      },
+      "title_dialogue": {
+        "初识": "有空来茶亭看看。",
+        "熟悉": "你的茶叶带着田间的气味。",
+        "友好": "坐下，这回不用客气。",
+        "至交": "你肯把一日留给茶山，已是难得。"
+      }
+    },
+    "boatman": {
+      "birthday": {
+        "season": "summer",
+        "day": 20
+      },
+      "season_dialogue": {
+        "spring": "春水刚涨，桥边石头很滑。",
+        "summer": "鱼藏在阴凉河湾，站稳再抛竿。",
+        "autumn": "水清得见底，渡口的风也爽快。",
+        "winter": "天冷就少下水，喝碗热汤才好。"
+      },
+      "title_dialogue": {
+        "初识": "你好，我叫许渡。",
+        "熟悉": "老熟客啦，今日又去哪里？",
+        "友好": "来来来，听我讲前些年的渡口。",
+        "至交": "河流往外走，朋友却会回来。"
+      }
+    },
+    "herbalist": {
+      "birthday": {
+        "season": "autumn",
+        "day": 7
+      },
+      "season_dialogue": {
+        "spring": "草木新芽最易误辨，先看再采。",
+        "summer": "河谷湿热，多歇脚，别硬撑。",
+        "autumn": "晒草药正当时，阴凉通风最好。",
+        "winter": "草根还在地下，不必急着翻动。"
+      },
+      "title_dialogue": {
+        "初识": "遇到不认得的草，先别采。",
+        "熟悉": "你颇有耐心，认草就该如此。",
+        "友好": "这几日我也记挂你的身体。",
+        "至交": "照料自己，也照料这一山草木。"
+      }
+    }
+  }
+}

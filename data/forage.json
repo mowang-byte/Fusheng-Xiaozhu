@@ -1,0 +1,38 @@
+{
+  "herb": {
+    "output": {
+      "id": "herb",
+      "count": 2
+    },
+    "stamina": 2
+  },
+  "fiber": {
+    "output": {
+      "id": "fiber",
+      "count": 2
+    },
+    "stamina": 2
+  },
+  "berry": {
+    "output": {
+      "id": "berry",
+      "count": 2
+    },
+    "stamina": 2
+  },
+  "stone": {
+    "output": {
+      "id": "stone",
+      "count": 2
+    },
+    "stamina": 3
+  },
+  "fishing": {
+    "output": {
+      "id": "fish",
+      "count": 1
+    },
+    "stamina": 4,
+    "requires": "fishing_rod"
+  }
+}

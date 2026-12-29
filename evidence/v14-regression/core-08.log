@@ -1,0 +1,64 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS unowned estate defaults
+PASS estate storage capacity configuration
+PASS non-estate operation denied
+PASS forest adjacent estate entry spawn
+PASS estate travel preserves all old state
+PASS nonadjacent and same routes refused
+PASS unowned refuses construction, upgrade, supplies and shipping
+PASS insufficient purchase copper no loss
+PASS insufficient purchase stone no copper or material loss
+PASS purchase exact price and materials in frozen modal
+PASS purchase repeat and level-locked facilities atomic
+PASS build level1 facilities exact costs auto-enabled
+PASS duplicate facility and non-built toggle no debit
+PASS level2 exact upgrade
+PASS level2 coop available
+PASS level3 exact upgrade
+PASS level3 mill and all facilities built
+PASS max level cannot consume extra
+PASS hire steward once cost40
+PASS duplicate hiring no charge
+PASS dismiss no refund
+PASS hire again allowed with normal fee
+PASS summary deep copy prevents state mutation
+PASS aggregate supply fills exactly50
+PASS full/invalid supply transfers atomic
+PASS withdraw exact raw quantity
+PASS feed/wood supply accepted
+PASS invalid shipment/nonexistent product fails
+PASS auto shipping may be set before owning store
+PASS return forest correct spawn
+PASS cannot manage remotely
+PASS day1 funded estate plants two seeds, cost8
+PASS day1 lumber/coop/mill exact outputs and inputs
+PASS same-day repeated internal settlement no wage/input/output
+PASS day2 harvest without new seed debit
+PASS auto shipment without store falls back warehouse and reports reason
+PASS day3 another plant step and all supply consumption
+PASS disabled facilities no wage, planted crop preserved
+PASS wage shortage no input/output/no debt
+PASS whole harvest blocked by one remaining slot, seed not recharged
+PASS full crop report explicit waiting
+PASS next capacity available harvests awaiting crop once
+PASS open real earlier shop
+PASS return estate from shop
+PASS enable lumber automatic shipping
+PASS auto ship produces real shop stock not fake sales
+PASS shipment ledger/reports
+PASS whole batch falls back when shop only has one unit capacity
+PASS exact remaining automatic capacity accepts single-unit output
+PASS both destinations full atomically retains mill raw inputs
+PASS walk route to shop for sale
+PASS actual hourly business sale consumes transferred stock
+PASS old staff paid first, estate shortage no overdraw
+PASS full pack raw and product withdrawal atomic
+PASS save schema13 with estate
+PASS load estate location and every old/new field exactly
+PASS schema rejects built facility requiring higher level
+PASS schema rejects aggregate supply overcapacity
+PASS schema rejects aggregate warehouse overcapacity
+PASS schema rejects future settlement
+PASS schema rejects invalid ship flags
+RESULT 61/61 passed

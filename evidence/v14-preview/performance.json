@@ -1,0 +1,116 @@
+{
+  "fps_cap": 60,
+  "maps": [
+    {
+      "fps": 51.78,
+      "load_and_5_frames_ms": 1985.99,
+      "map": "home",
+      "nodes": 1467,
+      "p50_ms": 16.52,
+      "p95_ms": 32.85,
+      "sample_frames": 52,
+      "static_memory_mb": 118.19
+    },
+    {
+      "fps": 60.02,
+      "load_and_5_frames_ms": 180.05,
+      "map": "yard",
+      "nodes": 250,
+      "p50_ms": 16.66,
+      "p95_ms": 17.05,
+      "sample_frames": 61,
+      "static_memory_mb": 112.61
+    },
+    {
+      "fps": 60.22,
+      "load_and_5_frames_ms": 2059.65,
+      "map": "village",
+      "nodes": 1416,
+      "p50_ms": 16.67,
+      "p95_ms": 18.51,
+      "sample_frames": 61,
+      "static_memory_mb": 119.17
+    },
+    {
+      "fps": 55.81,
+      "load_and_5_frames_ms": 1191.29,
+      "map": "tea_hills",
+      "nodes": 448,
+      "p50_ms": 16.66,
+      "p95_ms": 21.1,
+      "sample_frames": 56,
+      "static_memory_mb": 115.03
+    },
+    {
+      "fps": 55.87,
+      "load_and_5_frames_ms": 159.17,
+      "map": "shop",
+      "nodes": 214,
+      "p50_ms": 16.67,
+      "p95_ms": 30.13,
+      "sample_frames": 58,
+      "static_memory_mb": 113.84
+    },
+    {
+      "fps": 53.79,
+      "load_and_5_frames_ms": 1941.82,
+      "map": "forest",
+      "nodes": 1358,
+      "p50_ms": 15.35,
+      "p95_ms": 37.33,
+      "sample_frames": 54,
+      "static_memory_mb": 120.09
+    },
+    {
+      "fps": 37.97,
+      "load_and_5_frames_ms": 822.33,
+      "map": "creek_valley",
+      "nodes": 379,
+      "p50_ms": 19.23,
+      "p95_ms": 87.45,
+      "sample_frames": 38,
+      "static_memory_mb": 115.74
+    },
+    {
+      "fps": 50.53,
+      "load_and_5_frames_ms": 1290.82,
+      "map": "estate",
+      "nodes": 258,
+      "p50_ms": 17.41,
+      "p95_ms": 30.9,
+      "sample_frames": 52,
+      "static_memory_mb": 115.02
+    },
+    {
+      "fps": 56.74,
+      "load_and_5_frames_ms": 1016.85,
+      "map": "shrine",
+      "nodes": 273,
+      "p50_ms": 16.01,
+      "p95_ms": 26.37,
+      "sample_frames": 57,
+      "static_memory_mb": 115.27
+    },
+    {
+      "fps": 47.76,
+      "load_and_5_frames_ms": 0.0,
+      "map": "shrine_winter",
+      "nodes": 318,
+      "p50_ms": 19.63,
+      "p95_ms": 30.49,
+      "sample_frames": 49,
+      "static_memory_mb": 115.49
+    },
+    {
+      "fps": 60.5,
+      "load_and_5_frames_ms": 715.86,
+      "map": "expanded_yard_winter",
+      "nodes": 601,
+      "p50_ms": 16.62,
+      "p95_ms": 20.15,
+      "sample_frames": 61,
+      "static_memory_mb": 117.51
+    }
+  ],
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)"
+}

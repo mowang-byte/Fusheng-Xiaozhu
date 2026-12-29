@@ -1,0 +1,29 @@
+{
+  "q_lin_meal": {
+    "id":"q_lin_meal",
+    "name":"林婶的热饭",
+    "npc_id":"lin",
+    "description":"林婶守着店铺忙了一上午，盼着吃上一口热乎饭。",
+    "requirements":{"grilled_fish":1},
+    "reward_coins":30,
+    "reward_relation":5
+  },
+  "q_lu_wood": {
+    "id":"q_lu_wood",
+    "name":"木匠备料",
+    "npc_id":"lu",
+    "description":"陆木匠准备修补木桌，需要木材与石材。",
+    "requirements":{"wood":3,"stone":2},
+    "reward_coins":24,
+    "reward_relation":5
+  },
+  "q_yue_herb": {
+    "id":"q_yue_herb",
+    "name":"阿月寻药",
+    "npc_id":"yue",
+    "description":"阿月需要两份新鲜草药补充药囊。",
+    "requirements":{"herb":2},
+    "reward_coins":20,
+    "reward_relation":5
+  }
+}

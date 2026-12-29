@@ -1,0 +1,70 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual Main legacy fixture start for retained systems
+PASS real first reservoir purchase changes water capacity
+PASS tier1 jar actual owned visual
+PASS real second reservoir purchase changes capacity
+PASS tier2 replaces yard reservoir art
+PASS actual E route village
+PASS village four real resident bodies start at morning schedule
+PASS four residents visibly walk instead of teleporting at noon
+PASS all four physical routines arrive at noon anchors
+PASS real bag freezes resident paths
+PASS all four residents arrive at evening anchors
+PASS actual E follows moving Lu location
+PASS permanent Lin merchant access while resident away
+PASS rain shelter routine physically arrives
+PASS physical north village lane reaches tea route
+PASS actual tea_hills entry and 630-cell independent map
+PASS distinct terrace tiles, pavilion, tea master art
+TEA PATH north (320.0, 344.4335)
+TEA PATH east (525.8, 344.4335)
+TEA PATH court (525.8, 293.8002)
+PASS physical tea paths reach central drying court
+PASS actual E tea master new dialogue
+PASS tea master visible physical noon walk
+PASS tea master arrives noon court
+PASS tea_shoot actual E region resource grants exact quantity
+PASS tea_shoot visible daily cooldown
+PASS tea_shoot repeat same-day E cannot farm
+PASS tea_bamboo actual E region resource grants exact quantity
+PASS tea_bamboo visible daily cooldown
+PASS tea_bamboo repeat same-day E cannot farm
+PASS tea_stone actual E region resource grants exact quantity
+PASS tea_stone visible daily cooldown
+PASS tea_stone repeat same-day E cannot farm
+PASS tea_view real location E discovery
+PASS tea_view no repeat discovery
+PASS tea_pavilion real location E discovery
+PASS tea_pavilion no repeat discovery
+PASS next day true tea resource regrowth
+PASS actual E route village
+PASS tea returns exact safe expanded village coordinate
+PASS actual E route forest
+PASS actual forest expanded bridge lane reaches creek sign
+PASS actual independent creek entry and two residents
+PASS distinct winding water, bridge and ferry boat textures
+PASS real winding stream blocks off-bridge crossing
+PASS real bridge walkable west to east
+PASS real bridge walkable east to west
+PASS actual E new boatman dialogue
+PASS actual E new herbalist dialogue
+PASS both creek residents physically reach noon
+PASS creek_reed actual E region resource grants exact quantity
+PASS creek_reed visible daily cooldown
+PASS creek_reed repeat same-day E cannot farm
+PASS creek_fish actual E region resource grants exact quantity
+PASS creek_fish visible daily cooldown
+PASS creek_fish repeat same-day E cannot farm
+PASS creek_medicine actual E region resource grants exact quantity
+PASS creek_medicine visible daily cooldown
+PASS creek_medicine repeat same-day E cannot farm
+PASS creek_bridge real location E discovery
+PASS creek_bridge no repeat discovery
+PASS creek_ferry real location E discovery
+PASS creek_ferry no repeat discovery
+PASS creek receives actual winter ground and screen weather
+PASS weather/boat animations freeze with bag
+PASS actual E route forest
+PASS creek safe expanded return with all four discoveries persisted
+V13 WORLD 64/64 passed

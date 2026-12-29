@@ -1,0 +1,32 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Main begins at actual home
+PASS actual bridge E enters village
+PASS actual E enters forest
+PASS physical forest lower trail reaches estate sign
+PASS E opens actual estate and correct spawn
+PASS unowned estate shows actual unbuilt plots, no fake hall or staff
+PASS actual WASD reaches deed board via open road
+PASS E deed opens management and freezes
+PASS insufficient initial build materials disable purchase
+PASS disabled purchase causes no loss
+PASS actual purchase materializes first hall, wall and collision
+PASS actual level 2 swaps same-footprint hall and adds walls
+PASS actual level 3 visible hall and full perimeter
+PASS actual hire button displays independent Old Zhou
+PASS all four actual build buttons replace plots with independent facility art/solid foundations
+PASS disable control reflects paused facility art and label
+PASS reenable restores active facility visual
+PASS actual supply buttons fill estate store
+PASS built hall foundation physically blocks movement
+PASS built farm footprint physically blocks movement
+PASS actual E facility access opens same estate panel
+PASS actual E Old Zhou is usable
+PASS actual daily planting changes independent farm PNG
+PASS actual next-day harvest restores soil visual and real warehouse
+PASS estate actual winter variant and snow layer
+PASS actual return E restores safe forest spawn
+PASS actual reentry rebuilds saved estate stage, facilities, steward and production
+PASS save actual legal estate position
+PASS continue restores exact estate location and stage
+V0.8 WORLD 29/29 passed

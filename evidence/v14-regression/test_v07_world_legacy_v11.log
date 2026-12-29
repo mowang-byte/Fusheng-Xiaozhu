@@ -1,0 +1,30 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS start home in original spring sun
+PASS independent actual spring petal PNGs
+PASS actual day rollover triggers rain particles
+PASS rain naturally wets home seedling without watering can use
+PASS rain particle physically moves
+PASS real bag freezes weather particle motion
+PASS weather resumes after actual Esc
+PASS actual summer boundary replaces eligible tree canvases
+PASS summer texture replacement preserves exact tree anchors/scales
+PASS actual autumn boundary uses independent autumn variants and leaves
+PASS old spring-only petals hidden in autumn
+PASS winter boundary changes tree textures and ground snow patches
+PASS actual snow overlay lies between tile layer and foot-sorted objects
+PASS winter seventh actual day emits independent falling snow
+PASS cross-year rollover restores original spring textures and removes snow
+PASS legacy spring petals restored
+PASS physical bridge and E rebuild seasonal village
+PASS ordinary day festival flags hidden
+PASS actual spring fourteenth rollover shows independent festival flags and lanterns
+PASS actual E at village board opens festival panel and freezes
+PASS next day hides festival props
+PASS nonfestival board remains usable as calendar
+PASS existing shop route preserved, no indoor snow/tint
+PASS return village resumes outdoor snow
+PASS forest actual map uses independent winter pine/shrub variants and snow
+PASS forest through village returns seasonal home
+PASS actual rear yard route applies winter assets
+V0.7 WORLD 27/27 passed

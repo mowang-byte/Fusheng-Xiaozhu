@@ -1,0 +1,354 @@
+{
+  "fence": {
+    "id": "fence",
+    "name": "木栅栏",
+    "description": "围出庭院小区，R改变横竖方向。",
+    "cost": {
+      "wood": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": true,
+    "sprite": "build_fence_h",
+    "category": "室外",
+    "sprite_rotated": "build_fence_v"
+  },
+  "stone_path": {
+    "id": "stone_path",
+    "name": "石板路",
+    "description": "铺设装饰石板，行走不受阻。",
+    "cost": {
+      "stone": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": false,
+    "rotate": false,
+    "sprite": "build_stone_path",
+    "category": "地面"
+  },
+  "lamp": {
+    "id": "lamp",
+    "name": "庭院灯",
+    "description": "温暖的小灯，实体设施。",
+    "cost": {
+      "wood": 1,
+      "stone": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_lamp",
+    "category": "装饰"
+  },
+  "bench": {
+    "id": "bench",
+    "name": "木长凳",
+    "description": "可改变横竖方向的歇脚长凳。",
+    "cost": {
+      "wood": 2
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": true,
+    "sprite": "build_bench_h",
+    "category": "装修",
+    "sprite_rotated": "build_bench_v"
+  },
+  "flower_pot": {
+    "id": "flower_pot",
+    "name": "花盆",
+    "description": "石盆配上绿草，点缀庭院。",
+    "cost": {
+      "stone": 1,
+      "herb": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_flower_pot",
+    "category": "装修"
+  },
+  "rug": {
+    "id": "rug",
+    "name": "编织地毯",
+    "description": "竹纤维编织，允许角色踏上。",
+    "cost": {
+      "fiber": 2
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": false,
+    "rotate": false,
+    "sprite": "build_rug",
+    "category": "装修"
+  },
+  "coop": {
+    "id": "coop",
+    "name": "鸡舍",
+    "description": "室外2×2，最多养两只鸡。",
+    "cost": {
+      "wood": 4,
+      "stone": 2
+    },
+    "size": [
+      2,
+      2
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_coop",
+    "category": "养殖"
+  },
+  "moon_gate": {
+    "id": "moon_gate",
+    "name": "月洞门",
+    "description": "中式园门，装点庭院。",
+    "cost": {
+      "stone": 4,
+      "wood": 2
+    },
+    "size": [
+      2,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_moon_gate",
+    "category": "景观"
+  },
+  "bamboo_screen": {
+    "id": "bamboo_screen",
+    "name": "竹屏风",
+    "description": "竹编屏风，形成院落空间。",
+    "cost": {
+      "fiber": 4,
+      "wood": 2
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_bamboo_screen",
+    "category": "景观"
+  },
+  "stone_lantern": {
+    "id": "stone_lantern",
+    "name": "石灯笼",
+    "description": "日夜可见的庭院石灯。",
+    "cost": {
+      "stone": 3
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_stone_lantern",
+    "category": "景观"
+  },
+  "lotus_basin": {
+    "id": "lotus_basin",
+    "name": "莲花水缸",
+    "description": "以莲藕为材料，打造可观赏的水缸。",
+    "cost": {
+      "stone": 3,
+      "lotus_root": 1
+    },
+    "size": [
+      2,
+      2
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_lotus_basin",
+    "category": "景观"
+  },
+  "tea_table": {
+    "id": "tea_table",
+    "name": "茶席",
+    "description": "木制茶桌，适合和竹屏或坐席相邻。",
+    "cost": {
+      "wood": 4,
+      "fiber": 2
+    },
+    "size": [
+      2,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_tea_table",
+    "category": "园林"
+  },
+  "viewing_pavilion": {
+    "id": "viewing_pavilion",
+    "name": "观景小亭",
+    "description": "灰瓦小亭，与水景、石径共同组成停步赏景的空间。",
+    "cost": {
+      "wood": 8,
+      "stone": 5
+    },
+    "size": [
+      2,
+      2
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_viewing_pavilion",
+    "category": "园林"
+  },
+  "bamboo_lattice": {
+    "id": "bamboo_lattice",
+    "name": "竹影格栅",
+    "description": "带竹编纹理的园林屏障，与茶席形成相对私密的角落。",
+    "cost": {
+      "fiber": 3,
+      "wood": 2
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_bamboo_lattice",
+    "category": "园林"
+  },
+  "garden_rock": {
+    "id": "garden_rock",
+    "name": "叠石景",
+    "description": "以不同石块叠出的园林山石。",
+    "cost": {
+      "stone": 4
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_garden_rock",
+    "category": "园林"
+  },
+  "willow_planter": {
+    "id": "willow_planter",
+    "name": "垂柳盆景",
+    "description": "小型垂柳景观，适合沿水景布置。",
+    "cost": {
+      "wood": 2,
+      "stone": 2,
+      "herb": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_willow_planter",
+    "category": "园林"
+  },
+  "pebble_path": {
+    "id": "pebble_path",
+    "name": "卵石小径",
+    "description": "可走过的细石曲径，与园灯相邻更有意境。",
+    "cost": {
+      "stone": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": false,
+    "rotate": false,
+    "sprite": "build_pebble_path",
+    "category": "园林"
+  },
+  "flower_bed": {
+    "id": "flower_bed",
+    "name": "花圃",
+    "description": "两格花草，适合与小径、盆景组成一段院落景色。",
+    "cost": {
+      "stone": 2,
+      "herb": 2
+    },
+    "size": [
+      2,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_flower_bed",
+    "category": "园林"
+  },
+  "hanging_lantern": {
+    "id": "hanging_lantern",
+    "name": "檐灯",
+    "description": "木柱悬灯，沿园径营造夜间氛围。",
+    "cost": {
+      "wood": 2,
+      "fiber": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": true,
+    "rotate": false,
+    "sprite": "build_hanging_lantern",
+    "category": "园林"
+  },
+  "garden_arch": {
+    "id": "garden_arch",
+    "name": "竹木花架",
+    "description": "可穿过的竹木架，连接两个造景空间。",
+    "cost": {
+      "wood": 4,
+      "fiber": 3
+    },
+    "size": [
+      2,
+      1
+    ],
+    "solid": false,
+    "rotate": false,
+    "sprite": "build_garden_arch",
+    "category": "园林"
+  },
+  "stepping_stone": {
+    "id": "stepping_stone",
+    "name": "踏石",
+    "description": "可通行的单格踏石，适合水景和花圃旁。",
+    "cost": {
+      "stone": 1
+    },
+    "size": [
+      1,
+      1
+    ],
+    "solid": false,
+    "rotate": false,
+    "sprite": "build_stepping_stone",
+    "category": "园林"
+  }
+}

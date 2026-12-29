@@ -1,0 +1,117 @@
+PASS core-02
+PASS core-01
+PASS core-04
+PASS core-03
+PASS core-06
+PASS core-05
+PASS core-08
+PASS core-07
+PASS core-09
+PASS v11-core
+PASS new-crops
+PASS core-10
+PASS v13-core
+PASS balance
+PASS stress
+PASS old-world-v12
+PASS test_v14_core_garden
+PASS v14-natural-garden
+PASS v14-garden-stress
+PASS v14-audio
+PASS test_v14_garden
+PASS test_v14_capacity
+PASS test_v14_main_garden
+PASS test_v14_world
+PASS new-narrative
+PASS new-homestead
+PASS v14-hud
+FAIL new-title-v13 (1)
+PASS new-audio-v13
+PASS new-hud
+PASS world-v11
+PASS new-world
+PASS new-market
+PASS new-audio
+FAIL old-hud-v12 (1)
+PASS new-title
+PASS old-audio
+PASS hud-hud_smoke
+PASS hud-test_v02_hud_v04
+PASS hud-test_v03_hud_v05
+PASS hud-test_v06_hud
+PASS hud-test_v07_hud
+PASS hud-test_v04_hud
+PASS hud-test_v05_hud
+PASS hud-test_v10_hud
+PASS hud-test_v08_hud
+PASS hud-test_v11_hud
+PASS hud-test_v09_hud
+PASS test_v02_world_legacy_v11
+PASS hud-test_v12_hud
+PASS hud-test_v13_hud
+PASS test_v03_world_v09_legacy_v11
+PASS test_v05_world_legacy_v11
+PASS test_v07_world_legacy_v11
+PASS test_v06_world_legacy_v11
+PASS test_v04_world_legacy_v11
+PASS test_v03_visual_legacy_v11
+PASS test_v09_world_legacy_v11
+PASS test_v08_world_legacy_v11
+PASS test_v10_world_legacy_v11
+PASS test_v05_visual_legacy_v11
+PASS test_v07_visual_legacy_v11
+PASS test_v06_visual_legacy_v11
+PASS test_v04_visual_legacy_v11
+PASS world-smoke
+PASS test_menu_flow
+PASS test_v09_visual_legacy_v11
+PASS test_v08_visual_legacy_v11
+PASS test_ambience
+PASS test_v03_map_menu
+PASS test_integration
+PASS test_v04_map_menu
+PASS test_v05_yard_menu
+PASS test_v06_shop_menu
+PASS test_v07_calendar_menu
+PASS test_v08_estate_menu
+PASS test_v10_corrupt_cfg
+PASS test_v10_settings_menu
+PASS test_v09_shrine_menu
+
+Summary:
+balance.log:NATURAL RESULT 176/176
+core-01.log:RESULT 42/42 passed
+core-02.log:RESULT 56/56 passed
+core-03.log:RESULT 57/57 passed
+core-04.log:RESULT 51/51 passed
+core-05.log:RESULT 61/61 passed
+core-06.log:RESULT 65/65 passed
+core-07.log:RESULT 182/182 passed
+core-08.log:RESULT 61/61 passed
+core-09.log:RESULT 64/64 passed
+core-10.log:RESULT 139/139 passed
+hud-hud_smoke.log:HUD_SMOKE failures=0
+initial-v12-catalog-fixture.log:FAIL 11 construction choices
+initial-v13-version-fixture.log:FAIL title version and actual default entry
+initial-v13-version-fixture.log:FAIL new tea save/title continued exact region
+initial-v13-version-fixture.log:FAIL negative-coordinate actual save/title reload
+initial-v13-version-fixture.log:FAIL new creek save/title reload
+new-crops.log:RESULT 142/142 passed
+stress.log:FIXTURE STRESS RESULT 6568/6568
+test_ambience.log:AMBIENCE RESULT 9/9 passed
+test_integration.log:RESULT 33/33 passed
+test_menu_flow.log:MENU_SMOKE 24/24
+test_v03_map_menu.log:MAP MENU SMOKE 11/11
+test_v03_visual_legacy_v11.log:V03 VISUAL RESULT 8/8 passed
+test_v04_visual_legacy_v11.log:V04 VISUAL RESULT 11/11 passed
+test_v05_visual_legacy_v11.log:V05 VISUAL RESULT 11/11 passed
+test_v06_visual_legacy_v11.log:V06 VISUAL RESULT 11/11 passed
+test_v07_visual_legacy_v11.log:V07 VISUAL RESULT 10/10 passed
+test_v08_visual_legacy_v11.log:V08 VISUAL RESULT 17/17 passed
+test_v09_visual_legacy_v11.log:V09 VISUAL RESULT 25/25 passed
+test_v14_capacity.log:RESULT 3/3 passed
+test_v14_core_garden.log:RESULT 54/54 passed
+v11-core.log:RESULT 52/52 passed
+v13-core.log:RESULT 74/74 passed
+v14-garden-stress.log:V14_GARDEN_FIXTURE_RESULT 932/932
+v14-natural-garden.log:NATURAL RESULT 340/340

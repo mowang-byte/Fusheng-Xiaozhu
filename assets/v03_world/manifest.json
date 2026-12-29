@@ -1,0 +1,180 @@
+{
+  "source": "原创程序化像素绘制，以 A.png 风格为参考，不裁剪/重采样/合成 A.png",
+  "generation": "Python3 + Pillow; deterministic native pixel grid",
+  "tile_size": 32,
+  "sprites": {
+    "village_ground": {
+      "file": "village_ground.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "村庄绿色地砖",
+      "collision_hint": null
+    },
+    "ground_stone": {
+      "file": "ground_stone.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "青石砖路，独立32px可平铺",
+      "collision_hint": null
+    },
+    "ground_stone_1": {
+      "file": "ground_stone_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "青石砖路，独立32px可平铺",
+      "collision_hint": null
+    },
+    "ground_stone_2": {
+      "file": "ground_stone_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "青石砖路，独立32px可平铺",
+      "collision_hint": null
+    },
+    "stone_moss": {
+      "file": "stone_moss.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "石路边零散草苔",
+      "collision_hint": null
+    },
+    "village_lantern": {
+      "file": "village_lantern.png",
+      "size": [
+        20,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "独立红灯笼，可叠夜灯光晕",
+      "collision_hint": null
+    },
+    "village_house": {
+      "file": "village_house.png",
+      "size": [
+        126,
+        108
+      ],
+      "anchor": "bottom-center",
+      "description": "白墙灰瓦民居，木格窗、深色木门、石阶",
+      "collision_hint": [
+        -52,
+        -23,
+        104,
+        20
+      ]
+    },
+    "village_shop": {
+      "file": "village_shop.png",
+      "size": [
+        170,
+        126
+      ],
+      "anchor": "bottom-center",
+      "description": "林婶杂货铺：灰瓦、朱红米色彩篷、商品筐、木柜台",
+      "collision_hint": [
+        -75,
+        -26,
+        150,
+        22
+      ]
+    },
+    "village_carpenter": {
+      "file": "village_carpenter.png",
+      "size": [
+        170,
+        126
+      ],
+      "anchor": "bottom-center",
+      "description": "陆木匠工坊：灰瓦、木料堆、工具背景、工作台与青布帘",
+      "collision_hint": [
+        -75,
+        -26,
+        150,
+        22
+      ]
+    },
+    "village_gate": {
+      "file": "village_gate.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "村口木构牌楼，中央通行、双柱基座",
+      "collision_hint": [
+        [
+          -38,
+          -10,
+          20,
+          9
+        ],
+        [
+          20,
+          -10,
+          20,
+          9
+        ]
+      ]
+    },
+    "village_notice": {
+      "file": "village_notice.png",
+      "size": [
+        36,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "公告栏/路线牌：木构、瓦帽、纸示、方向箭头",
+      "collision_hint": [
+        -12,
+        -6,
+        24,
+        5
+      ]
+    },
+    "village_goods": {
+      "file": "village_goods.png",
+      "size": [
+        44,
+        36
+      ],
+      "anchor": "bottom-center",
+      "description": "商铺外独立商品木箱",
+      "collision_hint": [
+        -16,
+        -10,
+        32,
+        9
+      ]
+    },
+    "village_flowerbed": {
+      "file": "village_flowerbed.png",
+      "size": [
+        48,
+        30
+      ],
+      "anchor": "bottom-center",
+      "description": "石边花坛：粉花与淡黄春花",
+      "collision_hint": [
+        -19,
+        -7,
+        38,
+        6
+      ]
+    }
+  }
+}

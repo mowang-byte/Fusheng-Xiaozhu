@@ -1,0 +1,20 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS genuine schema 1 file
+PASS load successful
+PASS every old persisted field preserved
+PASS new schema thirteen
+PASS previous player cohort remains correct
+PASS additive market defaults
+PASS additive V1.3 life state
+PASS old player unpurchased investment defaults
+PASS new residents not artificially befriended
+PASS additive V1.4 garden state
+PASS new catalog entries default
+PASS old bytes unchanged after loading
+PASS exact continuation from schema thirteen
+PASS corrupt upgraded main recovers old genuine backup
+PASS recovery equals migration
+PASS backup bytes still unchanged
+PASS normal re-save unchanged
+RESULT v14 migration schema1 restart: 17/17 passed

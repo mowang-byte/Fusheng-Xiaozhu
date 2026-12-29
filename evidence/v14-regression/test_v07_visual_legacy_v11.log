@@ -1,0 +1,13 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual spring original independent trees
+PASS live summer tree sprite replacements
+PASS season texture paths and dimensions match originals
+PASS actual autumn replacement and leaf particles
+PASS winter snowy assets and precipitation
+PASS weather particle motion freezes with menu
+PASS spring restores original textures, rain overlays real sprites
+PASS rain has real farming effect on seedlings
+PASS new village visual reflects same actual rain
+PASS actual indoor shop remains dry
+V07 VISUAL RESULT 10/10 passed

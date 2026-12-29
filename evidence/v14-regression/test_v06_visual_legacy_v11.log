@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home no fallback textures
+PASS village including shop entry sign no fallback
+PASS true separate shop TileMapLayer and y-sort
+PASS shop camera follows player
+PASS unowned store no staged fake employees/customer
+PASS real inventory adds visual goods
+PASS actual employees shown at assigned jobs
+PASS committed sale triggers genuine customer feedback and removes stock
+PASS production and sale update warehouse/display visuals
+PASS all shop scene textures incl real product staff no fallback
+PASS reenter shows persistent warehouse without fake repeat customer
+V06 VISUAL RESULT 11/11 passed

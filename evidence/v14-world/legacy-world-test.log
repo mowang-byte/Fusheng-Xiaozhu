@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Main fresh home
+PASS WASD walk home to new rear gate
+PASS E rear gate opens actual yard tile map
+PASS K opens real twenty-one-item construction directory
+PASS directory blocks underlying world clicks
+PASS real chosen catalog button enters bench placement
+PASS actual R rotates bench
+PASS red ghost explains protected lane
+PASS protected lane click loses no materials
+PASS green 32px ghost on eligible patio
+PASS real left click places rotated bench and spends exactly two wood
+PASS deferred solid collider and rotated authored PNG exist
+PASS overlap click rejected without loss
+PASS material shortage rejected by world ghost
+PASS footprint cannot be built under player
+PASS Esc cancels placement before pause
+PASS X demolishes and refunds with collider removed
+PASS physical WASD is blocked by solid fence footprint
+PASS walk freely through independently rendered stone tile
+PASS coop cannot be placed on patio
+PASS actual mouse builds 2x2 coop in outdoor zone
+PASS near coop E opens actual animal HUD
+PASS actual add/feeding HUD consumes one chick/feed
+PASS independent animated chick visible at coop
+PASS first fed day grows adult art, no egg
+PASS fed adult next day produces one egg
+PASS actual collect HUD grants one egg
+PASS X cannot dismantle occupied coop
+PASS actual E returns home at correct safe spawn
+PASS yard re-entry reconstructs saved facilities and animals
+V0.5 WORLD 30/30 passed

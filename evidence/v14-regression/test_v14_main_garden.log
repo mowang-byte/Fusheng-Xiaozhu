@@ -1,0 +1,18 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS V1.4 title metadata actual
+PASS actual first user intro
+PASS normal survival start no grants
+PASS old actual yard map unchanged
+PASS actual old area build
+PASS actual expansion modal ready
+PASS actual GUI button purchase/rebuild east yard
+PASS deferred rebuild retires views/closes modal/unfreezes
+PASS old position/building retained and expanded camera limits
+PASS actual expanded-area spatial theme
+PASS actual expanded-area claim and scheduled visitor
+PASS title continue rebuilds actual expanded yard
+PASS expanded coordinates/state/bytes exact continue
+PASS yard travel remains
+PASS reenter garden retains expanded layout and visitor
+V1.4 MAIN GARDEN 15/15

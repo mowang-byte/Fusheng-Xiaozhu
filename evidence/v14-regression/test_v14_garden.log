@@ -1,0 +1,42 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual six theme config/known building+reward ids
+PASS fresh garden defaults unexpanded
+PASS empty/non-yard cannot invite
+PASS day gate expansion rejected
+PASS old yard rejects east build before expansion
+PASS actual expansion exact cost
+PASS expansion repeat atomic
+PASS east legal cell and protected row real
+PASS scattered path counts fail actual geometry
+PASS straight path fails required bend
+PASS lamp by disconnected path cannot fake matched same component
+PASS actual turned connected moon path qualifies
+PASS real one-time theme reward
+PASS repeat theme no state change
+PASS invitation scheduled next day not instant
+PASS weekly invite repeat rejected
+PASS tomorrow before 09 not present
+PASS actual invited resident override present
+PASS layout removal makes visit unavailable
+PASS restored layout restores scheduled visit
+PASS actual visitor reward once
+PASS visitor double claim atomic
+PASS demolish/rebuild doesn't reset theme reward
+PASS visitor leaves and routine resumes
+PASS rolling seven-day invitation available
+PASS expired same-day invitation cannot pay
+PASS different anchors cannot combine unrelated partial layouts
+PASS actual bamboo tea-seat theme
+PASS multi-cell pavilion/lotus edge distance theme
+PASS actual rock-flower path theme
+PASS same-side lamps fail opposite geometry
+PASS opposite lantern corridor theme
+PASS distinct adjacent bamboo/flower/path theme
+PASS all six claimed, persisted strict state
+PASS schema13 exact state, expansion/claims/visit persistence
+PASS duplicate claims invalid save
+PASS wrong invited resident invalid save
+PASS full bag theme reward rejection atomic
+PASS clear capacity and real reward succeeds
+V1.4 GARDEN 39/39

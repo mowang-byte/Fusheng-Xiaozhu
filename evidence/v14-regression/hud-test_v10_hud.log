@@ -1,0 +1,34 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new game no forced tutorial
+PASS initial guidance prioritizes existing mature crop
+PASS real F1 opens optional guide and freezes
+PASS guide uses natural game state
+PASS M cannot replace active help
+PASS keys tab actual click
+PASS all seven gameplay tips tab
+PASS Esc closes help
+PASS M real map nine nodes eight real links
+PASS current marker home
+PASS exact core route home to ancient ferry
+PASS click destination gives actual first road
+PASS destination click never teleports
+PASS yard direct route
+PASS F1 cannot replace map
+PASS M toggles map closed
+PASS real harvest advances guide to trade
+PASS E trade
+PASS real first sale advances guide to resident
+PASS actual E route village
+PASS real map button and current marker rebuild after travel
+PASS real shop adjacency and landmark
+PASS real resident conversation advances guidance
+PASS actual help button dynamic story next step
+PASS actual E storyteller
+PASS real chapter one advances guide to NPC quest
+PASS old N preserved
+PASS old J preserved
+PASS old L preserved
+PASS old B preserved
+PASS all modal closing frees time
+HUD_V10 passes=31 failures=0

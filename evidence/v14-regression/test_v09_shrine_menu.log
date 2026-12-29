@@ -1,0 +1,28 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS non-adjacent shrine rejected
+PASS N opens journal and freezes actual game
+PASS Esc closes journal before pause
+PASS first cabbage sale
+PASS village storyteller opens story panel
+PASS chapter1 branch actual reward
+PASS complete actual wood quest
+PASS open actual shop for chapter2
+PASS chapter2 branch actual reward
+PASS purchase estate for chapter3
+PASS estate to shrine correct spawn and story visit
+PASS shrine season visual rebuilt
+PASS shrine plaque opens story panel
+PASS chapter3 branch completed
+PASS shrine spring signal opens encounter
+PASS actual spring encounter reward
+PASS travel blocked during encounter
+PASS shrine outdoor winter snow
+PASS Esc pauses shrine
+PASS title preview doesn't change story/shrine
+PASS continue reconstructs exact shrine story
+PASS shrine return correct estate spawn
+PASS shop still indoor
+PASS yard still reachable
+PASS seven map roundtrip retains branch and encounter
+V0.9 SHRINE MENU 25/25

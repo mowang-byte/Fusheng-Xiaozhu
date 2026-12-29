@@ -1,0 +1,93 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual E route yard
+PASS original yard size remains locked before purchase
+PASS actual unpurchased east boundary blocks
+PASS existing old courtyard real build before expansion
+PASS actual E garden design board
+PASS actual expansion tab displays eligible cost
+PASS actual GUI purchase opens new 36×20 yard and rebuilds
+PASS real expansion cost, player and original building preserved
+PASS expanded camera limits and resumed input
+PASS actual WASD reaches purchased east plots
+PASS east scrolling camera follows player
+PASS connector footprint is illegal
+PASS east row6 protected
+PASS stationary screen mouse follows scrolling world cell
+PASS footprint spanning protected east row12 rejected
+PASS actual catalog picks tea_table
+PASS actual green ghost at east cell (22, 3)
+PASS actual mouse places tea_table
+PASS tea_table correct independent authored art / true solid setting
+PASS tea_table real footprint collider
+PASS actual catalog picks bamboo_lattice
+PASS actual green ghost at east cell (24, 3)
+PASS actual mouse places bamboo_lattice
+PASS bamboo_lattice correct independent authored art / true solid setting
+PASS bamboo_lattice real footprint collider
+PASS actual catalog picks flower_bed
+PASS actual green ghost at east cell (25, 3)
+PASS actual mouse places flower_bed
+PASS flower_bed correct independent authored art / true solid setting
+PASS flower_bed real footprint collider
+PASS actual catalog picks garden_rock
+PASS actual green ghost at east cell (31, 4)
+PASS actual mouse places garden_rock
+PASS garden_rock correct independent authored art / true solid setting
+PASS garden_rock real footprint collider
+PASS actual catalog picks willow_planter
+PASS actual green ghost at east cell (30, 4)
+PASS actual mouse places willow_planter
+PASS willow_planter correct independent authored art / true solid setting
+PASS willow_planter real footprint collider
+PASS actual catalog picks pebble_path
+PASS actual green ghost at east cell (21, 4)
+PASS actual mouse places pebble_path
+PASS pebble_path correct independent authored art / true solid setting
+PASS actual catalog picks hanging_lantern
+PASS actual green ghost at east cell (24, 5)
+PASS actual mouse places hanging_lantern
+PASS hanging_lantern correct independent authored art / true solid setting
+PASS hanging_lantern real footprint collider
+PASS actual catalog picks garden_arch
+PASS actual green ghost at east cell (20, 5)
+PASS actual mouse places garden_arch
+PASS garden_arch correct independent authored art / true solid setting
+PASS actual catalog picks stepping_stone
+PASS actual green ghost at east cell (22, 5)
+PASS actual mouse places stepping_stone
+PASS stepping_stone correct independent authored art / true solid setting
+PASS actual catalog picks viewing_pavilion
+PASS actual green ghost at east cell (28, 8)
+PASS actual mouse places viewing_pavilion
+PASS viewing_pavilion correct independent authored art / true solid setting
+PASS viewing_pavilion real footprint collider
+PASS incremental rebuild retained old unchanged holder
+PASS real adjacent tea table, lattice, bench, flower bed qualify tea retreat
+PASS real tea table collider blocks player
+PASS walkable arch lets character pass through its opening
+PASS actual winter flower variation and warm dusk lantern
+PASS season/day restore without building reconstruction
+PASS expanded ornamental pond has physical water barrier
+PASS actual theme claim records one-time reward
+PASS actual qualified invitation available
+PASS invite schedules next-day visit; no fabricated current actor
+PASS actual qualified guest appears only at scheduled visit
+PASS visitor is actual resident temporarily away from origin
+PASS actual E visitor opens feedback and reward
+PASS actual GUI guest reward once
+PASS actual E route home
+PASS actual E route village
+PASS actual E route tea_hills
+PASS invited tea master absent from origin during actual garden visit
+PASS actual E route village
+PASS actual E route home
+PASS actual E route yard
+PASS same resident appears only in actual yard
+PASS actual X removes solid east pavilion and collider
+PASS actual camera transformed X removes purchased east path
+PASS actual expanded yard save
+PASS Continue restores expansion, exact position and old building
+PASS actual E route home
+PASS expanded title/route state persists
+V14 WORLD 90/90 passed

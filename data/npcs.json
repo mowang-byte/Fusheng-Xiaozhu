@@ -1,0 +1,62 @@
+{
+  "lin": {
+    "id": "lin",
+    "name": "林婶",
+    "role": "杂货商",
+    "intro": "村口杂货铺的主人，热心爽快。",
+    "dialogue": "小友来啦！庄稼长得可好？缺了种子、柴火，来婶子铺里瞧瞧。",
+    "liked_item": "cabbage"
+  },
+  "lu": {
+    "id": "lu",
+    "name": "陆木匠",
+    "role": "木匠",
+    "intro": "擅长修梁造器，为人朴实。",
+    "dialogue": "好木料得慢慢打磨。你若在院里拾到木材石料，可别随手扔了。",
+    "liked_item": "wood"
+  },
+  "yue": {
+    "id": "yue",
+    "name": "阿月",
+    "role": "采药人",
+    "intro": "识得山野草木，常背着竹篓往来。",
+    "dialogue": "春日草木新发，正适合寻药。出门别忘了吃饭喝水，累了就歇歇。",
+    "liked_item": "herb"
+  },
+  "tea_master": {
+    "id": "tea_master",
+    "name": "顾青",
+    "role": "茶师",
+    "intro": "茶山制茶人，凡事从观叶、品香开始，话不多却耐心。",
+    "dialogue": "别急着满杯。先看茶色，再闻香。茶山的风比茶更难收藏。",
+    "liked_item": "tea_leaf",
+    "disliked_items": [
+      "fish"
+    ],
+    "preference_hint": "喜欢亲手采制的茶叶；不喜腥气沾染茶席。"
+  },
+  "boatman": {
+    "id": "boatman",
+    "name": "许渡",
+    "role": "舟人",
+    "intro": "溪谷摆渡人，记性极好，爱讲河湾里来往行人的故事。",
+    "dialogue": "走路累了就在渡头坐坐。别怕水声响，慢慢听，溪流自己也有话。",
+    "liked_item": "fish",
+    "disliked_items": [
+      "spirit_herb"
+    ],
+    "preference_hint": "喜欢新鲜鱼获；不收来路不明的山间灵草。"
+  },
+  "herbalist": {
+    "id": "herbalist",
+    "name": "闻竹",
+    "role": "草医",
+    "intro": "山野草医，熟悉溪谷草木，严谨又幽默；最重视辨认和节制采摘。",
+    "dialogue": "草药不是越多越好。看叶脉，认清根，再留下下一株。你先歇歇，喘匀了再说。",
+    "liked_item": "mountain_medicine",
+    "disliked_items": [
+      "berry"
+    ],
+    "preference_hint": "喜欢辨认清楚的山间药材；不收不明品种的野浆果。"
+  }
+}

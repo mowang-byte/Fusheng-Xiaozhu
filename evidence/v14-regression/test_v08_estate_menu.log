@@ -1,0 +1,22 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS non-adjacent estate rejected
+PASS forest to estate exact spawn
+PASS season visual reconstructed
+PASS estate signal opens management and freezes
+PASS travel blocked while estate UI open
+PASS purchase estate in actual modal
+PASS build facilities
+PASS hire steward
+PASS deposit independent estate supplies
+PASS Esc closes estate modal
+PASS winter snow visual in estate
+PASS day settlement persisted
+PASS Esc opens pause
+PASS title preview does not mutate estate
+PASS continue reconstructs exact estate and winter
+PASS estate to forest exact return spawn
+PASS shop still indoor
+PASS yard still reachable
+PASS six map roundtrip preserves estate
+V0.8 ESTATE MENU 19/19

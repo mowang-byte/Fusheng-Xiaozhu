@@ -1,0 +1,26 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS safe fresh settings defaults
+PASS separate Music/SFX buses
+PASS title settings opens without gameplay
+PASS actual 3× settings button
+PASS actual fullscreen settings button
+PASS return from fullscreen retains scale
+PASS volume sliders apply actual changes
+PASS actual independent bus volume/mute
+PASS music mute toggles
+PASS unmute restores previous volume
+PASS settings persist independently and do not create save
+PASS Esc returns to title
+PASS title F1 opens help
+PASS Esc closes title help
+PASS reload saved config restores exact values
+PASS pause settings retains frozen gameplay
+PASS pause settings scales and mutes effects independently
+PASS preference edits preserve save bytes and time
+PASS first Esc returns to pause
+PASS second Esc resumes game
+PASS reset defaults actual UI
+PASS corrupt config values fallback safely
+PASS corrupt preferences never touch game save
+V1.0 SETTINGS MENU 23/23

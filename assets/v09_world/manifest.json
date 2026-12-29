@@ -1,0 +1,315 @@
+{
+  "source": "原创程序化像素绘制，以 A.png 国风色板和透视为灵感，未裁剪/重采样/合成参考图",
+  "generation": "Python3 + Pillow, deterministic native pixel art",
+  "tile_size": 32,
+  "sprites": {
+    "shrine_ground": {
+      "file": "shrine_ground.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古渡祠山谷草地砖",
+      "collision_hint": null
+    },
+    "shrine_ground_1": {
+      "file": "shrine_ground_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古渡祠山谷草地砖",
+      "collision_hint": null
+    },
+    "shrine_ground_2": {
+      "file": "shrine_ground_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古渡祠山谷草地砖",
+      "collision_hint": null
+    },
+    "shrine_ground_3": {
+      "file": "shrine_ground_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古渡祠山谷草地砖",
+      "collision_hint": null
+    },
+    "shrine_path": {
+      "file": "shrine_path.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古祠青石古径",
+      "collision_hint": null
+    },
+    "shrine_path_1": {
+      "file": "shrine_path_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古祠青石古径",
+      "collision_hint": null
+    },
+    "shrine_path_2": {
+      "file": "shrine_path_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古祠青石古径",
+      "collision_hint": null
+    },
+    "shrine_path_3": {
+      "file": "shrine_path_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "古祠青石古径",
+      "collision_hint": null
+    },
+    "shrine_water": {
+      "file": "shrine_water.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "谷溪独立四帧流波",
+      "collision_hint": null
+    },
+    "shrine_water_1": {
+      "file": "shrine_water_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "谷溪独立四帧流波",
+      "collision_hint": null
+    },
+    "shrine_water_2": {
+      "file": "shrine_water_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "谷溪独立四帧流波",
+      "collision_hint": null
+    },
+    "shrine_water_3": {
+      "file": "shrine_water_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "谷溪独立四帧流波",
+      "collision_hint": null
+    },
+    "shrine_bank_left": {
+      "file": "shrine_bank_left.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "水岸石苔透叠层",
+      "collision_hint": null
+    },
+    "shrine_bank_right": {
+      "file": "shrine_bank_right.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "水岸石苔透叠层",
+      "collision_hint": null
+    },
+    "shrine_hall": {
+      "file": "shrine_hall.png",
+      "size": [
+        164,
+        130
+      ],
+      "anchor": "bottom-center",
+      "description": "古祠灰瓦双檐、旧白墙、深木刻门、色淡灯笼、青石台阶",
+      "collision_hint": [
+        -73,
+        -26,
+        146,
+        22
+      ]
+    },
+    "shrine_stone": {
+      "file": "shrine_stone.png",
+      "size": [
+        36,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "古祠石碑，风化刻痕、裂缝与石底苔藓",
+      "collision_hint": [
+        -14,
+        -10,
+        28,
+        9
+      ]
+    },
+    "shrine_well": {
+      "file": "shrine_well.png",
+      "size": [
+        64,
+        60
+      ],
+      "anchor": "bottom-center",
+      "description": "山泉赠饮地标：岩缝清瀑、苔石与青蓝池",
+      "collision_hint": [
+        -28,
+        -20,
+        56,
+        17
+      ]
+    },
+    "shrine_pavilion": {
+      "file": "shrine_pavilion.png",
+      "size": [
+        108,
+        100
+      ],
+      "anchor": "bottom-center",
+      "description": "故人旧信亭：重瓣灰瓦、木柱开廊、石台与旧信",
+      "collision_hint": [
+        -47,
+        -16,
+        94,
+        13
+      ]
+    },
+    "shrine_letter": {
+      "file": "shrine_letter.png",
+      "size": [
+        20,
+        16
+      ],
+      "anchor": "bottom-center",
+      "description": "独立古信小纸片，可按奇遇状态展示",
+      "collision_hint": null
+    },
+    "shrine_bridge": {
+      "file": "shrine_bridge.png",
+      "size": [
+        96,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "东西向青石桥脚木拱桥，独立可通行桥面",
+      "collision_hint": null
+    },
+    "shrine_post": {
+      "file": "shrine_post.png",
+      "size": [
+        36,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "古渡祠石基木路牌、刻屋檐与方向箭头",
+      "collision_hint": [
+        -12,
+        -7,
+        24,
+        6
+      ]
+    },
+    "shrine_gate": {
+      "file": "shrine_gate.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "古渡祠渡口木门楼、青瓦、旧匾红灯",
+      "collision_hint": [
+        [
+          -38,
+          -10,
+          20,
+          9
+        ],
+        [
+          20,
+          -10,
+          20,
+          9
+        ]
+      ]
+    },
+    "shrine_steps": {
+      "file": "shrine_steps.png",
+      "size": [
+        64,
+        28
+      ],
+      "anchor": "bottom-center",
+      "description": "古祠青石台阶，三层明暗和青苔",
+      "collision_hint": null
+    },
+    "shrine_stone_lamp": {
+      "file": "shrine_stone_lamp.png",
+      "size": [
+        24,
+        40
+      ],
+      "anchor": "bottom-center",
+      "description": "古祠石灯独立装饰",
+      "collision_hint": null
+    },
+    "shrine_incense": {
+      "file": "shrine_incense.png",
+      "size": [
+        20,
+        28
+      ],
+      "anchor": "bottom-center",
+      "description": "古朴青铜香炉、暖香点与轻烟装饰",
+      "collision_hint": null
+    },
+    "shrine_lotus": {
+      "file": "shrine_lotus.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "溪水独立莲叶与粉白莲花",
+      "collision_hint": null
+    },
+    "shrine_fern": {
+      "file": "shrine_fern.png",
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "古渡谷地阴生蕨草",
+      "collision_hint": null
+    }
+  }
+}

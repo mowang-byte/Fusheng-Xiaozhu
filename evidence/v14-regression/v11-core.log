@@ -1,0 +1,67 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS hard fresh start: day1, 8 copper, no food/produce/materials
+PASS essential tools and first two seeds only; no softlock
+PASS ruined home with 30 real goals (24 preserved)
+PASS no pre-grown crop
+PASS day gate, emergency threshold and unearned reward atomic
+PASS first day actual asset unlock gates
+PASS real early shop denied without mutation
+PASS real early estate denied without mutation
+PASS early yard build denied without mutation
+PASS actual drink increments goal
+PASS one-time location-specific discovery
+PASS actual resource goals one-time
+PASS real fresh seeds planted
+PASS ruined home stronger hunger drains actual hours
+PASS daily emergency broth at low hunger once
+PASS fresh survival save schema13
+PASS survival state exact reload and original bytes unchanged
+PASS one-time meal and goal persist
+PASS ruined home weaker rest
+DAY 2 money 18 wood 1 stone 2 home 1 hunger 78
+PASS natural overnight day2
+PASS day3 first genuine harvest/sale; day2 first shelter
+DAY 3 money 70 wood 3 stone 4 home 1 hunger 56
+PASS natural overnight day3
+DAY 4 money 74 wood 2 stone 2 home 2 hunger 62
+PASS natural overnight day4
+DAY 5 money 114 wood 4 stone 4 home 2 hunger 58
+PASS natural overnight day5
+DAY 6 money 122 wood 6 stone 6 home 2 hunger 54
+PASS natural overnight day6
+PASS day7 shop becomes available after shelter
+PASS independent day7 shop actual purchase
+DAY 7 money 75 wood 0 stone 2 home 3 hunger 58
+PASS natural overnight day7
+PASS real garden with three stone paths
+DAY 8 money 83 wood 5 stone 3 home 3 hunger 62
+PASS natural overnight day8
+DAY 9 money 123 wood 7 stone 5 home 3 hunger 66
+PASS natural overnight day9
+DAY 10 money 131 wood 9 stone 7 home 3 hunger 70
+PASS natural overnight day10
+DAY 11 money 171 wood 11 stone 9 home 3 hunger 64
+PASS natural overnight day11
+DAY 12 money 179 wood 13 stone 11 home 3 hunger 68
+PASS business independent of story, fully repaired home through ordinary play
+PASS repairs phased through day2/day4/day7
+PASS day12 estate unlocks independently
+PASS real estate purchased without story or resource injection
+ESTATE PURCHASE DAY 12
+PASS twelve or more real stage rewards obtained
+PASS schema13 normal save
+PASS all progression, original feature fields exact restart
+PASS schema rejects impossible future meal date
+PASS schema rejects unknown goal
+PASS schema rejects a reward claimed without its monotonic prerequisite
+PASS second natural route completes all three story branches and encounters on day12 without buying shop
+PASS zero-money survival fixture achieved through real purchase
+PASS zero-money starving player can recover with real emergency broth, well and wild berries
+PASS zero-money player can earn back seed/food funds without ever buying aid
+PASS full backpack keeps goal unclaimed and reward intact
+PASS reward can be retried exactly once after freeing space
+PASS legacy schema9 fixture gets unrestricted existing gameplay
+PASS old legacy fields and load bytes unchanged
+PASS save upgrades schema13 and byte-identical old backup
+RESULT 52/52 passed

@@ -1,0 +1,41 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS N story journal global read-only
+PASS journal encounter tab three entries
+PASS N journal Escape unfreezes
+PASS actual home E trade
+PASS first sale through real HUD
+PASS home E village
+PASS storyteller E with unmet conditions
+PASS no resident relation blocks story
+PASS actual resident dialogue
+PASS real quest accepted and completed
+PASS first sale plus dialogue unlock chapter1
+PASS highlight branch without granting reward
+PASS chapter1 selected and confirmed exactly once
+PASS duplicate click gives no reward
+PASS chapter2 lacks store or relation10
+PASS village E shop
+PASS actual purchase shop
+PASS chapter2 unlocked by real quest+shop
+PASS chapter2 confirms real all relation reward
+PASS wrong location rejects chapter3 and gives destination
+PASS village E forest
+PASS forest E estate
+PASS actual estate purchase
+PASS estate E shrine visited
+PASS shrine HUD hints
+PASS chapter3 at actual stone after estate
+PASS chapter3 alternate ending real reward
+PASS completed choices in read-only diary
+PASS spring E at wrong time cannot claim
+PASS spring E during morning unlock
+PASS spring rewards and disables
+PASS spring no duplicate
+PASS letter E afternoon
+PASS letter reward once
+PASS traveler E evening
+PASS traveler consumes bun and receives herb
+PASS all three encounters recorded in journal
+PASS return from shrine clean modal lifecycle
+HUD_V09 passes=38 failures=0

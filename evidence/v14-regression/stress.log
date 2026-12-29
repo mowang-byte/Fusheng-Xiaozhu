@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+FIXTURE_STRESS_METRICS crops={"cabbage":276,"lotus_root":80,"radish":168,"rice":54,"sweet_potato":48,"tea_leaf":240} recipe_ids=["pickled_radish", "tea_packet", "rice_flour", "rice_cake", "lotus_soup", "roasted_sweet_potato", "tea_drink"] contract_deliveries=63 unique_templates=17 weeks=16 price_ranges={"lotus_root":[11,18],"lotus_soup":[23,39],"pickled_radish":[18,28],"radish":[7,11],"rice":[9,15],"rice_cake":[19,31],"rice_flour":[12,20],"roasted_sweet_potato":[14,23],"sweet_potato":[8,13],"tea_drink":[29,49],"tea_leaf":[10,16],"tea_packet":[22,37]} minted_units=3452 final_coins=76318
+FIXTURE STRESS RESULT 6568/6568

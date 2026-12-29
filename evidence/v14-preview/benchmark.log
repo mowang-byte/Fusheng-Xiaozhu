@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+BENCHMARK {"fps":51.78,"load_and_5_frames_ms":1985.99,"map":"home","nodes":1467,"p50_ms":16.52,"p95_ms":32.85,"sample_frames":52,"static_memory_mb":118.19}
+BENCHMARK {"fps":60.02,"load_and_5_frames_ms":180.05,"map":"yard","nodes":250,"p50_ms":16.66,"p95_ms":17.05,"sample_frames":61,"static_memory_mb":112.61}
+BENCHMARK {"fps":60.22,"load_and_5_frames_ms":2059.65,"map":"village","nodes":1416,"p50_ms":16.67,"p95_ms":18.51,"sample_frames":61,"static_memory_mb":119.17}
+BENCHMARK {"fps":55.81,"load_and_5_frames_ms":1191.29,"map":"tea_hills","nodes":448,"p50_ms":16.66,"p95_ms":21.1,"sample_frames":56,"static_memory_mb":115.03}
+BENCHMARK {"fps":55.87,"load_and_5_frames_ms":159.17,"map":"shop","nodes":214,"p50_ms":16.67,"p95_ms":30.13,"sample_frames":58,"static_memory_mb":113.84}
+BENCHMARK {"fps":53.79,"load_and_5_frames_ms":1941.82,"map":"forest","nodes":1358,"p50_ms":15.35,"p95_ms":37.33,"sample_frames":54,"static_memory_mb":120.09}
+BENCHMARK {"fps":37.97,"load_and_5_frames_ms":822.33,"map":"creek_valley","nodes":379,"p50_ms":19.23,"p95_ms":87.45,"sample_frames":38,"static_memory_mb":115.74}
+BENCHMARK {"fps":50.53,"load_and_5_frames_ms":1290.82,"map":"estate","nodes":258,"p50_ms":17.41,"p95_ms":30.9,"sample_frames":52,"static_memory_mb":115.02}
+BENCHMARK {"fps":56.74,"load_and_5_frames_ms":1016.85,"map":"shrine","nodes":273,"p50_ms":16.01,"p95_ms":26.37,"sample_frames":57,"static_memory_mb":115.27}
+BENCHMARK {"fps":47.76,"load_and_5_frames_ms":0.0,"map":"shrine_winter","nodes":318,"p50_ms":19.63,"p95_ms":30.49,"sample_frames":49,"static_memory_mb":115.49}
+BENCHMARK {"fps":60.5,"load_and_5_frames_ms":715.86,"map":"expanded_yard_winter","nodes":601,"p50_ms":16.62,"p95_ms":20.15,"sample_frames":61,"static_memory_mb":117.51}
+BENCHMARK SUMMARY {"display":"X11","engine":"4.8-stable (official)","failures":0,"maps":11,"max_fps":60,"render_device":"llvmpipe (LLVM 19.1.7, 256 bits)","viewport":"(2560.0, 1440.0)","window":"(1280, 720)"}

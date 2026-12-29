@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS title no active seasonal module
+PASS initial actual home visual spring sun
+PASS initial calendar date unchanged
+PASS sleep to spring rain updates actual home visual
+PASS pause freezes weather particles
+PASS resuming pause restarts weather
+PASS modal freeze stops weather without tree pause
+PASS map removal and village rain reconstruction
+PASS shop indoor rain excluded
+PASS title preview no calendar/map mutation
+PASS absolute date winter snow updates home
+PASS actual outdoor snow particles
+PASS yard seasonal visual rebuilt
+PASS forest seasonal visual
+PASS shop indoor snow excluded
+PASS new year updates indoor season status
+PASS L opens social book and freezes time
+PASS Esc closes social book first
+V0.7 CALENDAR MENU 18/18

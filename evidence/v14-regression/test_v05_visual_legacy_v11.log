@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home uses actual textures including yard sign
+PASS actual yard tile map and foot sort
+PASS yard camera follows player
+PASS real visual buildings created from saved state
+PASS solid furniture and coop collide, rug does not
+PASS rotated bench uses distinct authored sprite
+PASS two independent chick animation nodes instantiated
+PASS grown flock visual nodes and daily egg state
+PASS no fallback textures on furnished and populated yard
+PASS demolished rug removed without harming coop
+PASS return home preserves yard state
+V05 VISUAL RESULT 11/11 passed

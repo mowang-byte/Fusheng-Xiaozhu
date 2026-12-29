@@ -1,0 +1,12 @@
+{
+  "days_per_season":28,
+  "seasons":["spring","summer","autumn","winter"],
+  "season_names":{"spring":"春","summer":"夏","autumn":"秋","winter":"冬"},
+  "weather_names":{"sun":"晴","rain":"雨","cloud":"阴","snow":"雪"},
+  "weather_schedule":{
+    "spring":{"rain":[7,21],"cloud":[14,28]},
+    "summer":{"rain":[7,14,21],"cloud":[28]},
+    "autumn":{"cloud":[7,21],"rain":[14]},
+    "winter":{"snow":[7,21,28],"cloud":[14]}
+  }
+}

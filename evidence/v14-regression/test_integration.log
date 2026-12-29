@@ -1,0 +1,41 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS main scene opens actual title, time stopped
+PASS new game builds actual world
+PASS HUD reflects initial state and 8 toolbar buttons
+PASS held physical D moves real player
+PASS held physical S moves real player
+PASS held physical A moves real player left
+PASS held physical W moves real player up
+wall position (130.0, 162.5748)
+PASS actual wall collider blocks upward motion
+water position (473.924, 180.0)
+PASS actual river collider blocks rightward motion
+bridge position (618.3351, 124.0)
+PASS actual bridge allows crossing creek
+PASS actual bridge allows return crossing
+PASS physical 3 selects watering can through HUD
+PASS physical E well interaction fills water and refreshes HUD
+watering state: water 5, stage { "stage": "seedling", "watered": true }
+PASS mouse click on seedling waters via real world input
+PASS repeated world click does not consume
+PASS physical B opens real 24-slot inventory
+PASS bag freezes movement and time
+PASS bag overlay blocks world click
+PASS Esc closes bag instead of opening pause
+PASS E harvest removes actual visible crop and adds inventory
+PASS E at crate opens real trade UI via world signal
+PASS trade shows quantity and price before confirmation
+PASS click actual trade confirm sells cabbage and refreshes HUD
+PASS click buy seeds updates displayed price
+PASS click buy confirmation spends exactly 4
+PASS click close trade window exits modal
+PASS close click does not dispatch world action / distance notice
+PASS E at door opens sleep confirmation
+sleep state: day 4, minute 360, plot { "stage": "mature", "watered": false }
+PASS actual confirm sleep advances once, grows crop and autosaves
+PASS Esc opens pause menu and freezes tree
+PASS Esc closes pause and unfreezes
+PASS return title removes live world and stops simulation
+PASS resume actual saved scene restores player and HUD
+RESULT 33/33 passed

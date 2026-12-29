@@ -1,0 +1,857 @@
+{
+  "origin": "All original hand-painted native pixels, no sampled concept art or outside assets",
+  "assets": {
+    "v13_world/tea_ground_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_ground_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_path_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_path_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_terrace_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_water_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_ground_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_ground_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_path_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_path_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_terrace_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_water_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_ground_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_ground_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_path_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_path_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_terrace_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_water_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_ground_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_ground_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_path_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_path_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_terrace_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_water_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_bank_left.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_bank_right.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_bush_0.png": {
+      "size": [
+        48,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_bush_1.png": {
+      "size": [
+        48,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_bush_2.png": {
+      "size": [
+        48,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_rock.png": {
+      "size": [
+        64,
+        48
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_rock.png": {
+      "size": [
+        72,
+        56
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_steps.png": {
+      "size": [
+        64,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_fence.png": {
+      "size": [
+        64,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_pavilion.png": {
+      "size": [
+        112,
+        100
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_kiln.png": {
+      "size": [
+        72,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/tea_drying.png": {
+      "size": [
+        64,
+        52
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_boat.png": {
+      "size": [
+        100,
+        50
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_pier.png": {
+      "size": [
+        96,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_bridge.png": {
+      "size": [
+        128,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_reed.png": {
+      "size": [
+        40,
+        48
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_lily.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/valley_willow.png": {
+      "size": [
+        112,
+        124
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/resource_wild_tea.png": {
+      "size": [
+        36,
+        34
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/resource_river_reed.png": {
+      "size": [
+        34,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/resource_mountain_medicine.png": {
+      "size": [
+        36,
+        36
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/tea_master.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/tea_master_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/boatman.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/boatman_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/herbalist.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/herbalist_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/lin.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/lin_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/lu.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/lu_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/yue.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/yue_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/zhou.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/zhou_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/storyteller.png": {
+      "size": [
+        384,
+        256
+      ],
+      "anchor": "64px grid foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_actors/storyteller_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/item_wild_tea.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/item_river_reed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/item_mountain_medicine.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/item_wild_tea_brew.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/item_reed_basket.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/item_mountain_tonic.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/reservoir_tier1.png": {
+      "size": [
+        48,
+        56
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_world/reservoir_tier2.png": {
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/tea_hills.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    },
+    "v13_ui/creek_valley.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "source": "V1.3 original native pixels; derived character front poses explicitly noted in README"
+    }
+  }
+}

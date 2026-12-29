@@ -1,0 +1,150 @@
+{
+  "purchase_cost": 80,
+  "stock_prices": {
+    "cabbage": {
+      "base_price": 16
+    },
+    "wood": {
+      "base_price": 5
+    },
+    "fish": {
+      "base_price": 10
+    },
+    "bun": {
+      "base_price": 10
+    },
+    "grilled_fish": {
+      "base_price": 18
+    },
+    "veggie_soup": {
+      "base_price": 15
+    },
+    "egg": {
+      "base_price": 8
+    },
+    "plank": {
+      "base_price": 14
+    },
+    "dried_herb": {
+      "base_price": 16
+    },
+    "egg_basket": {
+      "base_price": 18
+    },
+    "radish": {
+      "base_price": 12
+    },
+    "rice": {
+      "base_price": 15
+    },
+    "lotus_root": {
+      "base_price": 17
+    },
+    "sweet_potato": {
+      "base_price": 13
+    },
+    "tea_leaf": {
+      "base_price": 16
+    },
+    "rice_flour": {
+      "base_price": 20
+    },
+    "rice_cake": {
+      "base_price": 28
+    },
+    "pickled_radish": {
+      "base_price": 26
+    },
+    "lotus_soup": {
+      "base_price": 34
+    },
+    "roasted_sweet_potato": {
+      "base_price": 22
+    },
+    "tea_packet": {
+      "base_price": 33
+    },
+    "tea_drink": {
+      "base_price": 42
+    }
+  },
+  "production": {
+    "plank": {
+      "id": "plank",
+      "name": "木板",
+      "ingredients": {
+        "wood": 2
+      },
+      "output": {
+        "id": "plank",
+        "count": 1
+      },
+      "hours": 2
+    },
+    "dried_herb": {
+      "id": "dried_herb",
+      "name": "干草药",
+      "ingredients": {
+        "herb": 2
+      },
+      "output": {
+        "id": "dried_herb",
+        "count": 1
+      },
+      "hours": 2
+    },
+    "egg_basket": {
+      "id": "egg_basket",
+      "name": "鸡蛋篮",
+      "ingredients": {
+        "egg": 2,
+        "fiber": 1
+      },
+      "output": {
+        "id": "egg_basket",
+        "count": 1
+      },
+      "hours": 2
+    },
+    "rice_flour": {
+      "id": "rice_flour",
+      "name": "米粉",
+      "ingredients": {
+        "rice": 1
+      },
+      "output": {
+        "id": "rice_flour",
+        "count": 1
+      },
+      "hours": 2
+    },
+    "tea_packet": {
+      "id": "tea_packet",
+      "name": "青茶包",
+      "ingredients": {
+        "tea_leaf": 2
+      },
+      "output": {
+        "id": "tea_packet",
+        "count": 1
+      },
+      "hours": 2
+    }
+  },
+  "staff": {
+    "afu": {
+      "id": "afu",
+      "name": "阿福",
+      "hire_cost": 25,
+      "wage": 5,
+      "description": "店伙计，善于整理货架和接待顾客。"
+    },
+    "aning": {
+      "id": "aning",
+      "name": "阿宁",
+      "hire_cost": 30,
+      "wage": 6,
+      "description": "工坊帮工，做事细致有条理。"
+    }
+  }
+}

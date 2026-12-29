@@ -1,0 +1,15 @@
+{
+  "levels":{
+    "1":{"level":1,"name":"初建山庄","cost":{"coins":120,"items":{"wood":5,"stone":4}}},
+    "2":{"level":2,"name":"兴盛山庄","cost":{"coins":80,"items":{"wood":5,"stone":3}}},
+    "3":{"level":3,"name":"繁荣山庄","cost":{"coins":120,"items":{"plank":4,"stone":6}}}
+  },
+  "facilities":{
+    "farm":{"id":"farm","name":"山庄农田","description":"管事每日播种或收获，初日播种次日收获。","level":1,"cost":{"wood":3,"stone":2},"inputs":{"cabbage_seed":2},"output":{"id":"cabbage","count":2}},
+    "lumber":{"id":"lumber","name":"采木场","description":"管事每天采集两份木材。","level":1,"cost":{"wood":4},"inputs":{},"output":{"id":"wood","count":2}},
+    "coop":{"id":"coop","name":"山庄鸡舍","description":"每日消耗一份谷料，产出两枚鸡蛋。","level":2,"cost":{"wood":4,"stone":3},"inputs":{"feed":1},"output":{"id":"egg","count":2}},
+    "mill":{"id":"mill","name":"木材工坊","description":"每日消耗两份木材，产出一份木板。","level":3,"cost":{"plank":3,"stone":4},"inputs":{"wood":2},"output":{"id":"plank","count":1}}
+  },
+  "steward":{"name":"老周","hire_cost":40,"wage":8,"description":"负责已启用的山庄设施，每个有工作设施的日结收取工资。"},
+  "capacity":{"supplies":50,"warehouse":40,"shop_auto_ship":100}
+}

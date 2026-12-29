@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS maximum-layout fixture buys expansion
+PASS all 294 buildable cells occupied by actual placements; schema valid
+PASS max occupancy expanded garden save/reload exact
+MAX GARDEN 294 cells / 292 entities, placements 152 ms, summary avg 9.7507 ms max 14.127 ms, save 13.558 ms load 6.069 ms
+RESULT 3/3 passed

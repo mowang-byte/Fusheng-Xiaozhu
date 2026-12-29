@@ -1,0 +1,45 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS initial time and coins
+PASS 24 slots and stable hotbar references
+PASS 12 plots in initial phases
+PASS empty watering can rejected without cost
+PASS well fills 6
+PASS watering one seedling costs 2 stamina and 1 water
+PASS same plot cannot water twice
+PASS frozen menu blocks world actions
+PASS frozen time does not advance
+PASS three seconds does not tick
+PASS six seconds advances ten minutes
+PASS harvest creates exactly one cabbage
+PASS sell first cabbage and get reward once
+PASS first save
+PASS load exact saved state and reward flag
+PASS second sale gives 12 only
+PASS seed purchase gives correct price
+PASS hoe transforms wild plot
+PASS seed consumes one
+PASS water new seed
+PASS sleep settles and saves
+PASS watered crop advances one stage, dry crop unchanged
+PASS every watered mark clears
+PASS water seedling on next day
+PASS seedling becomes mature on next day
+PASS grown crop harvested
+PASS midnight rollover once
+PASS next tick does not repeat rollover
+PASS first chop per day
+PASS duplicate chop rejected without cost
+PASS next day stump replenishes
+PASS bun recovery caps both attributes
+PASS zero hunger doubles cost; insufficient energy rejects
+PASS double energy applies
+PASS harvest works at zero stamina
+PASS food reduced by three per hour
+PASS full inventory cannot lose mature crop
+PASS unaffordable purchase does not charge
+PASS write test archive for backup
+PASS rotate valid backup before replacing
+PASS corrupt main restored from previous valid backup
+PASS valid recovered state can replace corrupt main
+RESULT 42/42 passed

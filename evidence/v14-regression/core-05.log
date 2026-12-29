@@ -1,0 +1,64 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS twenty-one facilities and empty stable construction state
+PASS shop contains chicken/feed/egg prices
+PASS construction and animal actions blocked outside yard
+PASS home to yard proper spawn
+PASS travel preserves all original fields
+PASS yard adjacent only to home
+PASS invalid kind/rotation zero loss
+PASS outside/protected row refused (3, 2)
+PASS outside/protected row refused (18, 2)
+PASS outside/protected row refused (4, 1)
+PASS outside/protected row refused (4, 10)
+PASS outside/protected row refused (4, 6)
+PASS outside/protected row refused (17, 6)
+PASS coop all footprint cells must be outdoor legal area
+PASS placed directly beneath player rejected
+PASS player near footprint edge rejected with tolerance
+PASS frozen modal cannot place
+PASS fence rotated and exact wood deducted
+PASS all facility types reject overlapping footprint
+PASS all twenty-one facilities built with monotonic IDs
+PASS floor and physical facilities classified
+PASS find by every cell of multi-tile crop footprint
+PASS coop footprint overlap refused
+PASS frozen remove blocked
+PASS remove refunds exact materials and never reuses ID
+PASS replacement gets new stable ID
+PASS empty coop can demolish
+PASS yard returning via home preserves existing route
+PASS actual store buys 3 chickens and 1 feed
+PASS non-coop calls rejected
+PASS two chickens added from inventory while modal frozen
+PASS capacity/insufficient feed/no eggs all atomic
+PASS feed both children all or nothing, exact quantity
+PASS same-day repeat feeding does not charge
+PASS coop_info snapshot isolated
+PASS cannot demolish while chickens remain
+PASS yard exit returns to correct home spawn
+PASS fed chicks grow after a day with no egg
+PASS coop mutations restricted to yard
+PASS adult feeding consumes two feed
+PASS two fed adult chickens produce two eggs
+PASS unfed adults do not produce or die, existing eggs retained
+PASS adult egg production accumulates across days
+PASS collect all eggs while frozen
+PASS cannot collect eggs twice
+PASS egg sales exact price
+PASS insufficient material placement doesn't spend
+PASS cannot demolish eggs-only coop
+PASS full inventory refund leaves building and all materials
+PASS one free slot cannot accept multi-material refund; no partial addition
+PASS two freed slots permit full refund
+PASS full pack collection preserves eggs
+PASS collect after freeing slot
+PASS v13 valid save
+PASS exact layout, rotation, ages, feed status/eggs and original state reload
+PASS schema rejects illegal coop placement
+PASS schema rejects overcapacity chicken record
+PASS schema rejects incorrect feed flag
+PASS schema rejects negative eggs
+PASS schema rejects reused next ID
+PASS schema rejects overlapping buildings
+RESULT 61/61 passed

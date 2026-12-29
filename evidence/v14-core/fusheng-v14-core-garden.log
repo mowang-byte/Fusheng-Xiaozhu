@@ -1,0 +1,65 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual fresh farming income purchases east expansion, no injection/commerce/story requirement
+NATURAL EXPANSION DAY 13 remaining cash 23 wood 2 stone 8
+PASS natural resources actually build qualifying moon path in expanded land
+NATURAL THEME DAY 14
+PASS natural one-time theme reward
+PASS natural earned layout invites next-day visitor
+PASS actual next-day natural visitor reward
+PASS natural expanded yard save
+PASS natural expansion and real layout exact reload
+PASS expansion wrong map denied atomically
+PASS expansion before day12 denied
+PASS east cell before expansion denied
+PASS real expansion unaffordable despite materials/day gate
+PASS paid expansion exact cost and persisted expanded flag
+PASS expansion cannot repeat or take more money
+PASS protected or out-of-range east cell (19, 2)
+PASS protected or out-of-range east cell (20, 6)
+PASS protected or out-of-range east cell (20, 12)
+PASS protected or out-of-range east cell (34, 2)
+PASS protected or out-of-range east cell (20, 18)
+PASS multi-cell footprint cannot cross reserved rows
+PASS footprint cannot bridge connector
+PASS real six layout clusters placed
+PASS full bag theme reward cannot consume one-time entitlement
+THEME moon_path true ["✓ 一座月洞门或园门", "✓ 门旁连通至少3格步道，且有一处转弯", "✓ 同一条曲径1格内有一盏园灯"]
+PASS spatial theme qualifies moon_path
+PASS one-time real reward moon_path
+THEME tea_retreat true ["✓ 一张茶席", "✓ 茶席1格内有竹屏或竹格", "✓ 茶席1格内有歇脚长凳", "✓ 茶席2格内有花盆或花圃"]
+PASS spatial theme qualifies tea_retreat
+PASS one-time real reward tea_retreat
+THEME lotus_view true ["✓ 一座观景亭", "✓ 亭边1至2格内有莲盆", "✓ 亭边1格内有步道", "✓ 亭边2格内有花水相衬"]
+PASS spatial theme qualifies lotus_view
+PASS one-time real reward lotus_view
+THEME rock_flower true ["✓ 一组园林山石", "✓ 山石2格内有花圃", "✓ 山石2格内有柳树盆景", "✓ 山石1格内有可踏步道"]
+PASS spatial theme qualifies rock_flower
+PASS one-time real reward rock_flower
+THEME lantern_walk true ["✓ 一座园门", "✓ 园门相反两侧各有灯，边缘距离均不超过2格", "✓ 园门旁连通至少3格步道"]
+PASS spatial theme qualifies lantern_walk
+PASS one-time real reward lantern_walk
+THEME bamboo_courtyard true ["✓ 一面竹屏或竹格", "✓ 竹屏1格内有第二面独立竹屏", "✓ 竹屏2格内有花盆或花圃", "✓ 竹屏2格内有步道"]
+PASS spatial theme qualifies bamboo_courtyard
+PASS one-time real reward bamboo_courtyard
+PASS all six themes truly evaluated and claimed
+PASS invite actual qualifying theme at most once rolling seven days
+PASS no same-day visitor payout
+PASS next day visitor absent before 09
+PASS real next-day visitor and relocated NPC during slot
+PASS visitor reward cannot be claimed remotely
+PASS packed visitor reward remains claimable without mutation
+PASS visitor reward actual once
+PASS rolling weekly invitation cooldown spans themes
+PASS visitor departs at 18
+PASS dismantling loses qualification, not claimed history
+PASS rebuild cannot farm theme reward
+PASS new qualified invitation allowed after exactly rolling seven days
+PASS dismantle qualifying anchor after invitation
+PASS invited theme must still qualify during visit slot
+PASS restored layout within visit slot permits single reward
+PASS expanded far-east position saves
+PASS entire garden expanded layout claims visitor exact reload
+PASS unexpanded state cannot contain east facilities
+PASS outside expanded position rejected
+RESULT 54/54 passed

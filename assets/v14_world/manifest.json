@@ -1,0 +1,581 @@
+{
+  "origin": "Original V1.4 hand-placed independent pixel garden pieces, no external source",
+  "assets": {
+    "v14_world/build_tea_table.png": {
+      "size": [
+        64,
+        48
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_viewing_pavilion.png": {
+      "size": [
+        64,
+        84
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_bamboo_lattice.png": {
+      "size": [
+        32,
+        48
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_garden_rock.png": {
+      "size": [
+        32,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_willow_planter.png": {
+      "size": [
+        32,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_pebble_path.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_flower_bed.png": {
+      "size": [
+        64,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_hanging_lantern.png": {
+      "size": [
+        32,
+        52
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_hanging_lantern_night.png": {
+      "size": [
+        32,
+        52
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_garden_arch.png": {
+      "size": [
+        64,
+        72
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_stepping_stone.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/yard_fern.png": {
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/yard_flower_cluster.png": {
+      "size": [
+        42,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/yard_boulder_cluster.png": {
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_tea_table.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_tea_table.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_viewing_pavilion.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_viewing_pavilion.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_bamboo_lattice.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_bamboo_lattice.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_garden_rock.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_garden_rock.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_willow_planter.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_willow_planter.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_pebble_path.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_pebble_path.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_flower_bed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_flower_bed.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_hanging_lantern.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_hanging_lantern.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_garden_arch.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_garden_arch.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/build_stepping_stone.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/item_stepping_stone.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_flower_bed_summer.png": {
+      "size": [
+        64,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_flower_bed_autumn.png": {
+      "size": [
+        64,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_flower_bed_winter.png": {
+      "size": [
+        64,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_world/build_willow_planter_winter.png": {
+      "size": [
+        32,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_actors/garden_visitor.png": {
+      "size": [
+        128,
+        64
+      ],
+      "anchor": "64px cells foot(32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_actors/garden_visitor_portrait.png": {
+      "size": [
+        64,
+        64
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "v14_ui/garden_theme_seal.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/path_edge_n.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/path_edge_e.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/path_edge_s.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/path_edge_w.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/bank_left.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/bank_right.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    },
+    "world/flowers.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "Original V1.4 hand-placed native pixel artwork"
+    }
+  }
+}

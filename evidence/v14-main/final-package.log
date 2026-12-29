@@ -1,0 +1,344 @@
+[  91% ] savepack | Storing File: res://data/buildings.json
+[  91% ] savepack | Storing File: res://data/business.json
+[  91% ] savepack | Storing File: res://data/calendar.json
+[  91% ] savepack | Storing File: res://data/crops.json
+[  91% ] savepack | Storing File: res://data/enemies.json
+[  91% ] savepack | Storing File: res://data/estate.json
+[  92% ] savepack | Storing File: res://data/festivals.json
+[  92% ] savepack | Storing File: res://data/forage.json
+[  92% ] savepack | Storing File: res://data/garden_v14.json
+[  92% ] savepack | Storing File: res://data/homestead_v13.json
+[  92% ] savepack | Storing File: res://data/items.json
+[  92% ] savepack | Storing File: res://data/life_v13.json
+[  92% ] savepack | Storing File: res://data/market_v12.json
+[  93% ] savepack | Storing File: res://data/npcs.json
+[  93% ] savepack | Storing File: res://data/progression.json
+[  93% ] savepack | Storing File: res://data/quests.json
+[  93% ] savepack | Storing File: res://data/recipes.json
+[  93% ] savepack | Storing File: res://data/shops.json
+[  93% ] savepack | Storing File: res://data/sidequests_v13.json
+[  94% ] savepack | Storing File: res://data/social.json
+[  94% ] savepack | Storing File: res://data/story.json
+[  77% ] savepack | Storing File: res://assets/v14_actors/garden_visitor.png.import
+[  77% ] savepack | Storing File: res://assets/v14_actors/garden_visitor_portrait.png.import
+[  77% ] savepack | Storing File: res://assets/v14_ui/build_bamboo_lattice.png.import
+[  77% ] savepack | Storing File: res://assets/v14_ui/build_flower_bed.png.import
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_garden_arch.png.import
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_garden_rock.png.import
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_hanging_lantern.png.import
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_pebble_path.png.import
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_stepping_stone.png.import
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_tea_table.png.import
+[  79% ] savepack | Storing File: res://assets/v14_ui/build_viewing_pavilion.png.import
+[  79% ] savepack | Storing File: res://assets/v14_ui/build_willow_planter.png.import
+[  79% ] savepack | Storing File: res://assets/v14_ui/garden_theme_seal.png.import
+[  79% ] savepack | Storing File: res://assets/v14_ui/item_bamboo_lattice.png.import
+[  79% ] savepack | Storing File: res://assets/v14_ui/item_flower_bed.png.import
+[  79% ] savepack | Storing File: res://assets/v14_ui/item_garden_arch.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_garden_rock.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_hanging_lantern.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_pebble_path.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_stepping_stone.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_tea_table.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_viewing_pavilion.png.import
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_willow_planter.png.import
+[  81% ] savepack | Storing File: res://assets/v14_world/build_bamboo_lattice.png.import
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed.png.import
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed_autumn.png.import
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed_summer.png.import
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed_winter.png.import
+[  81% ] savepack | Storing File: res://assets/v14_world/build_garden_arch.png.import
+[  82% ] savepack | Storing File: res://assets/v14_world/build_garden_rock.png.import
+[  82% ] savepack | Storing File: res://assets/v14_world/build_hanging_lantern.png.import
+[  82% ] savepack | Storing File: res://assets/v14_world/build_hanging_lantern_night.png.import
+[  82% ] savepack | Storing File: res://assets/v14_world/build_pebble_path.png.import
+[  82% ] savepack | Storing File: res://assets/v14_world/build_stepping_stone.png.import
+[  82% ] savepack | Storing File: res://assets/v14_world/build_tea_table.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/build_viewing_pavilion.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/build_willow_planter.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/build_willow_planter_winter.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/yard_boulder_cluster.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/yard_fern.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/yard_flower_cluster.png.import
+[   1% ] savepack | Storing File: res://assets/audio/amb_birds.wav.import
+[   1% ] savepack | Storing File: res://assets/audio/amb_creek_run.wav.import
+[   2% ] savepack | Storing File: res://assets/audio/amb_forest_wind.wav.import
+[   2% ] savepack | Storing File: res://assets/audio/amb_garden_basin.wav.import
+[   2% ] savepack | Storing File: res://assets/audio/amb_night_insects.wav.import
+[   2% ] savepack | Storing File: res://assets/audio/amb_rain.wav.import
+[   2% ] savepack | Storing File: res://assets/audio/amb_river.wav.import
+[   2% ] savepack | Storing File: res://assets/audio/amb_summer_field.wav.import
+[   3% ] savepack | Storing File: res://assets/audio/amb_tea_terrace.wav.import
+[   3% ] savepack | Storing File: res://assets/audio/amb_winter_wind.wav.import
+[   3% ] savepack | Storing File: res://assets/audio/build.wav.import
+[   3% ] savepack | Storing File: res://assets/audio/coin.wav.import
+[   3% ] savepack | Storing File: res://assets/audio/confirm.wav.import
+[   3% ] savepack | Storing File: res://assets/audio/harvest.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/pastoral_loop.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/reject.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/reward.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/step_ground.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/step_stone.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/step_wood.wav.import
+[   4% ] savepack | Storing File: res://assets/audio/tool.wav.import
+[   5% ] savepack | Storing File: res://assets/audio/visitor_bell.wav.import
+[   5% ] savepack | Storing File: res://assets/audio/water.wav.import
+[   6% ] savepack | Storing File: res://assets/fonts/NotoSerifSC.otf.import
+[  97% ] savepack | Storing File: res://scripts/main.gdc
+[  96% ] savepack | Storing File: res://scripts/game.gdc
+[  97% ] savepack | Storing File: res://scripts/settings.gdc
+[  94% ] savepack | Storing File: res://scripts/hud.gdc
+[  96% ] savepack | Storing File: res://scripts/audio_manager.gdc
+[  96% ] savepack | Storing File: res://scripts/market_v12.gdc
+[  98% ] savepack | Storing File: res://scripts/life_v13.gdc
+[  97% ] savepack | Storing File: res://scripts/homestead_v13.gdc
+[  96% ] savepack | Storing File: res://scripts/garden_v14.gdc
+[  97% ] savepack | Storing File: res://scripts/world.gdc
+[  98% ] savepack | Storing File: res://scripts/season_visual.gdc
+[  97% ] savepack | Storing File: res://scripts/village_world.gdc
+[  98% ] savepack | Storing File: res://scripts/forest_world.gdc
+[  96% ] savepack | Storing File: res://scripts/yard_world.gdc
+[  97% ] savepack | Storing File: res://scripts/shop_world.gdc
+[  98% ] savepack | Storing File: res://scripts/estate_world.gdc
+[  96% ] savepack | Storing File: res://scripts/shrine_world.gdc
+[  95% ] savepack | Storing File: res://scripts/region_world.gdc
+[  94% ] savepack | Storing File: res://scripts/tea_hills_world.gdc
+[  95% ] savepack | Storing File: res://scripts/creek_valley_world.gdc
+[  98% ] savepack | Storing File: res://default_bus_layout.tres.remap
+Fusheng-v1.4-Windows/Fusheng.exe: PE32+ executable for MS Windows 5.02 (GUI), x86-64, 14 sections
+eb5b301c47f51c99414c329dd6e0560b73bf00f187cf5d87f0b80058c4b3a5d2  Fusheng-v1.4-Windows/Fusheng.exe
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_WEATHER_READY home rain
+PACK_SEASON_READY home spring rain
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_HOME_READY
+PACK_SEASON_READY home spring rain
+PACK_WEATHER_READY home rain
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_WEATHER_READY village snow
+PACK_SEASON_READY village winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_VILLAGE_READY
+PACK_SEASON_READY village winter snow
+PACK_WEATHER_READY village snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_FOREST_READY
+PACK_WEATHER_READY forest snow
+PACK_SEASON_READY forest winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_FOREST_READY
+PACK_SEASON_READY forest winter snow
+PACK_WEATHER_READY forest snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_YARD_READY
+PACK_WEATHER_READY yard rain
+PACK_SEASON_READY yard spring rain
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_YARD_READY
+PACK_SEASON_READY yard spring rain
+PACK_WEATHER_READY yard rain
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_SHOP_READY
+PACK_WEATHER_READY shop snow
+PACK_SEASON_READY shop winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_SHOP_READY
+PACK_SEASON_READY shop winter snow
+PACK_WEATHER_READY shop snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_FOREST_READY
+PACK_ESTATE_READY
+PACK_WEATHER_READY estate snow
+PACK_SEASON_READY estate winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_ESTATE_READY
+PACK_SEASON_READY estate winter snow
+PACK_WEATHER_READY estate snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_FOREST_READY
+PACK_ESTATE_READY
+PACK_SHRINE_READY
+PACK_WEATHER_READY shrine snow
+PACK_SEASON_READY shrine winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_SHRINE_READY
+PACK_SEASON_READY shrine winter snow
+PACK_WEATHER_READY shrine snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_TEA_HILLS_READY
+PACK_WEATHER_READY tea_hills snow
+PACK_SEASON_READY tea_hills winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_TEA_HILLS_READY
+PACK_SEASON_READY tea_hills winter snow
+PACK_WEATHER_READY tea_hills snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_VILLAGE_READY
+PACK_FOREST_READY
+PACK_CREEK_VALLEY_READY
+PACK_WEATHER_READY creek_valley snow
+PACK_SEASON_READY creek_valley winter snow
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_CREEK_VALLEY_READY
+PACK_SEASON_READY creek_valley winter snow
+PACK_WEATHER_READY creek_valley snow
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_FRESH_SURVIVAL_READY
+PACK_HOME_READY
+PACK_SEASON_READY home spring sun
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_FRESH_SURVIVAL_READY
+PACK_AUDIO_READY
+PACK_MARKET_READY
+PACK_CROP_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PACK_HOME_READY
+PACK_YARD_READY
+PACK_GARDEN_EXPANDED_READY
+PACK_GARDEN_ECONOMY_READY
+PACK_SEASON_READY yard spring sun
+PACK_AUDIO_READY
+PACK_CROP_READY
+PACK_MARKET_READY
+PACK_HOMESTEAD_READY
+PACK_LIFE_READY
+PACK_GARDEN_READY
+PACK_GARDEN_READY
+PACK_GARDEN_EXPANDED_READY
+PACK_GARDEN_ECONOMY_READY
+No errors detected in compressed data of Fusheng-v1.4-Windows-x64.zip.
+ddd408ae69d289a292bc1571ea0a6a2e681ff1d1cbe257e9af862dd3329b6da9  Fusheng-v1.4-Windows-x64.zip
+76M	Fusheng-v1.4-Windows-x64.zip

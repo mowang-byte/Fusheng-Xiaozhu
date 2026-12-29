@@ -1,0 +1,32 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS J home journal opens three quests
+PASS journal includes original goal
+PASS journal freezes clock
+PASS J closes journal
+PASS E travels actual home gate to village
+PASS new HUD shows village location
+PASS E speaks to 林婶 and freezes
+PASS missing liked gift disabled
+PASS click gift consumes one cabbage and daily limit
+PASS repeat gift causes no loss
+PASS accept quest and insufficient materials
+PASS submit meal reward once
+PASS completed quest button no duplicate reward
+PASS merchant opens purchase list
+PASS shop quantity and total cost
+PASS real shop buy 2 seeds
+PASS sell page displays twenty-six items (V1.3 expansion)
+PASS sell exceeds held quantity blocked
+PASS disabled sell no loss
+PASS merchant sell cabbage includes first sale reward
+PASS Esc shop returns NPC without unfreezing or re-talking
+PASS Esc NPC back to world
+PASS E interacts with 陆木匠
+PASS wood gift raises affection
+PASS carpenter quest consumes materials and awards 24
+PASS E interacts with 阿月
+PASS herbalist gift and quest completed
+PASS J village journal reflects all persistent quests
+PASS E village gate returns home and rebuilds HUD
+HUD_V03 passes=29 failures=0

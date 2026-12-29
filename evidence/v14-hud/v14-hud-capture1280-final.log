@@ -1,0 +1,27 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+CAPTURE G-new (1280, 720) 0
+CAPTURE garden-new (1280, 720) 0
+CAPTURE expansion-locked (1280, 720) 0
+CAPTURE expansion-ready (1280, 720) 0
+CAPTURE east-yard (1280, 720) 0
+CAPTURE build-page3 (1280, 720) 0
+CAPTURE build-category (1280, 720) 0
+PLACE garden_arch (20, 2) b1
+PLACE stone_path (20, 3) b2
+PLACE stone_path (21, 3) b3
+PLACE stone_path (21, 4) b4
+PLACE stone_lantern (27, 4) b5
+CAPTURE theme-mismatch (1280, 720) 0
+PLACE stone_lantern (22, 4) b6
+CAPTURE moon-layout (1280, 720) 0
+CAPTURE theme-qualified (1280, 720) 0
+CAPTURE theme-claimed (1280, 720) 0
+CAPTURE visitor-eligible (1280, 720) 0
+CAPTURE visitor-booked (1280, 720) 0
+CAPTURE visitor-world (1280, 720) 0
+CAPTURE visitor-claim (1280, 720) 0
+CAPTURE visitor-claimed (1280, 720) 0

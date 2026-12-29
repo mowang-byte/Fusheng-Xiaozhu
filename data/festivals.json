@@ -1,0 +1,22 @@
+{
+  "spring_lantern":{
+    "id":"spring_lantern","name":"春灯会","season":"spring","day":14,
+    "description":"春灯初上，邻里相聚。带两棵新鲜白菜为灯会添一道菜。",
+    "requirements":{"cabbage":2},"reward_coins":25,"reward_relation":3
+  },
+  "summer_river":{
+    "id":"summer_river","name":"夏溪集","season":"summer","day":14,
+    "description":"溪上清风，夏集开张。请带来一尾鲜鱼，与邻里分享夏日收获。",
+    "requirements":{"fish":1},"reward_coins":25,"reward_relation":3
+  },
+  "autumn_harvest":{
+    "id":"autumn_harvest","name":"丰收节","season":"autumn","day":14,
+    "description":"秋收时节，家家户户把丰收装满篮子。献上两枚鸡蛋共庆丰年。",
+    "requirements":{"egg":2},"reward_coins":30,"reward_relation":3
+  },
+  "winter_warm":{
+    "id":"winter_warm","name":"岁末团圆","season":"winter","day":14,
+    "description":"暖灯照雪，邻里团聚。带一个热包子，分享冬日暖意。",
+    "requirements":{"bun":1},"reward_coins":30,"reward_relation":3
+  }
+}

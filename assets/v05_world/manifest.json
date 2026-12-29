@@ -1,0 +1,214 @@
+{
+  "source": "原创程序化像素绘制，参照 A.png 色板，未裁剪/重采样/合成参考画面",
+  "generation": "Python3 + Pillow, deterministic native pixel art",
+  "tile_size": 32,
+  "sprites": {
+    "yard_ground": {
+      "file": "yard_ground.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "后院暖春草地",
+      "footprint_cells": null
+    },
+    "yard_ground_1": {
+      "file": "yard_ground_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "后院暖春草地",
+      "footprint_cells": null
+    },
+    "yard_ground_2": {
+      "file": "yard_ground_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "后院暖春草地",
+      "footprint_cells": null
+    },
+    "yard_ground_3": {
+      "file": "yard_ground_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "后院暖春草地",
+      "footprint_cells": null
+    },
+    "yard_board": {
+      "file": "yard_board.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "露台暖木板地砖",
+      "footprint_cells": null
+    },
+    "yard_board_1": {
+      "file": "yard_board_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "露台暖木板地砖",
+      "footprint_cells": null
+    },
+    "yard_board_2": {
+      "file": "yard_board_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "露台暖木板地砖",
+      "footprint_cells": null
+    },
+    "yard_gate": {
+      "file": "yard_gate.png",
+      "size": [
+        80,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "后院入口木构牌楼，双柱、灰瓦、花纹箭头",
+      "footprint_cells": null
+    },
+    "build_fence_h": {
+      "file": "build_fence_h.png",
+      "size": [
+        32,
+        28
+      ],
+      "anchor": "bottom-center",
+      "description": "横向木栅栏，榫卯和两道横杆",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_fence_v": {
+      "file": "build_fence_v.png",
+      "size": [
+        24,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "纵向木栅栏，独立视角",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_stone_path": {
+      "file": "build_stone_path.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "独立青石踏步与苔痕，铺装不挡路",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_lamp": {
+      "file": "build_lamp.png",
+      "size": [
+        24,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "独立石座木柱庭院灯，暖色灯芯与灰瓦帽",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_bench_h": {
+      "file": "build_bench_h.png",
+      "size": [
+        32,
+        28
+      ],
+      "anchor": "bottom-center",
+      "description": "横向长凳：双背栏、木板座、低支脚",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_bench_v": {
+      "file": "build_bench_v.png",
+      "size": [
+        28,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "纵向靠背木凳，独立斜俯视纹理",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_flower_pot": {
+      "file": "build_flower_pot.png",
+      "size": [
+        32,
+        34
+      ],
+      "anchor": "bottom-center",
+      "description": "青釉陶盆、粉桃色春花与绿色叶片",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_rug": {
+      "file": "build_rug.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "暖棕金边、青绿底、菱形中纹的织毯",
+      "footprint_cells": [
+        1,
+        1
+      ]
+    },
+    "build_coop": {
+      "file": "build_coop.png",
+      "size": [
+        64,
+        72
+      ],
+      "anchor": "bottom-center",
+      "description": "2×2木鸡舍：灰瓦屋顶、木格窗、鸡口与斜坡、草窝和谷槽",
+      "footprint_cells": [
+        2,
+        2
+      ]
+    },
+    "yard_flowers": {
+      "file": "yard_flowers.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "边缘装饰桃粉花丛",
+      "footprint_cells": null
+    }
+  }
+}

@@ -1,0 +1,1 @@
+V1.4 copies previous V1.3 HUD fixtures with only the intentional expansion of building catalog count 11→21 and scene script paths. All original behavioral assertions, including moving NPC positions, map paths, survival, crop market, social story and upgrades, retained. Default all-category page preserves old catalog positions. V1.3 natural sidequest fixture copied unchanged.

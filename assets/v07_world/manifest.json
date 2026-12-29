@@ -1,0 +1,257 @@
+{
+  "source": "原创既有项目像素素材的季相再创作（替换组明确标记），及 Python/Pillow 原创新天气/节庆素材。A.png仅为风格参考，不裁切/重采样/合成。",
+  "generation": "Python3 + Pillow; deterministic, native integer pixel art",
+  "tile_size": 32,
+  "sprites": {
+    "peach_summer": {
+      "file": "peach_summer.png",
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "description": "桃树夏日浓绿荫叶",
+      "replaces": "world/peach_tree.png"
+    },
+    "peach_autumn": {
+      "file": "peach_autumn.png",
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "description": "桃树秋季橙黄叶簇与落叶",
+      "replaces": "world/peach_tree.png"
+    },
+    "peach_winter": {
+      "file": "peach_winter.png",
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "description": "桃树落叶后裸枝、枝桠积雪与根部小雪簇",
+      "replaces": "world/peach_tree.png"
+    },
+    "forest_pine_summer": {
+      "file": "forest_pine_summer.png",
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_pine summer 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_pine.png"
+    },
+    "forest_pine_autumn": {
+      "file": "forest_pine_autumn.png",
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_pine autumn 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_pine.png"
+    },
+    "forest_pine_winter": {
+      "file": "forest_pine_winter.png",
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_pine winter 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_pine.png"
+    },
+    "bamboo_summer": {
+      "file": "bamboo_summer.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "description": "bamboo summer 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "world/bamboo.png"
+    },
+    "bamboo_autumn": {
+      "file": "bamboo_autumn.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "description": "bamboo autumn 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "world/bamboo.png"
+    },
+    "bamboo_winter": {
+      "file": "bamboo_winter.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "description": "bamboo winter 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "world/bamboo.png"
+    },
+    "forest_bamboo_summer": {
+      "file": "forest_bamboo_summer.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_bamboo summer 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_bamboo.png"
+    },
+    "forest_bamboo_autumn": {
+      "file": "forest_bamboo_autumn.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_bamboo autumn 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_bamboo.png"
+    },
+    "forest_bamboo_winter": {
+      "file": "forest_bamboo_winter.png",
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_bamboo winter 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_bamboo.png"
+    },
+    "forest_shrub_summer": {
+      "file": "forest_shrub_summer.png",
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_shrub summer 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_shrub.png"
+    },
+    "forest_shrub_autumn": {
+      "file": "forest_shrub_autumn.png",
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_shrub autumn 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_shrub.png"
+    },
+    "forest_shrub_winter": {
+      "file": "forest_shrub_winter.png",
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center",
+      "description": "forest_shrub winter 季相，同尺寸原脚锚；冬季针叶积雪",
+      "replaces": "v04_world/forest_shrub.png"
+    },
+    "spring_petal": {
+      "file": "spring_petal.png",
+      "size": [
+        12,
+        12
+      ],
+      "anchor": "center",
+      "description": "独立春日桃花瓣",
+      "replaces": null
+    },
+    "autumn_leaf": {
+      "file": "autumn_leaf.png",
+      "size": [
+        12,
+        12
+      ],
+      "anchor": "center",
+      "description": "独立秋季暖金叶片",
+      "replaces": null
+    },
+    "rain_drop": {
+      "file": "rain_drop.png",
+      "size": [
+        8,
+        16
+      ],
+      "anchor": "center",
+      "description": "轻透明斜雨丝",
+      "replaces": null
+    },
+    "snowflake": {
+      "file": "snowflake.png",
+      "size": [
+        12,
+        12
+      ],
+      "anchor": "center",
+      "description": "独立雪花粒子",
+      "replaces": null
+    },
+    "snow_patch": {
+      "file": "snow_patch.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "独立透明地表小簇积雪",
+      "replaces": null
+    },
+    "snow_patch_1": {
+      "file": "snow_patch_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "独立透明地表小簇积雪",
+      "replaces": null
+    },
+    "snow_patch_2": {
+      "file": "snow_patch_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "独立透明地表小簇积雪",
+      "replaces": null
+    },
+    "snow_patch_3": {
+      "file": "snow_patch_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "独立透明地表小簇积雪",
+      "replaces": null
+    },
+    "festival_banner": {
+      "file": "festival_banner.png",
+      "size": [
+        80,
+        28
+      ],
+      "anchor": "top-center",
+      "description": "节庆彩旗串、铜金朱红结与下挂丝绳",
+      "replaces": null
+    },
+    "festival_lantern": {
+      "file": "festival_lantern.png",
+      "size": [
+        20,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "节庆红灯笼，金色菱纹与朱红流苏",
+      "replaces": null
+    }
+  }
+}

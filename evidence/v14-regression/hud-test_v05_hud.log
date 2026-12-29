@@ -1,0 +1,30 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS K outside yard shows guidance
+PASS E home to village
+PASS merchant purchase 13 rows
+PASS buy two chicks for 40
+PASS buy four feed for 12
+PASS village to home
+PASS E home sign to yard
+PASS yard HUD map and K hint
+PASS K opens twenty-one building choices and freezes
+PASS fence shows footprint and rotation
+PASS choose enters preview only, no click through
+PASS R/actual click places rotated fence
+PASS protected main road blocked
+PASS K reselect cancels old preview
+PASS coop 2×2 and outdoor requirement shown
+PASS actual click places coop
+PASS Esc exits construction
+PASS E near coop opens modal
+PASS add two chicks, capacity blocked
+PASS feed all chicks once
+PASS day one chicks mature without egg
+PASS feed adult chickens
+PASS day two eggs ready
+PASS click collect uses atomic inventory
+PASS E yard back home
+PASS merchant sell page twenty-six rows includes egg
+PASS sell two eggs for 12
+HUD_V05 passes=27 failures=0

@@ -1,0 +1,147 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS harvest before checking wallet limit
+PASS wallet fixture is legal schema13
+PASS first sale bonus overflow rejected without removing crop or marking reward
+PASS exact wallet limit allowed, first-sale bonus included
+PASS exact wallet cap remains saveable
+PASS invalid position save leaves live state and old file unchanged
+PASS capped story choice reward atomic
+PASS capped shop collection leaves revenue intact
+PASS exact-cap shop collection accepted
+PASS capped commission does not consume materials or mark done
+PASS capped festival retains materials and claim
+PASS nonmonetary social reward still allowed at wallet cap
+PASS capped monetary social reward retains claim
+PASS capped shop stock cannot invalidate save
+PASS full shop cash and finished-goods warehouse preserve pending transactions
+PASS free shop capacity with actual withdrawal
+PASS pending sales and production resume exactly once when capacity freed
+PASS extreme positive minute advance cannot wrap negative or settle twice
+PASS complete natural alternate narrative, one real commission, three encounters (zero injected resources)
+PASS prepared funded stress scenario via genuine shop/estate purchases, four facilities/two staff
+PASS day 1/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 2/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 3/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 4/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 5/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 6/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 7/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 8/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 9/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 10/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 11/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 12/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 13/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 14/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 15/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 16/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 17/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 18/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 19/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 20/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 21/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 22/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 23/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 24/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 25/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 26/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 27/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 28/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+LOAD 28 days: 2.763 ms
+PASS quarterly exact reload, source bytes unchanged
+PASS day 29/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 30/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 31/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 32/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 33/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 34/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 35/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 36/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 37/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 38/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 39/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 40/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 41/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 42/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 43/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 44/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 45/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 46/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 47/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 48/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 49/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 50/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 51/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 52/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 53/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 54/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 55/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 56/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+LOAD 56 days: 4.565 ms
+PASS quarterly exact reload, source bytes unchanged
+PASS day 57/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 58/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 59/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 60/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 61/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 62/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 63/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 64/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 65/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 66/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 67/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 68/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 69/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 70/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 71/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 72/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 73/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 74/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 75/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 76/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 77/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 78/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 79/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 80/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 81/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 82/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 83/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 84/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+LOAD 84 days: 3.293 ms
+PASS quarterly exact reload, source bytes unchanged
+PASS day 85/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 86/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 87/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 88/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 89/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 90/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 91/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 92/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 93/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 94/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 95/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 96/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 97/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 98/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 99/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 100/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 101/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 102/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 103/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 104/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 105/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 106/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 107/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 108/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 109/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 110/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 111/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+PASS day 112/112 exact crop/weather, supply, wage, auto-shipment, sales/production accounting + idempotence
+LOAD 112 days: 2.838 ms
+PASS quarterly exact reload, source bytes unchanged
+PASS 112 genuine daily transitions reach year 2; all weather types seen
+PASS story and encounters retain exact completed choices through year
+PASS full year automatic sales and actual 112 processed orders
+STRESS: 1613 ms; final day 118; total sales 667; wallet 7982; save bytes 15171
+RESULT 139/139 passed

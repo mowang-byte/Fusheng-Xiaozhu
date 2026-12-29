@@ -1,0 +1,54 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new enemy health and loot defaults
+PASS empty equipment and basic power
+PASS previous two equipment recipes + V1.2 crafting
+PASS no battle/injury/loot at home
+PASS forest not adjacent to home
+PASS home to village initial spawn preserved
+PASS village to forest proper entrance
+PASS all non-map state unchanged on travel
+PASS forest nonadjacent/repeated route rejected
+PASS frozen modal prevents combat actions
+PASS invalid battle inputs do not mutate
+PASS bare-handed damage 7 and cost 2
+PASS forest returns to village east gate
+PASS reentry preserves enemy wounded HP
+PASS boar defeated, loot exactly once auto collected
+PASS dead enemy no repeated rewards or stamina cost
+PASS hunger/thirst and insufficient energy reject before hit
+PASS low meters double not quadruple attack cost
+PASS village to home old east spawn preserved
+PASS woven vest consumes right materials and stamina
+PASS wooden blade ingredients
+PASS equip weapon/armor while bag frozen
+PASS equipment is inventory reference
+PASS invalid equips, duplicate equip, sell/remove equipment refused
+PASS unequip restores base power without consuming
+PASS reequip restores bonus
+PASS weapon applies 15 damage
+PASS spirit delivers one herb
+PASS armor reduces 8 damage to 5
+PASS armor still permits minimum one damage
+PASS herb restores health capped at 100
+PASS missing herb no change
+PASS removed armor no longer protects
+PASS full pack stores pending drop
+PASS failed collect preserves pending exactly
+PASS next day respawns enemies but retains loot
+PASS second-day overflow accumulates instead of overwriting
+PASS collect accumulated loot atomically after slot freed
+PASS collected bag cannot repeat
+PASS save v9 forest data
+PASS reload forest precise creature, drop, equipment and old state
+PASS schema rejects incorrect equipment slot
+PASS schema rejects dangling equipped item
+PASS schema rejects max HP exceeded
+PASS schema rejects impossible partial drop
+PASS combat faint returns home one day later no losses
+PASS respawn freezes old scene and autosaves before signal
+PASS old forest damage callback cannot apply after respawn
+PASS can reenter after rebuilding home
+PASS midnight survival faint returns home once
+PASS v13 save envelope
+RESULT 51/51 passed

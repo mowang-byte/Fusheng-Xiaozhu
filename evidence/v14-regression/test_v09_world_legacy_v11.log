@@ -1,0 +1,33 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Main starts home
+PASS old village route
+PASS independent storyteller actor
+PASS actual village storyteller E opens modal
+PASS old village forest route
+PASS old forest estate route
+PASS actual WASD reaches shrine post
+PASS actual E enters seventh map and records visit
+PASS independent tiles, shrine and bridge textures
+PASS daytime traveler absent with alternative post
+PASS physical walk to mountain well
+PASS actual E opens mountain well encounter
+PASS solid well foot blocks movement
+PASS actual E opens shrine stone story
+PASS solid stone and hall foundations block movement
+PASS water blocks off-bridge crossing
+PASS actual bridge crosses to east pavilion bank
+PASS walkable path reaches pavilion
+PASS actual noon letter appears in pavilion
+PASS actual E opens pavilion encounter
+PASS pavilion solid foundations
+PASS inactive traveler sign gives real encounter panel
+PASS evening shows independent traveler animation
+PASS active traveler E opens encounter
+PASS encounter modal freezes actual movement
+PASS shrine receives actual winter tree replacements and snow ground
+PASS bridge walkable east to west
+PASS actual exit returns to safe estate coordinate
+PASS visit remains persisted in state
+PASS reenter shrine with valid spawn
+V09 WORLD 30/30 passed

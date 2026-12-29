@@ -1,0 +1,641 @@
+{
+  "origin": "Original V1.1 refinement of project-original art; no external sampled image",
+  "assets": {
+    "world/house.png": {
+      "size": [
+        192,
+        160
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/well.png": {
+      "size": [
+        64,
+        72
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/bridge.png": {
+      "size": [
+        128,
+        64
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/rock.png": {
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/peach_tree.png": {
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/bamboo.png": {
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/cabbage.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/sapling.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/flowers.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/crate.png": {
+      "size": [
+        40,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/barrel.png": {
+      "size": [
+        32,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/jar.png": {
+      "size": [
+        32,
+        40
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/grass_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/path_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/grass_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/path_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/grass_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/path_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/grass_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/path_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/water_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/water_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/water_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "world/water_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "alpha": [
+        255,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/peach_tree_wind_0.png": {
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/peach_tree_wind_1.png": {
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/peach_tree_wind_2.png": {
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/peach_tree_wind_3.png": {
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/bamboo_wind_0.png": {
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/bamboo_wind_1.png": {
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/bamboo_wind_2.png": {
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/bamboo_wind_3.png": {
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/forest_pine_wind_0.png": {
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/forest_pine_wind_1.png": {
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/forest_pine_wind_2.png": {
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/forest_pine_wind_3.png": {
+      "size": [
+        104,
+        132
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "actors/player.png": {
+      "size": [
+        576,
+        256
+      ],
+      "anchor": "frame foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "actors/cat.png": {
+      "size": [
+        192,
+        64
+      ],
+      "anchor": "frame foot (16,29)",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "actors/chicken.png": {
+      "size": [
+        128,
+        64
+      ],
+      "anchor": "frame foot (16,29)",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/waterfall_0.png": {
+      "size": [
+        96,
+        96
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/waterfall_1.png": {
+      "size": [
+        96,
+        96
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/waterfall_2.png": {
+      "size": [
+        96,
+        96
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/waterfall_3.png": {
+      "size": [
+        96,
+        96
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/mossy_ruin.png": {
+      "size": [
+        96,
+        76
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/rustic_viewpoint.png": {
+      "size": [
+        80,
+        56
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/market_canopy.png": {
+      "size": [
+        96,
+        88
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/reed_water.png": {
+      "size": [
+        40,
+        44
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/meadow_rocks.png": {
+      "size": [
+        48,
+        36
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/house_ruined.png": {
+      "size": [
+        192,
+        160
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/house_repaired.png": {
+      "size": [
+        192,
+        160
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "v11_world/house_improved.png": {
+      "size": [
+        192,
+        160
+      ],
+      "anchor": "bottom-center",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "actors/player_axe.png": {
+      "size": [
+        576,
+        256
+      ],
+      "anchor": "frame foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    },
+    "actors/player_watering.png": {
+      "size": [
+        576,
+        256
+      ],
+      "anchor": "frame foot (32,59)",
+      "alpha": [
+        0,
+        255
+      ],
+      "origin": "V1.1 original pixel painting, V1.0 source snapshots where relevant"
+    }
+  }
+}

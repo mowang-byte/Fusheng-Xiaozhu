@@ -1,0 +1,317 @@
+{
+  "origin": "Original Fusheng V1.0 pixel polish, no external or reference-sampling assets",
+  "sprite_records": {
+    "world/grass_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original improved grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_grass_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original snow-covered grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_frost_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original irregular frost clusters",
+      "alpha_extrema": [
+        0,
+        229
+      ]
+    },
+    "world/grass_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original improved grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_grass_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original snow-covered grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_frost_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original irregular frost clusters",
+      "alpha_extrema": [
+        0,
+        225
+      ]
+    },
+    "world/grass_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original improved grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_grass_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original snow-covered grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_frost_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original irregular frost clusters",
+      "alpha_extrema": [
+        0,
+        219
+      ]
+    },
+    "world/grass_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original improved grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_grass_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original snow-covered grass",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "v10_world/winter_frost_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original irregular frost clusters",
+      "alpha_extrema": [
+        0,
+        226
+      ]
+    },
+    "world/water_0.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original restrained ripples",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "world/water_1.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original restrained ripples",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "world/water_2.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original restrained ripples",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "world/water_3.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "source": "V1.0 original restrained ripples",
+      "alpha_extrema": [
+        255,
+        255
+      ]
+    },
+    "world/house.png": {
+      "size": [
+        192,
+        160
+      ],
+      "anchor": "bottom-center",
+      "source": "V0.9 original house revised roof courses and trim, source/house.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "world/peach_tree.png": {
+      "size": [
+        104,
+        120
+      ],
+      "anchor": "bottom-center",
+      "source": "V0.9 original vegetation color refinement, source/peach_tree.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "world/bamboo.png": {
+      "size": [
+        96,
+        112
+      ],
+      "anchor": "bottom-center",
+      "source": "V0.9 original vegetation color refinement, source/bamboo.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/home.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated world/house.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/village.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated v03_world/village_shop.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/forest.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated v04_world/forest_pine.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/yard.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated v05_world/build_coop.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/shop.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated v06_world/shop_counter.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/estate.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated v08_world/estate_hall_3.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    "v10_ui/shrine.png": {
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "center",
+      "source": "Original independently generated v09_world/shrine_hall.png",
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    }
+  }
+}

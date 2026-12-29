@@ -1,0 +1,24 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS initial fourth thirst HUD
+PASS F near井 updates thirst HUD
+PASS E near工坊 opens ten recipes (V1.3 expansion) and freezes
+PASS recipe materials and yield displayed
+PASS time stays frozen in craft panel
+PASS unavailable recipe disabled and explains reason
+PASS disabled button causes no loss
+PASS actual mouse confirmation consumes wood creates firewood
+PASS craft output refreshes
+PASS Esc closes craft without pause
+PASS E near灶台 opens cook recipes
+PASS actual mouse cooking confirmation
+PASS B opens backpack
+PASS general use selects cooked fish
+PASS actual backpack use restores attributes
+PASS backpack consumes berry
+PASS backpack consumes veggie_soup
+PASS backpack consumes berry_dish
+PASS backpack consumes herbal_wrap
+PASS backpack consumes bun
+PASS Esc closes bag
+HUD_V02 passes=21 failures=0

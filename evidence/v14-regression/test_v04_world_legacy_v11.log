@@ -1,0 +1,32 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS Main initially home
+PASS walk home bridge and E to village
+PASS walk village lane into forest sign reach
+PASS E enters actual forest at safe spawn
+PASS actual forest tile map and animated physical enemies
+PASS safe spawn while boar patrols
+PASS Space far away does not spend stamina or enemy HP
+PASS creek obstacle blocks physical east movement
+PASS pine root blocks physical north movement
+PASS boar chases player in reachable clearing
+PASS actual enemy contact applies boar damage
+PASS contact cooldown prevents rapid repeated damage
+PASS actual bag freezes player, enemy, clock and combat input
+PASS Esc resumes forest combat
+PASS Space unarmed damage 7, stamina 2, live bar
+PASS unarmed attack arc does not show farm tool
+PASS Space attack cooldown
+PASS Space equipped wooden-blade 15 damage, correct independent visual
+PASS defeat auto-adds exactly two hide, hides enemy
+PASS dead enemy cannot reward again
+PASS full bag defeat leaves real pending-loot sprite
+PASS E while full preserves drop
+PASS E returns to correct village east spawn
+PASS reenter preserves dead enemies and pending bag
+PASS E collects pending drop exactly once
+PASS cannot recollect empty bag
+PASS new day restores enemy health and actual sprites
+PASS actual enemy contact faint returns safely home next day
+PASS faint preserves inventory and writes save
+V0.4 WORLD 29/29 passed

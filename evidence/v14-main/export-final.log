@@ -1,0 +1,1400 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started Project initialization (5 steps)
+[   0% ] first_scan_filesystem | Scanning file structure...
+[  16% ] first_scan_filesystem | Loading global class names...
+[  33% ] first_scan_filesystem | Verifying GDExtensions...
+[  50% ] first_scan_filesystem | Creating autoload scripts...
+[  66% ] first_scan_filesystem | Initializing plugins...
+[  83% ] first_scan_filesystem | Starting file scan...
+[ DONE ] first_scan_filesystem
+
+[   0% ] _update_scan_actions | Started Scanning actions... (48 steps)
+[   0% ] _update_scan_actions | fusheng-v14-hud-build-category-640.png
+[   2% ] _update_scan_actions | fusheng-v14-hud-build-category-1280.png
+[   4% ] _update_scan_actions | fusheng-v14-hud-build-category-1920.png
+[   6% ] _update_scan_actions | fusheng-v14-hud-build-page3-640.png
+[   8% ] _update_scan_actions | fusheng-v14-hud-build-page3-1280.png
+[  10% ] _update_scan_actions | fusheng-v14-hud-build-page3-1920.png
+[  12% ] _update_scan_actions | fusheng-v14-hud-east-yard-640.png
+[  14% ] _update_scan_actions | fusheng-v14-hud-east-yard-1280.png
+[  16% ] _update_scan_actions | fusheng-v14-hud-east-yard-1920.png
+[  18% ] _update_scan_actions | fusheng-v14-hud-expansion-locked-640.png
+[  20% ] _update_scan_actions | fusheng-v14-hud-expansion-locked-1280.png
+[  22% ] _update_scan_actions | fusheng-v14-hud-expansion-locked-1920.png
+[  24% ] _update_scan_actions | fusheng-v14-hud-expansion-ready-640.png
+[  26% ] _update_scan_actions | fusheng-v14-hud-expansion-ready-1280.png
+[  28% ] _update_scan_actions | fusheng-v14-hud-expansion-ready-1920.png
+[  30% ] _update_scan_actions | fusheng-v14-hud-G-new-640.png
+[  32% ] _update_scan_actions | fusheng-v14-hud-G-new-1280.png
+[  34% ] _update_scan_actions | fusheng-v14-hud-G-new-1920.png
+[  36% ] _update_scan_actions | fusheng-v14-hud-garden-new-640.png
+[  38% ] _update_scan_actions | fusheng-v14-hud-garden-new-1280.png
+[  40% ] _update_scan_actions | fusheng-v14-hud-garden-new-1920.png
+[  42% ] _update_scan_actions | fusheng-v14-hud-moon-layout-640.png
+[  44% ] _update_scan_actions | fusheng-v14-hud-moon-layout-1280.png
+[  46% ] _update_scan_actions | fusheng-v14-hud-moon-layout-1920.png
+[  48% ] _update_scan_actions | fusheng-v14-hud-theme-claimed-640.png
+[  51% ] _update_scan_actions | fusheng-v14-hud-theme-claimed-1280.png
+[  53% ] _update_scan_actions | fusheng-v14-hud-theme-claimed-1920.png
+[  55% ] _update_scan_actions | fusheng-v14-hud-theme-mismatch-640.png
+[  57% ] _update_scan_actions | fusheng-v14-hud-theme-mismatch-1280.png
+[  59% ] _update_scan_actions | fusheng-v14-hud-theme-mismatch-1920.png
+[  61% ] _update_scan_actions | fusheng-v14-hud-theme-qualified-640.png
+[  63% ] _update_scan_actions | fusheng-v14-hud-theme-qualified-1280.png
+[  65% ] _update_scan_actions | fusheng-v14-hud-theme-qualified-1920.png
+[  67% ] _update_scan_actions | fusheng-v14-hud-visitor-booked-640.png
+[  69% ] _update_scan_actions | fusheng-v14-hud-visitor-booked-1280.png
+[  71% ] _update_scan_actions | fusheng-v14-hud-visitor-booked-1920.png
+[  73% ] _update_scan_actions | fusheng-v14-hud-visitor-claim-640.png
+[  75% ] _update_scan_actions | fusheng-v14-hud-visitor-claim-1280.png
+[  77% ] _update_scan_actions | fusheng-v14-hud-visitor-claim-1920.png
+[  79% ] _update_scan_actions | fusheng-v14-hud-visitor-claimed-640.png
+[  81% ] _update_scan_actions | fusheng-v14-hud-visitor-claimed-1280.png
+[  83% ] _update_scan_actions | fusheng-v14-hud-visitor-claimed-1920.png
+[  85% ] _update_scan_actions | fusheng-v14-hud-visitor-eligible-640.png
+[  87% ] _update_scan_actions | fusheng-v14-hud-visitor-eligible-1280.png
+[  89% ] _update_scan_actions | fusheng-v14-hud-visitor-eligible-1920.png
+[  91% ] _update_scan_actions | fusheng-v14-hud-visitor-world-640.png
+[  93% ] _update_scan_actions | fusheng-v14-hud-visitor-world-1280.png
+[  95% ] _update_scan_actions | fusheng-v14-hud-visitor-world-1920.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importing Assets (48 steps)
+[   0% ] reimport | Preparing files to reimport...
+[   2% ] reimport | Preparing files to reimport...
+[   4% ] reimport | Preparing files to reimport...
+[   6% ] reimport | Preparing files to reimport...
+[   8% ] reimport | Preparing files to reimport...
+[  10% ] reimport | Preparing files to reimport...
+[  12% ] reimport | Preparing files to reimport...
+[  14% ] reimport | Preparing files to reimport...
+[  16% ] reimport | Preparing files to reimport...
+[  18% ] reimport | Preparing files to reimport...
+[  20% ] reimport | Preparing files to reimport...
+[  22% ] reimport | Preparing files to reimport...
+[  24% ] reimport | Preparing files to reimport...
+[  26% ] reimport | Preparing files to reimport...
+[  28% ] reimport | Preparing files to reimport...
+[  30% ] reimport | Preparing files to reimport...
+[  32% ] reimport | Preparing files to reimport...
+[  34% ] reimport | Preparing files to reimport...
+[  36% ] reimport | Preparing files to reimport...
+[  38% ] reimport | Preparing files to reimport...
+[  40% ] reimport | Preparing files to reimport...
+[  42% ] reimport | Preparing files to reimport...
+[  44% ] reimport | Preparing files to reimport...
+[  46% ] reimport | Preparing files to reimport...
+[  48% ] reimport | Preparing files to reimport...
+[  51% ] reimport | Preparing files to reimport...
+[  53% ] reimport | Preparing files to reimport...
+[  55% ] reimport | Preparing files to reimport...
+[  57% ] reimport | Preparing files to reimport...
+[  59% ] reimport | Preparing files to reimport...
+[  61% ] reimport | Preparing files to reimport...
+[  63% ] reimport | Preparing files to reimport...
+[  65% ] reimport | Preparing files to reimport...
+[  67% ] reimport | Preparing files to reimport...
+[  69% ] reimport | Preparing files to reimport...
+[  71% ] reimport | Preparing files to reimport...
+[  73% ] reimport | Preparing files to reimport...
+[  75% ] reimport | Preparing files to reimport...
+[  77% ] reimport | Preparing files to reimport...
+[  79% ] reimport | Preparing files to reimport...
+[  81% ] reimport | Preparing files to reimport...
+[  83% ] reimport | Preparing files to reimport...
+[  85% ] reimport | Preparing files to reimport...
+[  87% ] reimport | Preparing files to reimport...
+[  89% ] reimport | Preparing files to reimport...
+[  91% ] reimport | Preparing files to reimport...
+[  93% ] reimport | Preparing files to reimport...
+[  95% ] reimport | Preparing files to reimport...
+[   0% ] reimport | Executing pre-reimport operations...
+[   0% ] reimport | fusheng-v14-hud-theme-claimed-640.png
+[   2% ] reimport | fusheng-v14-hud-theme-claimed-1280.png
+[   4% ] reimport | fusheng-v14-hud-theme-claimed-1920.png
+[   6% ] reimport | fusheng-v14-hud-theme-mismatch-640.png
+[   8% ] reimport | fusheng-v14-hud-theme-mismatch-1280.png
+[  10% ] reimport | fusheng-v14-hud-theme-mismatch-1920.png
+[  12% ] reimport | fusheng-v14-hud-theme-qualified-640.png
+[  14% ] reimport | fusheng-v14-hud-theme-qualified-1280.png
+[  16% ] reimport | fusheng-v14-hud-theme-qualified-1920.png
+[  18% ] reimport | fusheng-v14-hud-visitor-booked-640.png
+[  20% ] reimport | fusheng-v14-hud-visitor-booked-1280.png
+[  22% ] reimport | fusheng-v14-hud-visitor-booked-1920.png
+[  24% ] reimport | fusheng-v14-hud-visitor-claim-640.png
+[  26% ] reimport | fusheng-v14-hud-visitor-claim-1280.png
+[  28% ] reimport | fusheng-v14-hud-visitor-claim-1920.png
+[  30% ] reimport | fusheng-v14-hud-visitor-claimed-640.png
+[  32% ] reimport | fusheng-v14-hud-visitor-claimed-1280.png
+[  34% ] reimport | fusheng-v14-hud-visitor-claimed-1920.png
+[  36% ] reimport | fusheng-v14-hud-visitor-eligible-640.png
+[  38% ] reimport | fusheng-v14-hud-visitor-eligible-1280.png
+[  40% ] reimport | fusheng-v14-hud-visitor-eligible-1920.png
+[  42% ] reimport | fusheng-v14-hud-visitor-world-640.png
+[  44% ] reimport | fusheng-v14-hud-visitor-world-1280.png
+[  46% ] reimport | fusheng-v14-hud-visitor-world-1920.png
+[  48% ] reimport | fusheng-v14-hud-build-category-640.png
+[  51% ] reimport | fusheng-v14-hud-build-category-1280.png
+[  53% ] reimport | fusheng-v14-hud-build-category-1920.png
+[  55% ] reimport | fusheng-v14-hud-build-page3-640.png
+[  57% ] reimport | fusheng-v14-hud-build-page3-1280.png
+[  59% ] reimport | fusheng-v14-hud-build-page3-1920.png
+[  61% ] reimport | fusheng-v14-hud-east-yard-640.png
+[  63% ] reimport | fusheng-v14-hud-east-yard-1280.png
+[  65% ] reimport | fusheng-v14-hud-east-yard-1920.png
+[  67% ] reimport | fusheng-v14-hud-expansion-locked-640.png
+[  69% ] reimport | fusheng-v14-hud-expansion-locked-1280.png
+[  71% ] reimport | fusheng-v14-hud-expansion-locked-1920.png
+[  73% ] reimport | fusheng-v14-hud-expansion-ready-640.png
+[  75% ] reimport | fusheng-v14-hud-expansion-ready-1280.png
+[  77% ] reimport | fusheng-v14-hud-expansion-ready-1920.png
+[  79% ] reimport | fusheng-v14-hud-G-new-640.png
+[  81% ] reimport | fusheng-v14-hud-G-new-1280.png
+[  83% ] reimport | fusheng-v14-hud-G-new-1920.png
+[  85% ] reimport | fusheng-v14-hud-garden-new-640.png
+[  87% ] reimport | fusheng-v14-hud-garden-new-1280.png
+[  89% ] reimport | fusheng-v14-hud-garden-new-1920.png
+[  91% ] reimport | fusheng-v14-hud-moon-layout-640.png
+[  93% ] reimport | fusheng-v14-hud-moon-layout-1280.png
+[  95% ] reimport | fusheng-v14-hud-moon-layout-1920.png
+[  97% ] reimport | Finalizing Asset Import...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importing Assets (48 steps)
+[   0% ] reimport | Executing post-reimport operations...
+[ DONE ] reimport
+
+[   0% ] savepack | Started Packing (102 steps)
+[   1% ] savepack | Storing File: res://.godot/imported/cat.png-82c34953e966d5c7a4f929a079fe8c7c.ctex
+[   1% ] savepack | Storing File: res://assets/actors/cat.png.import
+[   1% ] savepack | Storing File: res://.godot/imported/chicken.png-d5bc15c5fb4f00c1aa1dc1dc44881b4b.ctex
+[   1% ] savepack | Storing File: res://assets/actors/chicken.png.import
+[   1% ] savepack | Storing File: res://.godot/imported/player.png-35506cc633b2d4d87014f6beac201485.ctex
+[   1% ] savepack | Storing File: res://assets/actors/player.png.import
+[   1% ] savepack | Storing File: res://.godot/imported/player_axe.png-05adc47940a69e2d4da44e2215e388dc.ctex
+[   1% ] savepack | Storing File: res://assets/actors/player_axe.png.import
+[   1% ] savepack | Storing File: res://.godot/imported/player_watering.png-fe32e1773d415d2a0e27a27bb43bd8ee.ctex
+[   1% ] savepack | Storing File: res://assets/actors/player_watering.png.import
+[   1% ] savepack | Storing File: res://.godot/imported/amb_birds.wav-9d9cb651f25f87bc1877c582fb453b2e.sample
+[   1% ] savepack | Storing File: res://assets/audio/amb_birds.wav.import
+[   1% ] savepack | Storing File: res://.godot/imported/amb_creek_run.wav-8084f9fb161899c22e2955d9b1c5f65b.sample
+[   1% ] savepack | Storing File: res://assets/audio/amb_creek_run.wav.import
+[   2% ] savepack | Storing File: res://.godot/imported/amb_forest_wind.wav-ab3bb0406738f0e9005d2c46b8b7aa66.sample
+[   2% ] savepack | Storing File: res://assets/audio/amb_forest_wind.wav.import
+[   2% ] savepack | Storing File: res://.godot/imported/amb_garden_basin.wav-4e7b5fdee862c2c2f4cbf790684b50b2.sample
+[   2% ] savepack | Storing File: res://assets/audio/amb_garden_basin.wav.import
+[   2% ] savepack | Storing File: res://.godot/imported/amb_night_insects.wav-b135a034989199cc526f60706b8d3afb.sample
+[   2% ] savepack | Storing File: res://assets/audio/amb_night_insects.wav.import
+[   2% ] savepack | Storing File: res://.godot/imported/amb_rain.wav-5995007a2efdd9b9ddd6d4f114e56a6d.sample
+[   2% ] savepack | Storing File: res://assets/audio/amb_rain.wav.import
+[   2% ] savepack | Storing File: res://.godot/imported/amb_river.wav-b69dab33f7d64c7ae527f491c1e3f5b0.sample
+[   2% ] savepack | Storing File: res://assets/audio/amb_river.wav.import
+[   2% ] savepack | Storing File: res://.godot/imported/amb_summer_field.wav-2b81b704e32b9cc7c4c36cb52541a39d.sample
+[   2% ] savepack | Storing File: res://assets/audio/amb_summer_field.wav.import
+[   3% ] savepack | Storing File: res://.godot/imported/amb_tea_terrace.wav-a14b26da48c208cdcdd113ddf77339c1.sample
+[   3% ] savepack | Storing File: res://assets/audio/amb_tea_terrace.wav.import
+[   3% ] savepack | Storing File: res://.godot/imported/amb_winter_wind.wav-983ee5334a9f7d4d42d771df8dd061f9.sample
+[   3% ] savepack | Storing File: res://assets/audio/amb_winter_wind.wav.import
+[   3% ] savepack | Storing File: res://.godot/imported/build.wav-f0f37dcc9742a49a9d642f149ad65bb7.sample
+[   3% ] savepack | Storing File: res://assets/audio/build.wav.import
+[   3% ] savepack | Storing File: res://.godot/imported/coin.wav-e1bec9e9502a5df388e6fd33d4bb5689.sample
+[   3% ] savepack | Storing File: res://assets/audio/coin.wav.import
+[   3% ] savepack | Storing File: res://.godot/imported/confirm.wav-f384b89b03be0f4c54dea669aece985b.sample
+[   3% ] savepack | Storing File: res://assets/audio/confirm.wav.import
+[   3% ] savepack | Storing File: res://.godot/imported/harvest.wav-ed5e9237249004aba6aa7ecc7c501e25.sample
+[   3% ] savepack | Storing File: res://assets/audio/harvest.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/pastoral_loop.wav-984f3fbf30e630396fa7415818ffe3de.sample
+[   4% ] savepack | Storing File: res://assets/audio/pastoral_loop.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/reject.wav-bcc35f2289f1f375c2b5cf90bb8ccf32.sample
+[   4% ] savepack | Storing File: res://assets/audio/reject.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/reward.wav-3cc43db6eddc88900bb65eddb009ce91.sample
+[   4% ] savepack | Storing File: res://assets/audio/reward.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/step_ground.wav-071f228125912e503bfd4a2b2e182e43.sample
+[   4% ] savepack | Storing File: res://assets/audio/step_ground.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/step_stone.wav-ba32d28526a4ae9d5a96ccdbac13397f.sample
+[   4% ] savepack | Storing File: res://assets/audio/step_stone.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/step_wood.wav-47dce7280130029ac3fa193a67cf94b7.sample
+[   4% ] savepack | Storing File: res://assets/audio/step_wood.wav.import
+[   4% ] savepack | Storing File: res://.godot/imported/tool.wav-dfe5d0593d168404bc694947feed9867.sample
+[   4% ] savepack | Storing File: res://assets/audio/tool.wav.import
+[   5% ] savepack | Storing File: res://.godot/imported/visitor_bell.wav-5ead8fa0a8c8452880fffe52b92f8e81.sample
+[   5% ] savepack | Storing File: res://assets/audio/visitor_bell.wav.import
+[   5% ] savepack | Storing File: res://.godot/imported/water.wav-bd2ab1d6bdc9337433d5c6f8111fa80f.sample
+[   5% ] savepack | Storing File: res://assets/audio/water.wav.import
+[   5% ] savepack | Storing File: res://.godot/imported/clay_pot.png-039b6fc4fa683ec242b3ac1c52290b02.ctex
+[   5% ] savepack | Storing File: res://assets/decor/clay_pot.png.import
+[   5% ] savepack | Storing File: res://.godot/imported/drying_rack.png-7487a550ea550c08c8c877472a80eeaa.ctex
+[   5% ] savepack | Storing File: res://assets/decor/drying_rack.png.import
+[   5% ] savepack | Storing File: res://.godot/imported/shrub.png-f72c4ad6c7b6135cbb486242e69617d7.ctex
+[   5% ] savepack | Storing File: res://assets/decor/shrub.png.import
+[   5% ] savepack | Storing File: res://.godot/imported/stepping_stones.png-f46ad8d7ce9344a32a15f0ce6e9ab6ad.ctex
+[   5% ] savepack | Storing File: res://assets/decor/stepping_stones.png.import
+[   6% ] savepack | Storing File: res://.godot/imported/willow.png-0c3ef2b3674eeffbe211edcc752e2caa.ctex
+[   6% ] savepack | Storing File: res://assets/decor/willow.png.import
+[   6% ] savepack | Storing File: res://.godot/imported/yellow_flowers.png-b7a2661a5f75b61dd4231b82380b080d.ctex
+[   6% ] savepack | Storing File: res://assets/decor/yellow_flowers.png.import
+[   6% ] savepack | Storing File: res://.godot/imported/NotoSansSC.otf-3e84daac75282ad29409aea0e6fc92e1.fontdata
+[   6% ] savepack | Storing File: res://assets/fonts/NotoSansSC.otf.import
+[   6% ] savepack | Storing File: res://.godot/imported/NotoSerifSC.otf-cad0a8dcd340b415bc52d9f0e1784cde.fontdata
+[   6% ] savepack | Storing File: res://assets/fonts/NotoSerifSC.otf.import
+[   6% ] savepack | Storing File: res://.godot/imported/armor_slot.png-83b77be9606c0c724cefb158f3a09528.ctex
+[   6% ] savepack | Storing File: res://assets/ui/armor_slot.png.import
+[   6% ] savepack | Storing File: res://.godot/imported/axe.png-7ea045521f80987e477271bb34c62660.ctex
+[   6% ] savepack | Storing File: res://assets/ui/axe.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/bag.png-1affacd212211af129b14aa1f1f48f39.ctex
+[   7% ] savepack | Storing File: res://assets/ui/bag.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/berry.png-3de7d3f5812d830890c324ef0ca6d573.ctex
+[   7% ] savepack | Storing File: res://assets/ui/berry.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/berry_dish.png-41b4623935bb0d3e89a50fcd88dd0319.ctex
+[   7% ] savepack | Storing File: res://assets/ui/berry_dish.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/birthday.png-5a6666adfafa9f4fe7f6d940fc9871ef.ctex
+[   7% ] savepack | Storing File: res://assets/ui/birthday.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/build_bench.png-090aa9cb8c5e7ace4847738334291672.ctex
+[   7% ] savepack | Storing File: res://assets/ui/build_bench.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/build_coop.png-1d68499c2609ea0b981ae993bb0377c7.ctex
+[   7% ] savepack | Storing File: res://assets/ui/build_coop.png.import
+[   7% ] savepack | Storing File: res://.godot/imported/build_fence.png-ba94ac80ca8f388d3238859dbdab1a24.ctex
+[   7% ] savepack | Storing File: res://assets/ui/build_fence.png.import
+[   8% ] savepack | Storing File: res://.godot/imported/build_flower_pot.png-34686a0f543ff21dd78ac12bd93196d7.ctex
+[   8% ] savepack | Storing File: res://assets/ui/build_flower_pot.png.import
+[   8% ] savepack | Storing File: res://.godot/imported/build_hammer.png-530944a123c9e43d567c3273b2cf051d.ctex
+[   8% ] savepack | Storing File: res://assets/ui/build_hammer.png.import
+[   8% ] savepack | Storing File: res://.godot/imported/build_lamp.png-3848612b4a7f2620024e139e38080f8c.ctex
+[   8% ] savepack | Storing File: res://assets/ui/build_lamp.png.import
+[   8% ] savepack | Storing File: res://.godot/imported/build_rug.png-ecb9284356a07b8eb5cc7f4f3fd32b7f.ctex
+[   8% ] savepack | Storing File: res://assets/ui/build_rug.png.import
+[   8% ] savepack | Storing File: res://.godot/imported/build_stone_path.png-1d385311643ca6ed67bf07b3c0126baf.ctex
+[   8% ] savepack | Storing File: res://assets/ui/build_stone_path.png.import
+[   8% ] savepack | Storing File: res://.godot/imported/bun.png-7ff4002b8548e60a15264694aa9025f8.ctex
+[   8% ] savepack | Storing File: res://assets/ui/bun.png.import
+[   9% ] savepack | Storing File: res://.godot/imported/cabbage.png-bcd8c92d218dac228cfd69912192b601.ctex
+[   9% ] savepack | Storing File: res://assets/ui/cabbage.png.import
+[   9% ] savepack | Storing File: res://.godot/imported/cabbage_seed.png-57812a53131510560cf3c9c6a0558bb5.ctex
+[   9% ] savepack | Storing File: res://assets/ui/cabbage_seed.png.import
+[   9% ] savepack | Storing File: res://.godot/imported/chick.png-160e608bfda24146eea97b16bf8919e6.ctex
+[   9% ] savepack | Storing File: res://assets/ui/chick.png.import
+[   9% ] savepack | Storing File: res://.godot/imported/coin.png-d9debef27353ce88915cf147748ea67d.ctex
+[   9% ] savepack | Storing File: res://assets/ui/coin.png.import
+[   9% ] savepack | Storing File: res://.godot/imported/cook.png-627067f4575164d3b711206e18b12a6c.ctex
+[   9% ] savepack | Storing File: res://assets/ui/cook.png.import
+[   9% ] savepack | Storing File: res://.godot/imported/craft.png-d5bf1f2822ed0c96d1398e2065b2c04e.ctex
+[   9% ] savepack | Storing File: res://assets/ui/craft.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/dried_herb.png-4080fc67f568a7b1de8c4d3ae635e463.ctex
+[  10% ] savepack | Storing File: res://assets/ui/dried_herb.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/egg.png-dc3e95445cbc9523d438b321c3ad5e11.ctex
+[  10% ] savepack | Storing File: res://assets/ui/egg.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/egg_basket.png-21a67beece367b8b4342943b671e69cf.ctex
+[  10% ] savepack | Storing File: res://assets/ui/egg_basket.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/energy.png-2306a30f190a47163f5e7b1dbccf33cb.ctex
+[  10% ] savepack | Storing File: res://assets/ui/energy.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/feed.png-6b5873b2f6f1cc462ac66cf2ef65556b.ctex
+[  10% ] savepack | Storing File: res://assets/ui/feed.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/festival.png-61a53e2fe4498597aaee5954ce72fd35.ctex
+[  10% ] savepack | Storing File: res://assets/ui/festival.png.import
+[  10% ] savepack | Storing File: res://.godot/imported/festival_badge.png-bf33d1ae1273b2a1a05a406e5a2b0f53.ctex
+[  10% ] savepack | Storing File: res://assets/ui/festival_badge.png.import
+[  11% ] savepack | Storing File: res://.godot/imported/fiber.png-bf53b28e26954a2733f3f0b3d1e4e079.ctex
+[  11% ] savepack | Storing File: res://assets/ui/fiber.png.import
+[  11% ] savepack | Storing File: res://.godot/imported/firewood.png-6ca4cf7aa07eeb1a652dede190e675b9.ctex
+[  11% ] savepack | Storing File: res://assets/ui/firewood.png.import
+[  11% ] savepack | Storing File: res://.godot/imported/fish.png-72da21b7d27d1bab02ad8f564fca57b7.ctex
+[  11% ] savepack | Storing File: res://assets/ui/fish.png.import
+[  11% ] savepack | Storing File: res://.godot/imported/fishing_rod.png-3050bb867454f153e356f3d90d9cdd8f.ctex
+[  11% ] savepack | Storing File: res://assets/ui/fishing_rod.png.import
+[  11% ] savepack | Storing File: res://.godot/imported/food.png-50155763b779c3ecd8bd013a3378d85e.ctex
+[  11% ] savepack | Storing File: res://assets/ui/food.png.import
+[  11% ] savepack | Storing File: res://.godot/imported/gift.png-0d5582b8a4cc8be22327fa5221427b97.ctex
+[  11% ] savepack | Storing File: res://assets/ui/gift.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/grilled_fish.png-d0dd723ac4d60f944aa57d54ee8a2eae.ctex
+[  12% ] savepack | Storing File: res://assets/ui/grilled_fish.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/heart.png-3f1f80c56a1ca447e0349f7dd68592e0.ctex
+[  12% ] savepack | Storing File: res://assets/ui/heart.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/herb.png-a64c17f9ad4b54aaa422ee5caf3ace4a.ctex
+[  12% ] savepack | Storing File: res://assets/ui/herb.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/herbal_wrap.png-c5197be76755d6d9b4a1ad94b02b520c.ctex
+[  12% ] savepack | Storing File: res://assets/ui/herbal_wrap.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/hoe.png-60117b4c63cc66a2d61994ab19450082.ctex
+[  12% ] savepack | Storing File: res://assets/ui/hoe.png.import
+[  12% ] savepack | Storing File: res://.godot/imported/moon.png-b0a0dddfabf6e527028fec496a0c8ddf.ctex
+[  12% ] savepack | Storing File: res://assets/ui/moon.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/panel.png-3b9543c06792d57fdee8f168520a6a81.ctex
+[  13% ] savepack | Storing File: res://assets/ui/panel.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/plank.png-142bc62137920f9cbd09a6327a4dae63.ctex
+[  13% ] savepack | Storing File: res://assets/ui/plank.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/portrait.png-e38113a51af0848eef17ea72af0e37a4.ctex
+[  13% ] savepack | Storing File: res://assets/ui/portrait.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/production.png-ed02b2d52f89db47f54149c1da56cfa1.ctex
+[  13% ] savepack | Storing File: res://assets/ui/production.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/quest_scroll.png-45165ca4b65dd590f37a63106ca6bf76.ctex
+[  13% ] savepack | Storing File: res://assets/ui/quest_scroll.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/rope.png-4f5abf9d786b8ef9b7343ac60607e476.ctex
+[  13% ] savepack | Storing File: res://assets/ui/rope.png.import
+[  13% ] savepack | Storing File: res://.godot/imported/season_autumn.png-3eb5a202fa3b54011a5532bcce6e2670.ctex
+[  13% ] savepack | Storing File: res://assets/ui/season_autumn.png.import
+[  14% ] savepack | Storing File: res://.godot/imported/season_spring.png-9c5600b23e3310f118dcece47c7c13a0.ctex
+[  14% ] savepack | Storing File: res://assets/ui/season_spring.png.import
+[  14% ] savepack | Storing File: res://.godot/imported/season_summer.png-ec1a3a266abdf3d557b9b7368a011921.ctex
+[  14% ] savepack | Storing File: res://assets/ui/season_summer.png.import
+[  14% ] savepack | Storing File: res://.godot/imported/season_winter.png-4c4a22cd68912637cb27ce81db5c1282.ctex
+[  14% ] savepack | Storing File: res://assets/ui/season_winter.png.import
+[  14% ] savepack | Storing File: res://.godot/imported/shop_cash.png-e117e2e966e7e8f16ad6beb18af6464d.ctex
+[  14% ] savepack | Storing File: res://assets/ui/shop_cash.png.import
+[  14% ] savepack | Storing File: res://.godot/imported/slot.png-dd6f921b030f8a7680aa185d0c921f5e.ctex
+[  14% ] savepack | Storing File: res://assets/ui/slot.png.import
+[  14% ] savepack | Storing File: res://.godot/imported/slot_selected.png-86dfa460ef7f78b1495c3ad5717c6703.ctex
+[  14% ] savepack | Storing File: res://assets/ui/slot_selected.png.import
+[  15% ] savepack | Storing File: res://.godot/imported/social.png-015a54889646d60dac4d1a0d51e71ca5.ctex
+[  15% ] savepack | Storing File: res://assets/ui/social.png.import
+[  15% ] savepack | Storing File: res://.godot/imported/spirit_herb.png-4b489f473e048cdd3a33077057aeb90c.ctex
+[  15% ] savepack | Storing File: res://assets/ui/spirit_herb.png.import
+[  15% ] savepack | Storing File: res://.godot/imported/staff.png-637d61c714da18c64fdf51dde02eac81.ctex
+[  15% ] savepack | Storing File: res://assets/ui/staff.png.import
+[  15% ] savepack | Storing File: res://.godot/imported/stone.png-a9ec9c7b21702fad75f402c35bd50098.ctex
+[  15% ] savepack | Storing File: res://assets/ui/stone.png.import
+[  15% ] savepack | Storing File: res://.godot/imported/sun.png-efe2380bd6ae94418a82cab808c60d70.ctex
+[  15% ] savepack | Storing File: res://assets/ui/sun.png.import
+[  15% ] savepack | Storing File: res://.godot/imported/thirst.png-fd79d714f34ba6971d09656a47dc2ec6.ctex
+[  15% ] savepack | Storing File: res://assets/ui/thirst.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/veggie_soup.png-5ca3c05374fe38815904907c89240013.ctex
+[  16% ] savepack | Storing File: res://assets/ui/veggie_soup.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/watering_can.png-033beda31c930303c1d6fd50ad528dec.ctex
+[  16% ] savepack | Storing File: res://assets/ui/watering_can.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/water_drop.png-e62e8e60a9bcfedef397e162699e620d.ctex
+[  16% ] savepack | Storing File: res://assets/ui/water_drop.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/weapon_slot.png-9f6c41d4a21e316439912a3c45a70cfc.ctex
+[  16% ] savepack | Storing File: res://assets/ui/weapon_slot.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/weather_cloud.png-4a62a99e4be4f9810d020101ab2db9bb.ctex
+[  16% ] savepack | Storing File: res://assets/ui/weather_cloud.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/weather_rain.png-e0547783c70bf7f971814e343962c6f3.ctex
+[  16% ] savepack | Storing File: res://assets/ui/weather_rain.png.import
+[  16% ] savepack | Storing File: res://.godot/imported/weather_snow.png-5aeccd88781d2b9b4a1b3b8b1ea0d6db.ctex
+[  16% ] savepack | Storing File: res://assets/ui/weather_snow.png.import
+[  17% ] savepack | Storing File: res://.godot/imported/wild_hide.png-b97b2de3155d6398f0b9d1e914541498.ctex
+[  17% ] savepack | Storing File: res://assets/ui/wild_hide.png.import
+[  17% ] savepack | Storing File: res://.godot/imported/wood.png-eda43b56bd44f129aae10357c8d6cc04.ctex
+[  17% ] savepack | Storing File: res://assets/ui/wood.png.import
+[  17% ] savepack | Storing File: res://.godot/imported/wooden_blade.png-9601572bd036ef8706a0f7e08471b56d.ctex
+[  17% ] savepack | Storing File: res://assets/ui/wooden_blade.png.import
+[  17% ] savepack | Storing File: res://.godot/imported/woven_vest.png-37b615f048dd2dd572ad80a8122ecb16.ctex
+[  17% ] savepack | Storing File: res://assets/ui/woven_vest.png.import
+[  17% ] savepack | Storing File: res://.godot/imported/berry.png-2e2de94fd4223fcc3789c21c585537fd.ctex
+[  17% ] savepack | Storing File: res://assets/v02_world/berry.png.import
+[  17% ] savepack | Storing File: res://.godot/imported/depleted_berry.png-f78ff5c87158cdee9d9ac54ce0be2483.ctex
+[  17% ] savepack | Storing File: res://assets/v02_world/depleted_berry.png.import
+[  18% ] savepack | Storing File: res://.godot/imported/depleted_fiber.png-9cafd1552f85930168a0faecf7c233f0.ctex
+[  18% ] savepack | Storing File: res://assets/v02_world/depleted_fiber.png.import
+[  18% ] savepack | Storing File: res://.godot/imported/depleted_herb.png-6f9d440a8c50bf9e3d725fd6d09411ba.ctex
+[  18% ] savepack | Storing File: res://assets/v02_world/depleted_herb.png.import
+[  18% ] savepack | Storing File: res://.godot/imported/depleted_stone.png-bc1e121cf7d3655b804e3d829e0056e1.ctex
+[  18% ] savepack | Storing File: res://assets/v02_world/depleted_stone.png.import
+[  18% ] savepack | Storing File: res://.godot/imported/fiber.png-448ff77cfb45b8f99b4e400b8b8e2055.ctex
+[  18% ] savepack | Storing File: res://assets/v02_world/fiber.png.import
+[  18% ] savepack | Storing File: res://.godot/imported/fishing.png-9617c8166aeabe37aeb1eab445c70fa1.ctex
+[  18% ] savepack | Storing File: res://assets/v02_world/fishing.png.import
+[  18% ] savepack | Storing File: res://.godot/imported/herb.png-af1ef718c4d7b140dd929bc2a86e6e19.ctex
+[  18% ] savepack | Storing File: res://assets/v02_world/herb.png.import
+[  19% ] savepack | Storing File: res://assets/v02_world/manifest.json
+[  19% ] savepack | Storing File: res://.godot/imported/stone.png-13b17035cbd4b9f6a8fc6dc137d9eab9.ctex
+[  19% ] savepack | Storing File: res://assets/v02_world/stone.png.import
+[  19% ] savepack | Storing File: res://.godot/imported/stove.png-2ce12c6c3a167aa46323d4c6f2604529.ctex
+[  19% ] savepack | Storing File: res://assets/v02_world/stove.png.import
+[  19% ] savepack | Storing File: res://.godot/imported/workbench.png-4a031daec9ed2e8df08eaee69b78d6b3.ctex
+[  19% ] savepack | Storing File: res://assets/v02_world/workbench.png.import
+[  19% ] savepack | Storing File: res://.godot/imported/lin.png-5b29eeb3bedf298535be306c7f45aad7.ctex
+[  19% ] savepack | Storing File: res://assets/v03_npcs/lin.png.import
+[  19% ] savepack | Storing File: res://.godot/imported/lin_portrait.png-255baedb4c36977cee7ff5acb3b20357.ctex
+[  19% ] savepack | Storing File: res://assets/v03_npcs/lin_portrait.png.import
+[  19% ] savepack | Storing File: res://.godot/imported/lu.png-9c3ff2ff5ce8c0d8c1917708aaaf67f7.ctex
+[  19% ] savepack | Storing File: res://assets/v03_npcs/lu.png.import
+[  20% ] savepack | Storing File: res://.godot/imported/lu_portrait.png-bea3f5bd48afd22d975c6c17827d29a7.ctex
+[  20% ] savepack | Storing File: res://assets/v03_npcs/lu_portrait.png.import
+[  20% ] savepack | Storing File: res://.godot/imported/yue.png-49e46a90218c7448002d19ba393ae5e5.ctex
+[  20% ] savepack | Storing File: res://assets/v03_npcs/yue.png.import
+[  20% ] savepack | Storing File: res://.godot/imported/yue_portrait.png-30ca7300acb9d2d8fb50a85826205a4d.ctex
+[  20% ] savepack | Storing File: res://assets/v03_npcs/yue_portrait.png.import
+[  20% ] savepack | Storing File: res://.godot/imported/ground_stone.png-097544254ad9967e29034eeb70077310.ctex
+[  20% ] savepack | Storing File: res://assets/v03_world/ground_stone.png.import
+[  20% ] savepack | Storing File: res://.godot/imported/ground_stone_1.png-2d7c011dac0b16b37fd5b0ce1961c504.ctex
+[  20% ] savepack | Storing File: res://assets/v03_world/ground_stone_1.png.import
+[  20% ] savepack | Storing File: res://.godot/imported/ground_stone_2.png-2eaa6fa84cb901b25e01d23be5d02738.ctex
+[  20% ] savepack | Storing File: res://assets/v03_world/ground_stone_2.png.import
+[  21% ] savepack | Storing File: res://assets/v03_world/manifest.json
+[  21% ] savepack | Storing File: res://.godot/imported/stone_moss.png-0ccd0391afb26a407c35373776658178.ctex
+[  21% ] savepack | Storing File: res://assets/v03_world/stone_moss.png.import
+[  21% ] savepack | Storing File: res://.godot/imported/village_carpenter.png-29b202319ec87a40a8be65b52f634445.ctex
+[  21% ] savepack | Storing File: res://assets/v03_world/village_carpenter.png.import
+[  21% ] savepack | Storing File: res://.godot/imported/village_flowerbed.png-c29bc30441cbd3ff83ab0878651b81b2.ctex
+[  21% ] savepack | Storing File: res://assets/v03_world/village_flowerbed.png.import
+[  21% ] savepack | Storing File: res://.godot/imported/village_gate.png-8bad9f60b43cf2dc26116c00b6f9e61b.ctex
+[  21% ] savepack | Storing File: res://assets/v03_world/village_gate.png.import
+[  21% ] savepack | Storing File: res://.godot/imported/village_goods.png-3346d3151ec29636075855e6d2ff62fb.ctex
+[  21% ] savepack | Storing File: res://assets/v03_world/village_goods.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/village_ground.png-8c9f8e57873178dbf99385aeae516ef9.ctex
+[  22% ] savepack | Storing File: res://assets/v03_world/village_ground.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/village_house.png-b142300d4c0524a38326b3a412707b8c.ctex
+[  22% ] savepack | Storing File: res://assets/v03_world/village_house.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/village_lantern.png-2fe07fe9e4d8036c24b220838e2be113.ctex
+[  22% ] savepack | Storing File: res://assets/v03_world/village_lantern.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/village_notice.png-0bc53a7dbd8e157dc2651572d09b4343.ctex
+[  22% ] savepack | Storing File: res://assets/v03_world/village_notice.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/village_shop.png-443fa9bc97fef9ab6ac7fbc18cd4ef92.ctex
+[  22% ] savepack | Storing File: res://assets/v03_world/village_shop.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/boar.png-6014abe5d66b8dd08814c714afcd6a74.ctex
+[  22% ] savepack | Storing File: res://assets/v04_actors/boar.png.import
+[  22% ] savepack | Storing File: res://.godot/imported/spirit.png-1f7620c4146bfa4d56d7ca2c8961fb30.ctex
+[  22% ] savepack | Storing File: res://assets/v04_actors/spirit.png.import
+[  23% ] savepack | Storing File: res://.godot/imported/forest_bamboo.png-11cb66e37876d9faf8b5e9f6dd335edb.ctex
+[  23% ] savepack | Storing File: res://assets/v04_world/forest_bamboo.png.import
+[  23% ] savepack | Storing File: res://.godot/imported/forest_bank_left.png-e96174991e27477e15b2a98306a98db0.ctex
+[  23% ] savepack | Storing File: res://assets/v04_world/forest_bank_left.png.import
+[  23% ] savepack | Storing File: res://.godot/imported/forest_bank_right.png-4a34ef7efeb799e7b5ab4a0fb84a7806.ctex
+[  23% ] savepack | Storing File: res://assets/v04_world/forest_bank_right.png.import
+[  23% ] savepack | Storing File: res://.godot/imported/forest_gate.png-d7cba8978af391815484fbe746268692.ctex
+[  23% ] savepack | Storing File: res://assets/v04_world/forest_gate.png.import
+[  23% ] savepack | Storing File: res://.godot/imported/forest_ground.png-c09aec59c080051893f69f508d356a6c.ctex
+[  23% ] savepack | Storing File: res://assets/v04_world/forest_ground.png.import
+[  23% ] savepack | Storing File: res://.godot/imported/forest_ground_1.png-15a66519b6bbb1b54edea67b6b81b198.ctex
+[  23% ] savepack | Storing File: res://assets/v04_world/forest_ground_1.png.import
+[  24% ] savepack | Storing File: res://.godot/imported/forest_ground_2.png-095de73a59de110d8b41a5b93964604b.ctex
+[  24% ] savepack | Storing File: res://assets/v04_world/forest_ground_2.png.import
+[  24% ] savepack | Storing File: res://.godot/imported/forest_ground_3.png-89ec5bbda2825847a78cb3ee00c11ebe.ctex
+[  24% ] savepack | Storing File: res://assets/v04_world/forest_ground_3.png.import
+[  24% ] savepack | Storing File: res://.godot/imported/forest_log.png-b03a5a440add9c4f53793c2fe692c8b9.ctex
+[  24% ] savepack | Storing File: res://assets/v04_world/forest_log.png.import
+[  24% ] savepack | Storing File: res://.godot/imported/forest_path.png-89281578338aa8eb1a72644173f1132c.ctex
+[  24% ] savepack | Storing File: res://assets/v04_world/forest_path.png.import
+[  24% ] savepack | Storing File: res://.godot/imported/forest_path_1.png-af2bc6c1b562f6d5542136f3406a312a.ctex
+[  24% ] savepack | Storing File: res://assets/v04_world/forest_path_1.png.import
+[  24% ] savepack | Storing File: res://.godot/imported/forest_path_2.png-d5f08814ebbb3fd28e9578f4be70a116.ctex
+[  24% ] savepack | Storing File: res://assets/v04_world/forest_path_2.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_path_3.png-42dd18d2f46c0616d4dab66c622928e2.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_path_3.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_path_edge_e.png-ba5313ede6901ae6c1582f0f3691529d.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_path_edge_e.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_path_edge_n.png-7614e80faeb72b1f02608ccc38d93f8c.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_path_edge_n.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_path_edge_s.png-89aeb44fb41797d6ba3b4022fb8e946d.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_path_edge_s.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_path_edge_w.png-d06710e6a99fe75e327c196b03ca90de.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_path_edge_w.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_pine.png-0eb2901629e558715bf33a814d9078d2.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_pine.png.import
+[  25% ] savepack | Storing File: res://.godot/imported/forest_rock.png-68d10c9bda23e2ba01da8eacb6a7263b.ctex
+[  25% ] savepack | Storing File: res://assets/v04_world/forest_rock.png.import
+[  26% ] savepack | Storing File: res://.godot/imported/forest_shrub.png-6d36db3065483fb56a32b756db45ec82.ctex
+[  26% ] savepack | Storing File: res://assets/v04_world/forest_shrub.png.import
+[  26% ] savepack | Storing File: res://.godot/imported/forest_water.png-11fe76c3b75f2a7c1fa73007bd3bc7cd.ctex
+[  26% ] savepack | Storing File: res://assets/v04_world/forest_water.png.import
+[  26% ] savepack | Storing File: res://.godot/imported/forest_water_1.png-22284ff28ac9c5ac86b1d239cdb710a9.ctex
+[  26% ] savepack | Storing File: res://assets/v04_world/forest_water_1.png.import
+[  26% ] savepack | Storing File: res://.godot/imported/forest_water_2.png-5d8319efb0cb589cc183a3a512027b09.ctex
+[  26% ] savepack | Storing File: res://assets/v04_world/forest_water_2.png.import
+[  26% ] savepack | Storing File: res://.godot/imported/forest_water_3.png-a50dd52b64966d4a8a49453dbd987fdf.ctex
+[  26% ] savepack | Storing File: res://assets/v04_world/forest_water_3.png.import
+[  26% ] savepack | Storing File: res://.godot/imported/loot_bag.png-dc1f2282eb6dcfa672d076ca8d5ff6c9.ctex
+[  26% ] savepack | Storing File: res://assets/v04_world/loot_bag.png.import
+[  27% ] savepack | Storing File: res://assets/v04_world/manifest.json
+[  27% ] savepack | Storing File: res://.godot/imported/chick.png-be558b9bcd2b656734d4fd9ede8a2a80.ctex
+[  27% ] savepack | Storing File: res://assets/v05_actors/chick.png.import
+[  27% ] savepack | Storing File: res://.godot/imported/build_bench_h.png-a2d4e6240e918238a37688bdd2fc1b20.ctex
+[  27% ] savepack | Storing File: res://assets/v05_world/build_bench_h.png.import
+[  27% ] savepack | Storing File: res://.godot/imported/build_bench_v.png-96df248ab02203e55e108a0c8398d50c.ctex
+[  27% ] savepack | Storing File: res://assets/v05_world/build_bench_v.png.import
+[  27% ] savepack | Storing File: res://.godot/imported/build_coop.png-34fb958c39e393885a9d7408f2804e84.ctex
+[  27% ] savepack | Storing File: res://assets/v05_world/build_coop.png.import
+[  27% ] savepack | Storing File: res://.godot/imported/build_fence_h.png-b2b3f2b9b166ca5eba69a44a47842889.ctex
+[  27% ] savepack | Storing File: res://assets/v05_world/build_fence_h.png.import
+[  28% ] savepack | Storing File: res://.godot/imported/build_fence_v.png-b00988907c21648c1272a62c0c6e2fc0.ctex
+[  28% ] savepack | Storing File: res://assets/v05_world/build_fence_v.png.import
+[  28% ] savepack | Storing File: res://.godot/imported/build_flower_pot.png-f427086fdfdd28de0f1c8a4c15524369.ctex
+[  28% ] savepack | Storing File: res://assets/v05_world/build_flower_pot.png.import
+[  28% ] savepack | Storing File: res://.godot/imported/build_lamp.png-2119cda64e6a9b6fb26aecda26748f2e.ctex
+[  28% ] savepack | Storing File: res://assets/v05_world/build_lamp.png.import
+[  28% ] savepack | Storing File: res://.godot/imported/build_rug.png-94dfaf1ebd6ffe05c938afaa34f0af2e.ctex
+[  28% ] savepack | Storing File: res://assets/v05_world/build_rug.png.import
+[  28% ] savepack | Storing File: res://.godot/imported/build_stone_path.png-48a95594007bd252ba602ea54f80ccb7.ctex
+[  28% ] savepack | Storing File: res://assets/v05_world/build_stone_path.png.import
+[  28% ] savepack | Storing File: res://assets/v05_world/manifest.json
+[  28% ] savepack | Storing File: res://.godot/imported/yard_board.png-b28b4d13f1e01cbf23933ccb3408a6f9.ctex
+[  28% ] savepack | Storing File: res://assets/v05_world/yard_board.png.import
+[  29% ] savepack | Storing File: res://.godot/imported/yard_board_1.png-0edea86d8421ae07bfc6112901da4ec7.ctex
+[  29% ] savepack | Storing File: res://assets/v05_world/yard_board_1.png.import
+[  29% ] savepack | Storing File: res://.godot/imported/yard_board_2.png-b6f6bad4b066ffc0f2e5129d08dd6613.ctex
+[  29% ] savepack | Storing File: res://assets/v05_world/yard_board_2.png.import
+[  29% ] savepack | Storing File: res://.godot/imported/yard_flowers.png-4c9fec41410d2a3b1239e60c24f6d9b2.ctex
+[  29% ] savepack | Storing File: res://assets/v05_world/yard_flowers.png.import
+[  29% ] savepack | Storing File: res://.godot/imported/yard_gate.png-f94857c61d12a825e38b4f12176cefd7.ctex
+[  29% ] savepack | Storing File: res://assets/v05_world/yard_gate.png.import
+[  29% ] savepack | Storing File: res://.godot/imported/yard_ground.png-f8a34d5cbc3d7e60957ec054fd29e36a.ctex
+[  29% ] savepack | Storing File: res://assets/v05_world/yard_ground.png.import
+[  29% ] savepack | Storing File: res://.godot/imported/yard_ground_1.png-6fcb773ac7689aa8e776e72a0e92575a.ctex
+[  29% ] savepack | Storing File: res://assets/v05_world/yard_ground_1.png.import
+[  30% ] savepack | Storing File: res://.godot/imported/yard_ground_2.png-befc73382c230861155f005eedbf8cc3.ctex
+[  30% ] savepack | Storing File: res://assets/v05_world/yard_ground_2.png.import
+[  30% ] savepack | Storing File: res://.godot/imported/yard_ground_3.png-2abcc954ea366c8874c2af472e5767eb.ctex
+[  30% ] savepack | Storing File: res://assets/v05_world/yard_ground_3.png.import
+[  30% ] savepack | Storing File: res://.godot/imported/afu.png-819fce34936757987880a7341eeb63ea.ctex
+[  30% ] savepack | Storing File: res://assets/v06_actors/afu.png.import
+[  30% ] savepack | Storing File: res://.godot/imported/afu_portrait.png-f0f5badd8bdcd3ba808e6a1524b4976f.ctex
+[  30% ] savepack | Storing File: res://assets/v06_actors/afu_portrait.png.import
+[  30% ] savepack | Storing File: res://.godot/imported/aning.png-301fb8917cea0ba1f73294030c933263.ctex
+[  30% ] savepack | Storing File: res://assets/v06_actors/aning.png.import
+[  30% ] savepack | Storing File: res://.godot/imported/aning_portrait.png-6d0b063c24b8f38a5cd5b37b2760fae9.ctex
+[  30% ] savepack | Storing File: res://assets/v06_actors/aning_portrait.png.import
+[  31% ] savepack | Storing File: res://.godot/imported/customer.png-43585c94ef55e4671c05328ed9779890.ctex
+[  31% ] savepack | Storing File: res://assets/v06_actors/customer.png.import
+[  31% ] savepack | Storing File: res://.godot/imported/customer_portrait.png-eedbaf95bec7451651a5a03a3d86041e.ctex
+[  31% ] savepack | Storing File: res://assets/v06_actors/customer_portrait.png.import
+[  31% ] savepack | Storing File: res://.godot/imported/cashbox.png-c572d8e2e535fd9660b41cc759f98bdf.ctex
+[  31% ] savepack | Storing File: res://assets/v06_world/cashbox.png.import
+[  31% ] savepack | Storing File: res://.godot/imported/ledger_board.png-053108391f77262db046c8e30bca977c.ctex
+[  31% ] savepack | Storing File: res://assets/v06_world/ledger_board.png.import
+[  31% ] savepack | Storing File: res://assets/v06_world/manifest.json
+[  31% ] savepack | Storing File: res://.godot/imported/shelf.png-1bdb70eefd3a8af8d3d4de12b14007c4.ctex
+[  31% ] savepack | Storing File: res://assets/v06_world/shelf.png.import
+[  31% ] savepack | Storing File: res://.godot/imported/shop_baseboard.png-b08ba48aabd56e96beddb6040cfea4d4.ctex
+[  31% ] savepack | Storing File: res://assets/v06_world/shop_baseboard.png.import
+[  32% ] savepack | Storing File: res://.godot/imported/shop_cashbox.png-192d4ffcf31a891fda22462bead40a19.ctex
+[  32% ] savepack | Storing File: res://assets/v06_world/shop_cashbox.png.import
+[  32% ] savepack | Storing File: res://.godot/imported/shop_counter.png-765d5f0a609849833eefe54aa5ceffa4.ctex
+[  32% ] savepack | Storing File: res://assets/v06_world/shop_counter.png.import
+[  32% ] savepack | Storing File: res://.godot/imported/shop_exit.png-914900ec619ee28a0cf4eed204bf08f8.ctex
+[  32% ] savepack | Storing File: res://assets/v06_world/shop_exit.png.import
+[  32% ] savepack | Storing File: res://.godot/imported/shop_floor.png-c62d1cdcdd5c4c4402590baa6acffa52.ctex
+[  32% ] savepack | Storing File: res://assets/v06_world/shop_floor.png.import
+[  32% ] savepack | Storing File: res://.godot/imported/shop_floor_1.png-f3ae93613071b92bdb2a66f5c0dfe26f.ctex
+[  32% ] savepack | Storing File: res://assets/v06_world/shop_floor_1.png.import
+[  32% ] savepack | Storing File: res://.godot/imported/shop_floor_2.png-7544926f3ec3cdce84874d1a7520f0f6.ctex
+[  32% ] savepack | Storing File: res://assets/v06_world/shop_floor_2.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_floor_3.png-8b05aff1e0a789f6784f64da2dc73154.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_floor_3.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_goods.png-6a25a9f2d3900a5570a2b986e44a3beb.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_goods.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_goods_eggs.png-ca03ed31499f62dc774c1885610d2f98.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_goods_eggs.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_goods_produce.png-4cfbf798d67aab82bcb30f66c7989593.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_goods_produce.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_goods_timber.png-eb737c92a65b414c80e00e3ded5d3a14.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_goods_timber.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_lantern.png-4c38ccf626e1e733ccc8bc84e8d623c4.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_lantern.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_ledger.png-46789e9f1dcf84f7cef6f94c1e64f5fe.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_ledger.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_mat.png-19934f194b0109d7bc0910a9882919af.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_mat.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_shelf.png-06cc4678310de44fb5f1e47b2d1981a4.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_shelf.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_sign.png-a98834643cc4274587492b11766d0ebe.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_sign.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_wall.png-b42ad54263836e1fe32950516593f18c.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_wall.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_wall_1.png-d78130d3ba2b0bee1146b743138c9411.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_wall_1.png.import
+[  33% ] savepack | Storing File: res://.godot/imported/shop_wall_2.png-8b6660f6ff027e5cd6dcfb19c1a019a1.ctex
+[  33% ] savepack | Storing File: res://assets/v06_world/shop_wall_2.png.import
+[  34% ] savepack | Storing File: res://.godot/imported/shop_window.png-725d460751964735b18e6056dd48ce12.ctex
+[  34% ] savepack | Storing File: res://assets/v06_world/shop_window.png.import
+[  34% ] savepack | Storing File: res://.godot/imported/shop_worktable.png-680b4c1224ca822825e082aa0d805897.ctex
+[  34% ] savepack | Storing File: res://assets/v06_world/shop_worktable.png.import
+[  34% ] savepack | Storing File: res://.godot/imported/worktable.png-939d45dba93904b0d47d414d6ad46b52.ctex
+[  34% ] savepack | Storing File: res://assets/v06_world/worktable.png.import
+[  34% ] savepack | Storing File: res://.godot/imported/autumn_leaf.png-e85ee733144ab49d42faf01851368039.ctex
+[  34% ] savepack | Storing File: res://assets/v07_world/autumn_leaf.png.import
+[  34% ] savepack | Storing File: res://.godot/imported/bamboo_autumn.png-01f2c6350da5a492e3a37a89a2c6d705.ctex
+[  34% ] savepack | Storing File: res://assets/v07_world/bamboo_autumn.png.import
+[  34% ] savepack | Storing File: res://.godot/imported/bamboo_summer.png-69d7cc5bf30b43d37876c108b71bd8e5.ctex
+[  34% ] savepack | Storing File: res://assets/v07_world/bamboo_summer.png.import
+[  35% ] savepack | Storing File: res://.godot/imported/bamboo_winter.png-be64b2178755540386cd97773865dee6.ctex
+[  35% ] savepack | Storing File: res://assets/v07_world/bamboo_winter.png.import
+[  35% ] savepack | Storing File: res://.godot/imported/festival_banner.png-b08e5bad0cde1274212d231dd74111b1.ctex
+[  35% ] savepack | Storing File: res://assets/v07_world/festival_banner.png.import
+[  35% ] savepack | Storing File: res://.godot/imported/festival_lantern.png-9535029b28f28a5f5fcdf34751ff54d9.ctex
+[  35% ] savepack | Storing File: res://assets/v07_world/festival_lantern.png.import
+[  35% ] savepack | Storing File: res://.godot/imported/forest_bamboo_autumn.png-dd2c15a6066b9a8cc7fd058dbdc2ae21.ctex
+[  35% ] savepack | Storing File: res://assets/v07_world/forest_bamboo_autumn.png.import
+[  35% ] savepack | Storing File: res://.godot/imported/forest_bamboo_summer.png-6efd8a2d4ac5b48a5e29746a7738ee36.ctex
+[  35% ] savepack | Storing File: res://assets/v07_world/forest_bamboo_summer.png.import
+[  35% ] savepack | Storing File: res://.godot/imported/forest_bamboo_winter.png-63d5b1d27dc66dc16ec09c02193f25a6.ctex
+[  35% ] savepack | Storing File: res://assets/v07_world/forest_bamboo_winter.png.import
+[  36% ] savepack | Storing File: res://.godot/imported/forest_pine_autumn.png-6c8b28eff324b78f4c88bda21c3e4a04.ctex
+[  36% ] savepack | Storing File: res://assets/v07_world/forest_pine_autumn.png.import
+[  36% ] savepack | Storing File: res://.godot/imported/forest_pine_summer.png-424db93876856057f082a9117b1165cd.ctex
+[  36% ] savepack | Storing File: res://assets/v07_world/forest_pine_summer.png.import
+[  36% ] savepack | Storing File: res://.godot/imported/forest_pine_winter.png-551f16459a59b6bbb7881c74a60f6841.ctex
+[  36% ] savepack | Storing File: res://assets/v07_world/forest_pine_winter.png.import
+[  36% ] savepack | Storing File: res://.godot/imported/forest_shrub_autumn.png-093c1671f33a9f1c6fb40328a4a047aa.ctex
+[  36% ] savepack | Storing File: res://assets/v07_world/forest_shrub_autumn.png.import
+[  36% ] savepack | Storing File: res://.godot/imported/forest_shrub_summer.png-177e33644ae2027ec73afc93b33cc617.ctex
+[  36% ] savepack | Storing File: res://assets/v07_world/forest_shrub_summer.png.import
+[  36% ] savepack | Storing File: res://.godot/imported/forest_shrub_winter.png-eab06466a34b986f2a671993922d9ea8.ctex
+[  36% ] savepack | Storing File: res://assets/v07_world/forest_shrub_winter.png.import
+[  36% ] savepack | Storing File: res://assets/v07_world/manifest.json
+[  37% ] savepack | Storing File: res://.godot/imported/peach_autumn.png-8977075754b4d8f8bb264e0370d824e6.ctex
+[  37% ] savepack | Storing File: res://assets/v07_world/peach_autumn.png.import
+[  37% ] savepack | Storing File: res://.godot/imported/peach_summer.png-c49ebc6e95c5a623483b1bafd4df2dc2.ctex
+[  37% ] savepack | Storing File: res://assets/v07_world/peach_summer.png.import
+[  37% ] savepack | Storing File: res://.godot/imported/peach_winter.png-217cc3a86a69d62f72e81deb9d5f8532.ctex
+[  37% ] savepack | Storing File: res://assets/v07_world/peach_winter.png.import
+[  37% ] savepack | Storing File: res://.godot/imported/rain_drop.png-5cd12cebc8646864f778eb4cf6d0bd8b.ctex
+[  37% ] savepack | Storing File: res://assets/v07_world/rain_drop.png.import
+[  37% ] savepack | Storing File: res://.godot/imported/snowflake.png-c94f3fca10a45a74db6aea72238b0fec.ctex
+[  37% ] savepack | Storing File: res://assets/v07_world/snowflake.png.import
+[  37% ] savepack | Storing File: res://.godot/imported/snow_patch.png-d2f91ba3e9d203092cd3e666601f2251.ctex
+[  37% ] savepack | Storing File: res://assets/v07_world/snow_patch.png.import
+[  38% ] savepack | Storing File: res://.godot/imported/snow_patch_1.png-25b925e365dd4765521e26221489371f.ctex
+[  38% ] savepack | Storing File: res://assets/v07_world/snow_patch_1.png.import
+[  38% ] savepack | Storing File: res://.godot/imported/snow_patch_2.png-0b9151626175ec082b162ecb7571d4f6.ctex
+[  38% ] savepack | Storing File: res://assets/v07_world/snow_patch_2.png.import
+[  38% ] savepack | Storing File: res://.godot/imported/snow_patch_3.png-a48765e6f574d2cf9eed9f7798b44cbc.ctex
+[  38% ] savepack | Storing File: res://assets/v07_world/snow_patch_3.png.import
+[  38% ] savepack | Storing File: res://.godot/imported/spring_petal.png-16682b350fe123cfc78137434418b6ef.ctex
+[  38% ] savepack | Storing File: res://assets/v07_world/spring_petal.png.import
+[  38% ] savepack | Storing File: res://.godot/imported/zhou.png-0fe1e4d6378faa9758a6b12b4fc80c42.ctex
+[  38% ] savepack | Storing File: res://assets/v08_actors/zhou.png.import
+[  38% ] savepack | Storing File: res://.godot/imported/zhou_portrait.png-25dc2e01a2abe3a45c42093e45ad24a7.ctex
+[  38% ] savepack | Storing File: res://assets/v08_actors/zhou_portrait.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/autoship.png-81136073ac73745fbaf43b2d999c950d.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/autoship.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/coop.png-74c0ea084514759f3e26f0bb8ec35e16.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/coop.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/estate_deed.png-bc73031c97a5ddc0bfb3f58077b49469.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/estate_deed.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/farm.png-6e25f4506000e2bb4c8980d18d6aa46b.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/farm.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/lumber.png-38682640f0904f4431dface33b438066.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/lumber.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/mill.png-fcfcee9a0ab3f140e5ce3f77e8e077a0.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/mill.png.import
+[  39% ] savepack | Storing File: res://.godot/imported/steward.png-bcef035efa9858e4e2c0887947a635a4.ctex
+[  39% ] savepack | Storing File: res://assets/v08_ui/steward.png.import
+[  40% ] savepack | Storing File: res://.godot/imported/supply.png-94aebf349f5faca14ae4aa6c15c059d4.ctex
+[  40% ] savepack | Storing File: res://assets/v08_ui/supply.png.import
+[  40% ] savepack | Storing File: res://.godot/imported/upgrade.png-951cbeec59d8db05a9c5fc3ad80743e1.ctex
+[  40% ] savepack | Storing File: res://assets/v08_ui/upgrade.png.import
+[  40% ] savepack | Storing File: res://.godot/imported/warehouse.png-188ad50fcd1387478dbac5fc89113490.ctex
+[  40% ] savepack | Storing File: res://assets/v08_ui/warehouse.png.import
+[  40% ] savepack | Storing File: res://.godot/imported/estate_bush.png-ef89775191bb1c816876c08c536760ab.ctex
+[  40% ] savepack | Storing File: res://assets/v08_world/estate_bush.png.import
+[  40% ] savepack | Storing File: res://.godot/imported/estate_canal_bank.png-a8d7eea5bdaf33bb375bef622e6d81a3.ctex
+[  40% ] savepack | Storing File: res://assets/v08_world/estate_canal_bank.png.import
+[  40% ] savepack | Storing File: res://.godot/imported/estate_canal_bank_right.png-2aa45b12ea820a27748bc04437c9afee.ctex
+[  40% ] savepack | Storing File: res://assets/v08_world/estate_canal_bank_right.png.import
+[  41% ] savepack | Storing File: res://.godot/imported/estate_coop.png-d655dbc3927114e5bda5adab9de055d9.ctex
+[  41% ] savepack | Storing File: res://assets/v08_world/estate_coop.png.import
+[  41% ] savepack | Storing File: res://.godot/imported/estate_farm.png-aa5758b4ee29b0676c5a0c7d42045096.ctex
+[  41% ] savepack | Storing File: res://assets/v08_world/estate_farm.png.import
+[  41% ] savepack | Storing File: res://.godot/imported/estate_farm_planted.png-49ae655cd0c3b7710d8bc1d352569505.ctex
+[  41% ] savepack | Storing File: res://assets/v08_world/estate_farm_planted.png.import
+[  41% ] savepack | Storing File: res://.godot/imported/estate_gate.png-a4d28b1da0024e15ec57e11623ab7481.ctex
+[  41% ] savepack | Storing File: res://assets/v08_world/estate_gate.png.import
+[  41% ] savepack | Storing File: res://.godot/imported/estate_ground.png-ec9f600a02c14d1f47b490b59c0ded22.ctex
+[  41% ] savepack | Storing File: res://assets/v08_world/estate_ground.png.import
+[  41% ] savepack | Storing File: res://.godot/imported/estate_ground_1.png-6b78972afb42424ed6c14521b9d75a15.ctex
+[  41% ] savepack | Storing File: res://assets/v08_world/estate_ground_1.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_ground_2.png-e6651029ceea1373372af8a66273c2ca.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_ground_2.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_ground_3.png-4181d5ec89c88d4bc7b35df8f6a17a14.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_ground_3.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_hall_1.png-4d979f740c1d3b993594c2f256f72a88.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_hall_1.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_hall_2.png-b377072d8c39c47b8fc1f5f604ac3d33.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_hall_2.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_hall_3.png-a283fbafd9150f506a38a6b88c84fc11.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_hall_3.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_lumber.png-5edc6f6bd197abcf2c8f64d4b6960e47.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_lumber.png.import
+[  42% ] savepack | Storing File: res://.godot/imported/estate_mill.png-966a549840873662d439068c20c7bc86.ctex
+[  42% ] savepack | Storing File: res://assets/v08_world/estate_mill.png.import
+[  43% ] savepack | Storing File: res://.godot/imported/estate_path.png-3a58e17731a19636bff36135db3c5559.ctex
+[  43% ] savepack | Storing File: res://assets/v08_world/estate_path.png.import
+[  43% ] savepack | Storing File: res://.godot/imported/estate_path_1.png-2c8cca85da77c954a7031a22b8835c3c.ctex
+[  43% ] savepack | Storing File: res://assets/v08_world/estate_path_1.png.import
+[  43% ] savepack | Storing File: res://.godot/imported/estate_path_2.png-8455224afd0c60af971506a5ceee15e7.ctex
+[  43% ] savepack | Storing File: res://assets/v08_world/estate_path_2.png.import
+[  43% ] savepack | Storing File: res://.godot/imported/estate_path_3.png-40629c9bebdc94b8bd0854fed1112a98.ctex
+[  43% ] savepack | Storing File: res://assets/v08_world/estate_path_3.png.import
+[  43% ] savepack | Storing File: res://.godot/imported/estate_plot.png-0330f7ecf8de0bf8af5fa28507b68dab.ctex
+[  43% ] savepack | Storing File: res://assets/v08_world/estate_plot.png.import
+[  43% ] savepack | Storing File: res://.godot/imported/estate_post.png-a8fa318811a6c99a3b4aabcd79e381b8.ctex
+[  43% ] savepack | Storing File: res://assets/v08_world/estate_post.png.import
+[  44% ] savepack | Storing File: res://.godot/imported/estate_stone.png-635448d3478beabba0fe9d42731eceb7.ctex
+[  44% ] savepack | Storing File: res://assets/v08_world/estate_stone.png.import
+[  44% ] savepack | Storing File: res://.godot/imported/estate_wall.png-fa4a53697d57a89cd293ee7a988872a3.ctex
+[  44% ] savepack | Storing File: res://assets/v08_world/estate_wall.png.import
+[  44% ] savepack | Storing File: res://.godot/imported/estate_wall_v.png-c14f4a6c2a3e4d950bde0061b513293f.ctex
+[  44% ] savepack | Storing File: res://assets/v08_world/estate_wall_v.png.import
+[  44% ] savepack | Storing File: res://.godot/imported/estate_water.png-ca4b22d1a2fee11311b49266785f9abe.ctex
+[  44% ] savepack | Storing File: res://assets/v08_world/estate_water.png.import
+[  44% ] savepack | Storing File: res://.godot/imported/estate_water_1.png-55594d3d21d9195c5f24ae94778062d7.ctex
+[  44% ] savepack | Storing File: res://assets/v08_world/estate_water_1.png.import
+[  44% ] savepack | Storing File: res://.godot/imported/estate_water_2.png-446357e95d2245edb180ffd07c6755b0.ctex
+[  44% ] savepack | Storing File: res://assets/v08_world/estate_water_2.png.import
+[  45% ] savepack | Storing File: res://.godot/imported/estate_water_3.png-67024626bbd4106d34cb0bcfb2a43729.ctex
+[  45% ] savepack | Storing File: res://assets/v08_world/estate_water_3.png.import
+[  45% ] savepack | Storing File: res://assets/v08_world/manifest.json
+[  45% ] savepack | Storing File: res://.godot/imported/storyteller.png-c41200cbe47bacd2af507d2a836df7b3.ctex
+[  45% ] savepack | Storing File: res://assets/v09_actors/storyteller.png.import
+[  45% ] savepack | Storing File: res://.godot/imported/storyteller_portrait.png-125f87efe6d223a3d0cbc42f77440bb6.ctex
+[  45% ] savepack | Storing File: res://assets/v09_actors/storyteller_portrait.png.import
+[  45% ] savepack | Storing File: res://.godot/imported/traveler.png-058317f19c20311bebc195e32bc5d153.ctex
+[  45% ] savepack | Storing File: res://assets/v09_actors/traveler.png.import
+[  45% ] savepack | Storing File: res://.godot/imported/traveler_portrait.png-226259dc900e3d9f913f598a3bd088ce.ctex
+[  45% ] savepack | Storing File: res://assets/v09_actors/traveler_portrait.png.import
+[  45% ] savepack | Storing File: res://.godot/imported/chapters.png-ad881626043d68f1212c6be4578b68d4.ctex
+[  45% ] savepack | Storing File: res://assets/v09_ui/chapters.png.import
+[  46% ] savepack | Storing File: res://.godot/imported/choices.png-ae4991b3f389f4e6ff04a3de2bcc5869.ctex
+[  46% ] savepack | Storing File: res://assets/v09_ui/choices.png.import
+[  46% ] savepack | Storing File: res://.godot/imported/forgotten_letter.png-c86a6d069e1301ef1e4a64b1248301ac.ctex
+[  46% ] savepack | Storing File: res://assets/v09_ui/forgotten_letter.png.import
+[  46% ] savepack | Storing File: res://.godot/imported/journal.png-635c20aae283475298e3992f171b6925.ctex
+[  46% ] savepack | Storing File: res://assets/v09_ui/journal.png.import
+[  46% ] savepack | Storing File: res://.godot/imported/spring_water.png-3d054e7b941deec7063a4d8880a133c6.ctex
+[  46% ] savepack | Storing File: res://assets/v09_ui/spring_water.png.import
+[  46% ] savepack | Storing File: res://.godot/imported/storybook.png-8642a14cf86e59d46c9eb63009c402bb.ctex
+[  46% ] savepack | Storing File: res://assets/v09_ui/storybook.png.import
+[  46% ] savepack | Storing File: res://.godot/imported/traveler.png-c06ba0a3afe8876ccec59a0a59e780d1.ctex
+[  46% ] savepack | Storing File: res://assets/v09_ui/traveler.png.import
+[  47% ] savepack | Storing File: res://assets/v09_world/manifest.json
+[  47% ] savepack | Storing File: res://.godot/imported/shrine_bank_left.png-46903b14701fae13a95b54fb8b40eb4f.ctex
+[  47% ] savepack | Storing File: res://assets/v09_world/shrine_bank_left.png.import
+[  47% ] savepack | Storing File: res://.godot/imported/shrine_bank_right.png-cd0f12f94328bc8b8ea4d72ed0724808.ctex
+[  47% ] savepack | Storing File: res://assets/v09_world/shrine_bank_right.png.import
+[  47% ] savepack | Storing File: res://.godot/imported/shrine_bridge.png-032ffb6c04818f4f64f5447c7c95af08.ctex
+[  47% ] savepack | Storing File: res://assets/v09_world/shrine_bridge.png.import
+[  47% ] savepack | Storing File: res://.godot/imported/shrine_fern.png-c81018a413b406d6ae030192c3673d6e.ctex
+[  47% ] savepack | Storing File: res://assets/v09_world/shrine_fern.png.import
+[  47% ] savepack | Storing File: res://.godot/imported/shrine_gate.png-ce801baab9ca364227af354d54c988dc.ctex
+[  47% ] savepack | Storing File: res://assets/v09_world/shrine_gate.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_ground.png-f8db10d4e16a30c01710b37a74eeac54.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_ground.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_ground_1.png-2e4365f36da3802be4245cd1b063cb42.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_ground_1.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_ground_2.png-dea3fe64d38f2be3d5e419a260226a84.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_ground_2.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_ground_3.png-6c9cfca9d399c5f2b8af43ba89b6d3a7.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_ground_3.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_hall.png-90598d1006ed1fc21f4365e5cc252ed6.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_hall.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_incense.png-52ab8df535a90eca60f53fa54a53eddc.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_incense.png.import
+[  48% ] savepack | Storing File: res://.godot/imported/shrine_letter.png-3706ab597f7dbc0532ea364603a3718f.ctex
+[  48% ] savepack | Storing File: res://assets/v09_world/shrine_letter.png.import
+[  49% ] savepack | Storing File: res://.godot/imported/shrine_lotus.png-7ec83c42f58a4bd037c1f9e03d1399f6.ctex
+[  49% ] savepack | Storing File: res://assets/v09_world/shrine_lotus.png.import
+[  49% ] savepack | Storing File: res://.godot/imported/shrine_path.png-8dded6651cf5adeade97f9ff7402e69f.ctex
+[  49% ] savepack | Storing File: res://assets/v09_world/shrine_path.png.import
+[  49% ] savepack | Storing File: res://.godot/imported/shrine_path_1.png-a681aaf67a4ecaec31f86402a73e4414.ctex
+[  49% ] savepack | Storing File: res://assets/v09_world/shrine_path_1.png.import
+[  49% ] savepack | Storing File: res://.godot/imported/shrine_path_2.png-6370f4b0541823349addc8cf1133515c.ctex
+[  49% ] savepack | Storing File: res://assets/v09_world/shrine_path_2.png.import
+[  49% ] savepack | Storing File: res://.godot/imported/shrine_path_3.png-4ce3a4ed932ea48951ceaf9b5cf7fb80.ctex
+[  49% ] savepack | Storing File: res://assets/v09_world/shrine_path_3.png.import
+[  49% ] savepack | Storing File: res://.godot/imported/shrine_pavilion.png-58b0ba0b970c70394c5f7a1839aa3f80.ctex
+[  49% ] savepack | Storing File: res://assets/v09_world/shrine_pavilion.png.import
+[  50% ] savepack | Storing File: res://.godot/imported/shrine_post.png-55b31c19fb0f74b270d126c80d7f9ae8.ctex
+[  50% ] savepack | Storing File: res://assets/v09_world/shrine_post.png.import
+[  50% ] savepack | Storing File: res://.godot/imported/shrine_steps.png-8dd61198264c765b4fdbac497a6d50f6.ctex
+[  50% ] savepack | Storing File: res://assets/v09_world/shrine_steps.png.import
+[  50% ] savepack | Storing File: res://.godot/imported/shrine_stone.png-861aa62a3a0b01023aa461c999bd02d2.ctex
+[  50% ] savepack | Storing File: res://assets/v09_world/shrine_stone.png.import
+[  50% ] savepack | Storing File: res://.godot/imported/shrine_stone_lamp.png-4b35b6c7c0b93c9874b9b18c3bc25e4a.ctex
+[  50% ] savepack | Storing File: res://assets/v09_world/shrine_stone_lamp.png.import
+[  50% ] savepack | Storing File: res://.godot/imported/shrine_water.png-e03a4ef43dbaf25eb78a8f0ab3f20101.ctex
+[  50% ] savepack | Storing File: res://assets/v09_world/shrine_water.png.import
+[  50% ] savepack | Storing File: res://.godot/imported/shrine_water_1.png-7552a8774355053624ed1620af50ae05.ctex
+[  50% ] savepack | Storing File: res://assets/v09_world/shrine_water_1.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/shrine_water_2.png-885876f355f7eb86ba44eb4483b0d038.ctex
+[  51% ] savepack | Storing File: res://assets/v09_world/shrine_water_2.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/shrine_water_3.png-fa5218436431d4897835acf97a6c63a4.ctex
+[  51% ] savepack | Storing File: res://assets/v09_world/shrine_water_3.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/shrine_well.png-d9d101dfdff1d29ee6eaf06a81f303c9.ctex
+[  51% ] savepack | Storing File: res://assets/v09_world/shrine_well.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/estate.png-8b283291d59f5e937fac0878564948b6.ctex
+[  51% ] savepack | Storing File: res://assets/v10_ui/estate.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/forest.png-17264f5e6a556eb945ea6529f0f80634.ctex
+[  51% ] savepack | Storing File: res://assets/v10_ui/forest.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/home.png-2258cffdc3579adba09e4bd35a26d848.ctex
+[  51% ] savepack | Storing File: res://assets/v10_ui/home.png.import
+[  51% ] savepack | Storing File: res://.godot/imported/shop.png-73e291d16e276b008369f65c90d5ef53.ctex
+[  51% ] savepack | Storing File: res://assets/v10_ui/shop.png.import
+[  52% ] savepack | Storing File: res://.godot/imported/shrine.png-74e32799a78c467faa252f92edfd45d3.ctex
+[  52% ] savepack | Storing File: res://assets/v10_ui/shrine.png.import
+[  52% ] savepack | Storing File: res://.godot/imported/village.png-e76f57106155fcdaf81b4d33fe2cc147.ctex
+[  52% ] savepack | Storing File: res://assets/v10_ui/village.png.import
+[  52% ] savepack | Storing File: res://.godot/imported/yard.png-ce26fc2f5b3d1646767b4740fe9c2d6d.ctex
+[  52% ] savepack | Storing File: res://assets/v10_ui/yard.png.import
+[  52% ] savepack | Storing File: res://assets/v10_world/manifest.json
+[  52% ] savepack | Storing File: res://.godot/imported/winter_frost_0.png-8288fc2bfea229e75da5a0ae19101489.ctex
+[  52% ] savepack | Storing File: res://assets/v10_world/winter_frost_0.png.import
+[  52% ] savepack | Storing File: res://.godot/imported/winter_frost_1.png-41fc7b3d67abb882a89901445cae5d27.ctex
+[  52% ] savepack | Storing File: res://assets/v10_world/winter_frost_1.png.import
+[  53% ] savepack | Storing File: res://.godot/imported/winter_frost_2.png-0815694b9ca8ab0fd9dabaf158027ca1.ctex
+[  53% ] savepack | Storing File: res://assets/v10_world/winter_frost_2.png.import
+[  53% ] savepack | Storing File: res://.godot/imported/winter_frost_3.png-a5849fdaf7bd4f577323bcdd6b92e3f5.ctex
+[  53% ] savepack | Storing File: res://assets/v10_world/winter_frost_3.png.import
+[  53% ] savepack | Storing File: res://.godot/imported/winter_grass_0.png-24b7370d48dfda91d34b62469e37d6fa.ctex
+[  53% ] savepack | Storing File: res://assets/v10_world/winter_grass_0.png.import
+[  53% ] savepack | Storing File: res://.godot/imported/winter_grass_1.png-bd3902610af5ddcb40dd0a00431ac36a.ctex
+[  53% ] savepack | Storing File: res://assets/v10_world/winter_grass_1.png.import
+[  53% ] savepack | Storing File: res://.godot/imported/winter_grass_2.png-c8ed3870c4be42d6a7bd5d67bfc26d3f.ctex
+[  53% ] savepack | Storing File: res://assets/v10_world/winter_grass_2.png.import
+[  53% ] savepack | Storing File: res://.godot/imported/winter_grass_3.png-74a9e2449cc8417c2fd2733c7a4771da.ctex
+[  53% ] savepack | Storing File: res://assets/v10_world/winter_grass_3.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/paper_panel.png-24183a6a4e2a873ade6b65f035a2c0b9.ctex
+[  54% ] savepack | Storing File: res://assets/v11_ui/paper_panel.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/seal.png-7242b1c18a1b7df378f563aebbe3bc0b.ctex
+[  54% ] savepack | Storing File: res://assets/v11_ui/seal.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/slot.png-6bd535f62d537272de378917c247a7e1.ctex
+[  54% ] savepack | Storing File: res://assets/v11_ui/slot.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/slot_selected.png-6eb23267b521ebaebd1d84ff7c73be80.ctex
+[  54% ] savepack | Storing File: res://assets/v11_ui/slot_selected.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/bamboo_wind_0.png-f71ae28247979df7301c47fe8aa664a8.ctex
+[  54% ] savepack | Storing File: res://assets/v11_world/bamboo_wind_0.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/bamboo_wind_1.png-6e31072509c7aa8079527c7dc92e6cf0.ctex
+[  54% ] savepack | Storing File: res://assets/v11_world/bamboo_wind_1.png.import
+[  54% ] savepack | Storing File: res://.godot/imported/bamboo_wind_2.png-b50556403a348d11a7094559d1bc7219.ctex
+[  54% ] savepack | Storing File: res://assets/v11_world/bamboo_wind_2.png.import
+[  55% ] savepack | Storing File: res://.godot/imported/bamboo_wind_3.png-016d759ab5833489511170f0e822e367.ctex
+[  55% ] savepack | Storing File: res://assets/v11_world/bamboo_wind_3.png.import
+[  55% ] savepack | Storing File: res://.godot/imported/forest_pine_wind_0.png-4783bfe40295f2ab8aebb533f444c2f2.ctex
+[  55% ] savepack | Storing File: res://assets/v11_world/forest_pine_wind_0.png.import
+[  55% ] savepack | Storing File: res://.godot/imported/forest_pine_wind_1.png-84dfe795a723b7641ff315f75cac7cf8.ctex
+[  55% ] savepack | Storing File: res://assets/v11_world/forest_pine_wind_1.png.import
+[  55% ] savepack | Storing File: res://.godot/imported/forest_pine_wind_2.png-d43e81d199407edb72a938e2519ee78a.ctex
+[  55% ] savepack | Storing File: res://assets/v11_world/forest_pine_wind_2.png.import
+[  55% ] savepack | Storing File: res://.godot/imported/forest_pine_wind_3.png-1931d89038fbde5c7a747b0c0350add6.ctex
+[  55% ] savepack | Storing File: res://assets/v11_world/forest_pine_wind_3.png.import
+[  55% ] savepack | Storing File: res://.godot/imported/house_improved.png-da5ea3e7b6c1a14b993248f8bbbc870e.ctex
+[  55% ] savepack | Storing File: res://assets/v11_world/house_improved.png.import
+[  56% ] savepack | Storing File: res://.godot/imported/house_repaired.png-f234c396612ae422a2352ae97bea5614.ctex
+[  56% ] savepack | Storing File: res://assets/v11_world/house_repaired.png.import
+[  56% ] savepack | Storing File: res://.godot/imported/house_ruined.png-8ccd21bcc71165b5e9d221003bc78e4c.ctex
+[  56% ] savepack | Storing File: res://assets/v11_world/house_ruined.png.import
+[  56% ] savepack | Storing File: res://assets/v11_world/manifest.json
+[  56% ] savepack | Storing File: res://.godot/imported/market_canopy.png-e85fc5fb7a7c86fe6421dfedd8dca6a0.ctex
+[  56% ] savepack | Storing File: res://assets/v11_world/market_canopy.png.import
+[  56% ] savepack | Storing File: res://.godot/imported/meadow_rocks.png-70aa6e810dcaa8e381950004ce0ff4e5.ctex
+[  56% ] savepack | Storing File: res://assets/v11_world/meadow_rocks.png.import
+[  56% ] savepack | Storing File: res://.godot/imported/mossy_ruin.png-23130505450414b6027ac932aca8c449.ctex
+[  56% ] savepack | Storing File: res://assets/v11_world/mossy_ruin.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/peach_tree_wind_0.png-5e3f982982dfeb8bc21a7f6b30f589b7.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/peach_tree_wind_0.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/peach_tree_wind_1.png-5c792d6afb48e610da7b2f1970001cc7.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/peach_tree_wind_1.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/peach_tree_wind_2.png-b6b087275b8f36d3ace80a1e24bff9f8.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/peach_tree_wind_2.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/peach_tree_wind_3.png-44f9164fa3b78e7ce5aefa5f1c81c963.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/peach_tree_wind_3.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/reed_water.png-72b156189f69c50aaa790c027a572a92.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/reed_water.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/rustic_viewpoint.png-bd39b2e7c28988a79930dcebbcd44cc9.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/rustic_viewpoint.png.import
+[  57% ] savepack | Storing File: res://.godot/imported/waterfall_0.png-d1fb67d9ea0711eeb1810a0943bb4495.ctex
+[  57% ] savepack | Storing File: res://assets/v11_world/waterfall_0.png.import
+[  58% ] savepack | Storing File: res://.godot/imported/waterfall_1.png-a5bba3e96889bfe4faea2a3d24406380.ctex
+[  58% ] savepack | Storing File: res://assets/v11_world/waterfall_1.png.import
+[  58% ] savepack | Storing File: res://.godot/imported/waterfall_2.png-02c0ffac31cc724275bcf012534ad6e0.ctex
+[  58% ] savepack | Storing File: res://assets/v11_world/waterfall_2.png.import
+[  58% ] savepack | Storing File: res://.godot/imported/waterfall_3.png-2b1ffb8bc4ac39277785fb4b77e6f782.ctex
+[  58% ] savepack | Storing File: res://assets/v11_world/waterfall_3.png.import
+[  58% ] savepack | Storing File: res://.godot/imported/build_bamboo_screen.png-3092df33db017785efcdda9119fc9f6c.ctex
+[  58% ] savepack | Storing File: res://assets/v12_ui/build_bamboo_screen.png.import
+[  58% ] savepack | Storing File: res://.godot/imported/build_lotus_basin.png-064e24709597c570533aa7b48197feb2.ctex
+[  58% ] savepack | Storing File: res://assets/v12_ui/build_lotus_basin.png.import
+[  58% ] savepack | Storing File: res://.godot/imported/build_moon_gate.png-c901b54cd5bfbfc7d2c8bf29c5594ec5.ctex
+[  58% ] savepack | Storing File: res://assets/v12_ui/build_moon_gate.png.import
+[  59% ] savepack | Storing File: res://.godot/imported/build_stone_lantern.png-8fd66fdebd5c9814fc1b64a26402dee6.ctex
+[  59% ] savepack | Storing File: res://assets/v12_ui/build_stone_lantern.png.import
+[  59% ] savepack | Storing File: res://.godot/imported/item_bamboo_screen.png-d146c969bc6cfc2ee0d6ed43a5569f05.ctex
+[  59% ] savepack | Storing File: res://assets/v12_ui/item_bamboo_screen.png.import
+[  59% ] savepack | Storing File: res://.godot/imported/item_lotus_basin.png-b08dc27d9b867cfac9e9aa7cd0e9425c.ctex
+[  59% ] savepack | Storing File: res://assets/v12_ui/item_lotus_basin.png.import
+[  59% ] savepack | Storing File: res://.godot/imported/item_lotus_root.png-1f02172625690d0487d6ee54e9ad6b6a.ctex
+[  59% ] savepack | Storing File: res://assets/v12_ui/item_lotus_root.png.import
+[  59% ] savepack | Storing File: res://.godot/imported/item_lotus_seed.png-07af368299a068a6bede020560b8d89a.ctex
+[  59% ] savepack | Storing File: res://assets/v12_ui/item_lotus_seed.png.import
+[  59% ] savepack | Storing File: res://.godot/imported/item_lotus_soup.png-a54f6c963f74ff06a1897a6dfb1f7d77.ctex
+[  59% ] savepack | Storing File: res://assets/v12_ui/item_lotus_soup.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_moon_gate.png-19bc7f9fe52f8b35b3e639a32eecd051.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_moon_gate.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_pickled_radish.png-554a792e75e90f5567b12e91892339e8.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_pickled_radish.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_radish.png-8607547e658c4f23b4885da1b8426c79.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_radish.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_radish_seed.png-c5097acbb7a8abcadf805323a807e3b2.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_radish_seed.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_rice.png-27f6f95a9e2138471c55328619e74195.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_rice.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_rice_cake.png-466147f2d3924fceac8b147aeaf7ef25.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_rice_cake.png.import
+[  60% ] savepack | Storing File: res://.godot/imported/item_rice_flour.png-339fc4490569d323158e9122392c72b8.ctex
+[  60% ] savepack | Storing File: res://assets/v12_ui/item_rice_flour.png.import
+[  61% ] savepack | Storing File: res://.godot/imported/item_rice_seed.png-bbd1bde0fa1fb43914ed4026d805475d.ctex
+[  61% ] savepack | Storing File: res://assets/v12_ui/item_rice_seed.png.import
+[  61% ] savepack | Storing File: res://.godot/imported/item_roasted_sweet_potato.png-a946d9461ba0b1f074ae19bdb55f52fa.ctex
+[  61% ] savepack | Storing File: res://assets/v12_ui/item_roasted_sweet_potato.png.import
+[  61% ] savepack | Storing File: res://.godot/imported/item_stone_lantern.png-6737554463e202d72ffa9604a544d8fa.ctex
+[  61% ] savepack | Storing File: res://assets/v12_ui/item_stone_lantern.png.import
+[  61% ] savepack | Storing File: res://.godot/imported/item_sweet_potato.png-4fec93974ad4e3fdd90b8af0e88f7cc4.ctex
+[  61% ] savepack | Storing File: res://assets/v12_ui/item_sweet_potato.png.import
+[  61% ] savepack | Storing File: res://.godot/imported/item_sweet_potato_seed.png-dcab54ffb51ce95ab38b60e00df69ffd.ctex
+[  61% ] savepack | Storing File: res://assets/v12_ui/item_sweet_potato_seed.png.import
+[  61% ] savepack | Storing File: res://.godot/imported/item_tea_drink.png-5aabab67560a3d93cd55736863dcaee2.ctex
+[  61% ] savepack | Storing File: res://assets/v12_ui/item_tea_drink.png.import
+[  62% ] savepack | Storing File: res://.godot/imported/item_tea_leaf.png-342595c4212d130d79adc46ea26206aa.ctex
+[  62% ] savepack | Storing File: res://assets/v12_ui/item_tea_leaf.png.import
+[  62% ] savepack | Storing File: res://.godot/imported/item_tea_packet.png-d285beff5fc1e46a883c3746fe6d62de.ctex
+[  62% ] savepack | Storing File: res://assets/v12_ui/item_tea_packet.png.import
+[  62% ] savepack | Storing File: res://.godot/imported/item_tea_seed.png-e50ffe41b485540a37d5af9bd143082d.ctex
+[  62% ] savepack | Storing File: res://assets/v12_ui/item_tea_seed.png.import
+[  62% ] savepack | Storing File: res://.godot/imported/build_bamboo_screen.png-350ae40f2ee9f834d0f24804889f64af.ctex
+[  62% ] savepack | Storing File: res://assets/v12_world/build_bamboo_screen.png.import
+[  62% ] savepack | Storing File: res://.godot/imported/build_lotus_basin.png-ba4e859a5de17df53360396f6f965144.ctex
+[  62% ] savepack | Storing File: res://assets/v12_world/build_lotus_basin.png.import
+[  62% ] savepack | Storing File: res://.godot/imported/build_moon_gate.png-8558f4931adaf5686eb916a0df87ac15.ctex
+[  62% ] savepack | Storing File: res://assets/v12_world/build_moon_gate.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/build_stone_lantern.png-5b98c5d480da64382e4b8695d09a3702.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/build_stone_lantern.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/crop_lotus_root_mature.png-ace9a56ba6a8ca911cec399ec8081b6a.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/crop_lotus_root_mature.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/crop_lotus_root_seed.png-2d3678faaa329b15e97741a2b9c6ddfd.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/crop_lotus_root_seed.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/crop_lotus_root_seedling.png-0221e5c1458880245cc32f02bf00c5bc.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/crop_lotus_root_seedling.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/crop_radish_mature.png-4f9a760f5868f19792b885a16c00bf44.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/crop_radish_mature.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/crop_radish_seed.png-067b9d34e306f9d7c5f0a1571d8276dd.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/crop_radish_seed.png.import
+[  63% ] savepack | Storing File: res://.godot/imported/crop_radish_seedling.png-0e32b31dec541ed67ef1d3c40649bff1.ctex
+[  63% ] savepack | Storing File: res://assets/v12_world/crop_radish_seedling.png.import
+[  64% ] savepack | Storing File: res://.godot/imported/crop_rice_mature.png-77f1cb5d07ca0f139008aef9efad2b8c.ctex
+[  64% ] savepack | Storing File: res://assets/v12_world/crop_rice_mature.png.import
+[  64% ] savepack | Storing File: res://.godot/imported/crop_rice_seed.png-f85de6bccd588d7f5e041441f1d9f2f5.ctex
+[  64% ] savepack | Storing File: res://assets/v12_world/crop_rice_seed.png.import
+[  64% ] savepack | Storing File: res://.godot/imported/crop_rice_seedling.png-624b4411e14286f426ea5fb02146bf8e.ctex
+[  64% ] savepack | Storing File: res://assets/v12_world/crop_rice_seedling.png.import
+[  64% ] savepack | Storing File: res://.godot/imported/crop_sweet_potato_mature.png-38d71c5784fdb7401a41c3e7f1cc37d6.ctex
+[  64% ] savepack | Storing File: res://assets/v12_world/crop_sweet_potato_mature.png.import
+[  64% ] savepack | Storing File: res://.godot/imported/crop_sweet_potato_seed.png-cd2306d2be5c6d9e82c323c85280e5c6.ctex
+[  64% ] savepack | Storing File: res://assets/v12_world/crop_sweet_potato_seed.png.import
+[  64% ] savepack | Storing File: res://.godot/imported/crop_sweet_potato_seedling.png-b6d7c66185040e07cd222707cac40308.ctex
+[  64% ] savepack | Storing File: res://assets/v12_world/crop_sweet_potato_seedling.png.import
+[  65% ] savepack | Storing File: res://.godot/imported/crop_tea_leaf_mature.png-f2a88c1cab09cdf0a7a29e95b0b0c023.ctex
+[  65% ] savepack | Storing File: res://assets/v12_world/crop_tea_leaf_mature.png.import
+[  65% ] savepack | Storing File: res://.godot/imported/crop_tea_leaf_seed.png-e9f5f4218e5fbb830a186426152a4fc4.ctex
+[  65% ] savepack | Storing File: res://assets/v12_world/crop_tea_leaf_seed.png.import
+[  65% ] savepack | Storing File: res://.godot/imported/crop_tea_leaf_seedling.png-d8a6041db47a68e9310de125b14d7d90.ctex
+[  65% ] savepack | Storing File: res://assets/v12_world/crop_tea_leaf_seedling.png.import
+[  65% ] savepack | Storing File: res://.godot/imported/farm_lotus_water.png-8f2b17b7d0c74bbc9e522a11fb28b67c.ctex
+[  65% ] savepack | Storing File: res://assets/v12_world/farm_lotus_water.png.import
+[  65% ] savepack | Storing File: res://.godot/imported/farm_rice_water.png-21ef29bfe68560704e9bf6a38e461881.ctex
+[  65% ] savepack | Storing File: res://assets/v12_world/farm_rice_water.png.import
+[  65% ] savepack | Storing File: res://assets/v12_world/manifest.json
+[  66% ] savepack | Storing File: res://.godot/imported/market_bamboo_sign.png-dd7094b7b24227b20d13b4f4e0fce294.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_bamboo_sign.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/market_basket.png-e45d686cf0a5195429bc7066fce69c14.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_basket.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/market_grain_mill.png-e7b447390562a0fba1e6774e778fd3b8.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_grain_mill.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/market_pickle_crate.png-729ffcf91b47aa790f9d95343083d35b.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_pickle_crate.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/market_rice_sack.png-695b3f4eb0663f926b32197e3b719993.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_rice_sack.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/market_tea_crate.png-aa5356ff367e89376bb710938333beef.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_tea_crate.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/market_tea_drying.png-ae47a3290971e32aac194bef4150f8ce.ctex
+[  66% ] savepack | Storing File: res://assets/v12_world/market_tea_drying.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/boatman.png-a796261eb679e73ffffdd6dcd6fa934d.ctex
+[  66% ] savepack | Storing File: res://assets/v13_actors/boatman.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/boatman_portrait.png-f9db2e20e6a8032f5ebfea2e2a4a2b5f.ctex
+[  66% ] savepack | Storing File: res://assets/v13_actors/boatman_portrait.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/herbalist.png-7bc063f137e24fe6045546de92d026bc.ctex
+[  66% ] savepack | Storing File: res://assets/v13_actors/herbalist.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/herbalist_portrait.png-c3169660ebc099997902b2e0c1648eda.ctex
+[  66% ] savepack | Storing File: res://assets/v13_actors/herbalist_portrait.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/lin.png-f1b1a7eb7fa010fe200d641b26b680ea.ctex
+[  66% ] savepack | Storing File: res://assets/v13_actors/lin.png.import
+[  66% ] savepack | Storing File: res://.godot/imported/lin_portrait.png-86eee03d14146a704d6b3871fe9c9b09.ctex
+[  66% ] savepack | Storing File: res://assets/v13_actors/lin_portrait.png.import
+[  67% ] savepack | Storing File: res://.godot/imported/lu.png-2a77590889f498c2d139cb3f6e2e8de9.ctex
+[  67% ] savepack | Storing File: res://assets/v13_actors/lu.png.import
+[  67% ] savepack | Storing File: res://.godot/imported/lu_portrait.png-244287d9b65ef291aba31c42389dff36.ctex
+[  67% ] savepack | Storing File: res://assets/v13_actors/lu_portrait.png.import
+[  67% ] savepack | Storing File: res://.godot/imported/storyteller.png-8a0e9185421cc996481f815f713357ec.ctex
+[  67% ] savepack | Storing File: res://assets/v13_actors/storyteller.png.import
+[  67% ] savepack | Storing File: res://.godot/imported/storyteller_portrait.png-aed39aaefbfbd2a48c2ff2fc0c33af8e.ctex
+[  67% ] savepack | Storing File: res://assets/v13_actors/storyteller_portrait.png.import
+[  67% ] savepack | Storing File: res://.godot/imported/tea_master.png-4e7360702176855d04f18ce1ba8c8c1e.ctex
+[  67% ] savepack | Storing File: res://assets/v13_actors/tea_master.png.import
+[  67% ] savepack | Storing File: res://.godot/imported/tea_master_portrait.png-2bb145f92bf873963146d93a6319845f.ctex
+[  67% ] savepack | Storing File: res://assets/v13_actors/tea_master_portrait.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/yue.png-d91d8748dc24c1e86136361afa4cca40.ctex
+[  68% ] savepack | Storing File: res://assets/v13_actors/yue.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/yue_portrait.png-e52043eb046a30bbf3d1f5e82a8fe574.ctex
+[  68% ] savepack | Storing File: res://assets/v13_actors/yue_portrait.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/zhou.png-49309b9f85e6cd11cffe222c699045fb.ctex
+[  68% ] savepack | Storing File: res://assets/v13_actors/zhou.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/zhou_portrait.png-a2e0f4431dccf239cda43b91f0b0e005.ctex
+[  68% ] savepack | Storing File: res://assets/v13_actors/zhou_portrait.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/creek_valley.png-9fe689a27fcc6c56c769e90e8043dc5a.ctex
+[  68% ] savepack | Storing File: res://assets/v13_ui/creek_valley.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/item_mountain_medicine.png-f6148d8398e6610c011e77de0f14ea6a.ctex
+[  68% ] savepack | Storing File: res://assets/v13_ui/item_mountain_medicine.png.import
+[  68% ] savepack | Storing File: res://.godot/imported/item_mountain_tonic.png-1a7d0fccd15c28e0c0ce91d89493f904.ctex
+[  68% ] savepack | Storing File: res://assets/v13_ui/item_mountain_tonic.png.import
+[  69% ] savepack | Storing File: res://.godot/imported/item_reed_basket.png-ead9362253eeae80db003c3e758f1d46.ctex
+[  69% ] savepack | Storing File: res://assets/v13_ui/item_reed_basket.png.import
+[  69% ] savepack | Storing File: res://.godot/imported/item_river_reed.png-10ddc5b9b3854470f4dfa04e5811bb9b.ctex
+[  69% ] savepack | Storing File: res://assets/v13_ui/item_river_reed.png.import
+[  69% ] savepack | Storing File: res://.godot/imported/item_wild_tea.png-26b493a15091cb600851bbf6ad34b6f1.ctex
+[  69% ] savepack | Storing File: res://assets/v13_ui/item_wild_tea.png.import
+[  69% ] savepack | Storing File: res://.godot/imported/item_wild_tea_brew.png-03bcd642376f944fb450ecede9c19b69.ctex
+[  69% ] savepack | Storing File: res://assets/v13_ui/item_wild_tea_brew.png.import
+[  69% ] savepack | Storing File: res://.godot/imported/tea_hills.png-f586a4a15ce7d042324990f201b7a7db.ctex
+[  69% ] savepack | Storing File: res://assets/v13_ui/tea_hills.png.import
+[  69% ] savepack | Storing File: res://assets/v13_world/manifest.json
+[  70% ] savepack | Storing File: res://.godot/imported/reservoir_tier1.png-35c1e1d953f654f8adb298a10ef15b68.ctex
+[  70% ] savepack | Storing File: res://assets/v13_world/reservoir_tier1.png.import
+[  70% ] savepack | Storing File: res://.godot/imported/reservoir_tier2.png-4f52ebd5a0d84c1d3134dff82efa6816.ctex
+[  70% ] savepack | Storing File: res://assets/v13_world/reservoir_tier2.png.import
+[  70% ] savepack | Storing File: res://.godot/imported/resource_mountain_medicine.png-3e4265607a31974b5696d0304933d26e.ctex
+[  70% ] savepack | Storing File: res://assets/v13_world/resource_mountain_medicine.png.import
+[  70% ] savepack | Storing File: res://.godot/imported/resource_river_reed.png-c4e587e703b14c546c8babacba127f75.ctex
+[  70% ] savepack | Storing File: res://assets/v13_world/resource_river_reed.png.import
+[  70% ] savepack | Storing File: res://.godot/imported/resource_wild_tea.png-16c9dd21282447ae1cc87fc8f6cc9159.ctex
+[  70% ] savepack | Storing File: res://assets/v13_world/resource_wild_tea.png.import
+[  70% ] savepack | Storing File: res://.godot/imported/tea_bush_0.png-e735de02a2e2c9441f34871028a4d40f.ctex
+[  70% ] savepack | Storing File: res://assets/v13_world/tea_bush_0.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_bush_1.png-d819985a9d55efe4b95925a11232a26a.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_bush_1.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_bush_2.png-1ba26242d273de313ee7e1adb41c1d98.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_bush_2.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_drying.png-59b064231503f389faf32789aa6d688d.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_drying.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_fence.png-fe37949fc97ab202ac6b6def14a308ea.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_fence.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_ground_0.png-708a512734f867d84484a9934fc4ccfb.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_ground_0.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_ground_1.png-60563acfe85679b8a1b95e81a3b2e531.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_ground_1.png.import
+[  71% ] savepack | Storing File: res://.godot/imported/tea_ground_2.png-2d7a4a1c16040c57a53b079c9d741bdd.ctex
+[  71% ] savepack | Storing File: res://assets/v13_world/tea_ground_2.png.import
+[  72% ] savepack | Storing File: res://.godot/imported/tea_ground_3.png-afbcfe3450d11ea9e36bfa3cb643e3bd.ctex
+[  72% ] savepack | Storing File: res://assets/v13_world/tea_ground_3.png.import
+[  72% ] savepack | Storing File: res://.godot/imported/tea_kiln.png-e678f7a2adf72171346d6a39313ae06f.ctex
+[  72% ] savepack | Storing File: res://assets/v13_world/tea_kiln.png.import
+[  72% ] savepack | Storing File: res://.godot/imported/tea_path_0.png-0eae8cf66e784fba9de9c9fec052abb1.ctex
+[  72% ] savepack | Storing File: res://assets/v13_world/tea_path_0.png.import
+[  72% ] savepack | Storing File: res://.godot/imported/tea_path_1.png-1b81985086bc04808c551702306cdf39.ctex
+[  72% ] savepack | Storing File: res://assets/v13_world/tea_path_1.png.import
+[  72% ] savepack | Storing File: res://.godot/imported/tea_path_2.png-88913753a798b22d7f5ac7274ccd5242.ctex
+[  72% ] savepack | Storing File: res://assets/v13_world/tea_path_2.png.import
+[  72% ] savepack | Storing File: res://.godot/imported/tea_path_3.png-5b0ba56ab1c08e3603df89b7713fcd6b.ctex
+[  72% ] savepack | Storing File: res://assets/v13_world/tea_path_3.png.import
+[  73% ] savepack | Storing File: res://.godot/imported/tea_pavilion.png-28e131aa13f1794cf1d1106e8cf1146a.ctex
+[  73% ] savepack | Storing File: res://assets/v13_world/tea_pavilion.png.import
+[  73% ] savepack | Storing File: res://.godot/imported/tea_rock.png-e04b06c491e1af3407cc66171f30da85.ctex
+[  73% ] savepack | Storing File: res://assets/v13_world/tea_rock.png.import
+[  73% ] savepack | Storing File: res://.godot/imported/tea_steps.png-460ef05b4c9ee9fad25df5f3a434c6fa.ctex
+[  73% ] savepack | Storing File: res://assets/v13_world/tea_steps.png.import
+[  73% ] savepack | Storing File: res://.godot/imported/tea_terrace_0.png-1b1d47a2595b41ec85459ea5fe4dbb6d.ctex
+[  73% ] savepack | Storing File: res://assets/v13_world/tea_terrace_0.png.import
+[  73% ] savepack | Storing File: res://.godot/imported/tea_terrace_1.png-1db5d47980d3ec0e038cf8dc57d3b9ee.ctex
+[  73% ] savepack | Storing File: res://assets/v13_world/tea_terrace_1.png.import
+[  73% ] savepack | Storing File: res://.godot/imported/tea_terrace_2.png-940d3b0b505c235bd14e60563ad5bf8a.ctex
+[  73% ] savepack | Storing File: res://assets/v13_world/tea_terrace_2.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/tea_terrace_3.png-fc5d7af5459c33a7dbe0bacf1bb25cdf.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/tea_terrace_3.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/valley_bank_left.png-aa602ae82a0b8ae9dec824027b95ae05.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/valley_bank_left.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/valley_bank_right.png-e0111019f2684ac1f1035008b59956b5.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/valley_bank_right.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/valley_boat.png-84d6f73772789c10c17b5409521828f4.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/valley_boat.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/valley_bridge.png-e894cb9eeeffa62e0c4d453dffbe952c.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/valley_bridge.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/valley_ground_0.png-2693baf14878130a3ab8eea594c94084.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/valley_ground_0.png.import
+[  74% ] savepack | Storing File: res://.godot/imported/valley_ground_1.png-00ac9b1da18c4ce4de9e4704f19799a0.ctex
+[  74% ] savepack | Storing File: res://assets/v13_world/valley_ground_1.png.import
+[  75% ] savepack | Storing File: res://.godot/imported/valley_ground_2.png-ad9b4d7a56a72d06caed4d728202f2a0.ctex
+[  75% ] savepack | Storing File: res://assets/v13_world/valley_ground_2.png.import
+[  75% ] savepack | Storing File: res://.godot/imported/valley_ground_3.png-b1e954180fd213f1b1b81605ae13f942.ctex
+[  75% ] savepack | Storing File: res://assets/v13_world/valley_ground_3.png.import
+[  75% ] savepack | Storing File: res://.godot/imported/valley_lily.png-f19379155964f54b1eaa6a2a767d7618.ctex
+[  75% ] savepack | Storing File: res://assets/v13_world/valley_lily.png.import
+[  75% ] savepack | Storing File: res://.godot/imported/valley_path_0.png-f7a7a49256eb200342e178d737407363.ctex
+[  75% ] savepack | Storing File: res://assets/v13_world/valley_path_0.png.import
+[  75% ] savepack | Storing File: res://.godot/imported/valley_path_1.png-baae743de7117cedec53e10183132319.ctex
+[  75% ] savepack | Storing File: res://assets/v13_world/valley_path_1.png.import
+[  75% ] savepack | Storing File: res://.godot/imported/valley_path_2.png-7038ee86692c8713df34021e9afd48f7.ctex
+[  75% ] savepack | Storing File: res://assets/v13_world/valley_path_2.png.import
+[  76% ] savepack | Storing File: res://.godot/imported/valley_path_3.png-493de9db61467f24f926f9f5914a985d.ctex
+[  76% ] savepack | Storing File: res://assets/v13_world/valley_path_3.png.import
+[  76% ] savepack | Storing File: res://.godot/imported/valley_pier.png-9280d41c8e70fffcf31fe9475a9b1671.ctex
+[  76% ] savepack | Storing File: res://assets/v13_world/valley_pier.png.import
+[  76% ] savepack | Storing File: res://.godot/imported/valley_reed.png-803cc79c9015a2d6d127e9f41be2bd17.ctex
+[  76% ] savepack | Storing File: res://assets/v13_world/valley_reed.png.import
+[  76% ] savepack | Storing File: res://.godot/imported/valley_rock.png-1d1e605e49d760ffd92e233c1fae503f.ctex
+[  76% ] savepack | Storing File: res://assets/v13_world/valley_rock.png.import
+[  76% ] savepack | Storing File: res://.godot/imported/valley_water_0.png-42018a7f3271dff9ca2fed777b4230c0.ctex
+[  76% ] savepack | Storing File: res://assets/v13_world/valley_water_0.png.import
+[  76% ] savepack | Storing File: res://.godot/imported/valley_water_1.png-6958315da9fd5563cb5b635e87d606ac.ctex
+[  76% ] savepack | Storing File: res://assets/v13_world/valley_water_1.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/valley_water_2.png-5a67954b62c1b34a47e1ed87be4e38ce.ctex
+[  77% ] savepack | Storing File: res://assets/v13_world/valley_water_2.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/valley_water_3.png-911400989520e60dc6d99b97055ce6f1.ctex
+[  77% ] savepack | Storing File: res://assets/v13_world/valley_water_3.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/valley_willow.png-d4634df7fb7b8eec072bf3297f7dc845.ctex
+[  77% ] savepack | Storing File: res://assets/v13_world/valley_willow.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/garden_visitor.png-07c2efacac711d3b2b8a01f6aac9811f.ctex
+[  77% ] savepack | Storing File: res://assets/v14_actors/garden_visitor.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/garden_visitor_portrait.png-1f62ec4e4c4987f3d5704ec37a184a02.ctex
+[  77% ] savepack | Storing File: res://assets/v14_actors/garden_visitor_portrait.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/build_bamboo_lattice.png-95e158be150aecd395840c63cb498b03.ctex
+[  77% ] savepack | Storing File: res://assets/v14_ui/build_bamboo_lattice.png.import
+[  77% ] savepack | Storing File: res://.godot/imported/build_flower_bed.png-4d0f3ea406ccadb72cc62a9e58f43aa8.ctex
+[  77% ] savepack | Storing File: res://assets/v14_ui/build_flower_bed.png.import
+[  78% ] savepack | Storing File: res://.godot/imported/build_garden_arch.png-bbcd33422c5e5fb347fbdf997e6204d8.ctex
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_garden_arch.png.import
+[  78% ] savepack | Storing File: res://.godot/imported/build_garden_rock.png-1535f456447affd1cd5c3f73d52051bb.ctex
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_garden_rock.png.import
+[  78% ] savepack | Storing File: res://.godot/imported/build_hanging_lantern.png-ac94b63e6e36574a0402788420342047.ctex
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_hanging_lantern.png.import
+[  78% ] savepack | Storing File: res://.godot/imported/build_pebble_path.png-56210cdcdd95abe338ae597699ab92d4.ctex
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_pebble_path.png.import
+[  78% ] savepack | Storing File: res://.godot/imported/build_stepping_stone.png-5b9c55cf9c08558b287e1bdee8dfd62e.ctex
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_stepping_stone.png.import
+[  78% ] savepack | Storing File: res://.godot/imported/build_tea_table.png-96120fea17c69df42785dd5ca55cc6e4.ctex
+[  78% ] savepack | Storing File: res://assets/v14_ui/build_tea_table.png.import
+[  79% ] savepack | Storing File: res://.godot/imported/build_viewing_pavilion.png-b21581a6a88cec571e543e85d425afcb.ctex
+[  79% ] savepack | Storing File: res://assets/v14_ui/build_viewing_pavilion.png.import
+[  79% ] savepack | Storing File: res://.godot/imported/build_willow_planter.png-9e0176b44d037456242187ff5d6bf4d2.ctex
+[  79% ] savepack | Storing File: res://assets/v14_ui/build_willow_planter.png.import
+[  79% ] savepack | Storing File: res://.godot/imported/garden_theme_seal.png-77d35581382f9bb1d7b8b930804c3277.ctex
+[  79% ] savepack | Storing File: res://assets/v14_ui/garden_theme_seal.png.import
+[  79% ] savepack | Storing File: res://.godot/imported/item_bamboo_lattice.png-5fdfa62e484ebac4219fe4740f5e483e.ctex
+[  79% ] savepack | Storing File: res://assets/v14_ui/item_bamboo_lattice.png.import
+[  79% ] savepack | Storing File: res://.godot/imported/item_flower_bed.png-09bf31df85f2017941ba2e89ea61260d.ctex
+[  79% ] savepack | Storing File: res://assets/v14_ui/item_flower_bed.png.import
+[  79% ] savepack | Storing File: res://.godot/imported/item_garden_arch.png-1819e215591b11306e736c2f44419c54.ctex
+[  79% ] savepack | Storing File: res://assets/v14_ui/item_garden_arch.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_garden_rock.png-c5ce718bf7dcc77deed19614cf9e14b1.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_garden_rock.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_hanging_lantern.png-50665d2e69597eef83d321e97e0c6440.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_hanging_lantern.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_pebble_path.png-820795c17b5b756b0f0ab461fe3a3242.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_pebble_path.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_stepping_stone.png-c73aed455063ea2cc29c759040f342ae.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_stepping_stone.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_tea_table.png-37052ed38a45f50985dd4fd4bbb0e405.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_tea_table.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_viewing_pavilion.png-f42ecc984bac7956b066221538734490.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_viewing_pavilion.png.import
+[  80% ] savepack | Storing File: res://.godot/imported/item_willow_planter.png-34d42e7723df8cf19b45be8d43d2eb27.ctex
+[  80% ] savepack | Storing File: res://assets/v14_ui/item_willow_planter.png.import
+[  81% ] savepack | Storing File: res://.godot/imported/build_bamboo_lattice.png-d9a101f052db3e247d5698415014871a.ctex
+[  81% ] savepack | Storing File: res://assets/v14_world/build_bamboo_lattice.png.import
+[  81% ] savepack | Storing File: res://.godot/imported/build_flower_bed.png-0c580b48b37a4c63ce9b4ec7946de83a.ctex
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed.png.import
+[  81% ] savepack | Storing File: res://.godot/imported/build_flower_bed_autumn.png-81075f9ce929614543a43be31ba72158.ctex
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed_autumn.png.import
+[  81% ] savepack | Storing File: res://.godot/imported/build_flower_bed_summer.png-6596197d88e3a4b8d0528aa2363007ca.ctex
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed_summer.png.import
+[  81% ] savepack | Storing File: res://.godot/imported/build_flower_bed_winter.png-d206d7b0d2742aa18f29ec1712099999.ctex
+[  81% ] savepack | Storing File: res://assets/v14_world/build_flower_bed_winter.png.import
+[  81% ] savepack | Storing File: res://.godot/imported/build_garden_arch.png-c3b4b1a5ad28bea6bb6c72d6c552d65a.ctex
+[  81% ] savepack | Storing File: res://assets/v14_world/build_garden_arch.png.import
+[  82% ] savepack | Storing File: res://.godot/imported/build_garden_rock.png-00e587dec90dfb646102c94be78bca45.ctex
+[  82% ] savepack | Storing File: res://assets/v14_world/build_garden_rock.png.import
+[  82% ] savepack | Storing File: res://.godot/imported/build_hanging_lantern.png-652e51e696c7c33b5fb4642ffb3c0116.ctex
+[  82% ] savepack | Storing File: res://assets/v14_world/build_hanging_lantern.png.import
+[  82% ] savepack | Storing File: res://.godot/imported/build_hanging_lantern_night.png-e4135b0888c37d1d5e239d42a4854ba8.ctex
+[  82% ] savepack | Storing File: res://assets/v14_world/build_hanging_lantern_night.png.import
+[  82% ] savepack | Storing File: res://.godot/imported/build_pebble_path.png-d9b40fd92955ca8c38e405c5ab70855f.ctex
+[  82% ] savepack | Storing File: res://assets/v14_world/build_pebble_path.png.import
+[  82% ] savepack | Storing File: res://.godot/imported/build_stepping_stone.png-820e9a06f02704774b2a86b3e31dc42d.ctex
+[  82% ] savepack | Storing File: res://assets/v14_world/build_stepping_stone.png.import
+[  82% ] savepack | Storing File: res://.godot/imported/build_tea_table.png-832fd5d1b800b32b4a75902d37f7a1a5.ctex
+[  82% ] savepack | Storing File: res://assets/v14_world/build_tea_table.png.import
+[  83% ] savepack | Storing File: res://.godot/imported/build_viewing_pavilion.png-c7b068da6768ab89bc5ce00a31191929.ctex
+[  83% ] savepack | Storing File: res://assets/v14_world/build_viewing_pavilion.png.import
+[  83% ] savepack | Storing File: res://.godot/imported/build_willow_planter.png-2ba4d9677f8ca9e57692468aaaa97583.ctex
+[  83% ] savepack | Storing File: res://assets/v14_world/build_willow_planter.png.import
+[  83% ] savepack | Storing File: res://.godot/imported/build_willow_planter_winter.png-4c1805dda6fa1cae5c2f3e5fa20124d5.ctex
+[  83% ] savepack | Storing File: res://assets/v14_world/build_willow_planter_winter.png.import
+[  83% ] savepack | Storing File: res://assets/v14_world/manifest.json
+[  83% ] savepack | Storing File: res://.godot/imported/yard_boulder_cluster.png-d69a2e74c428eea579e8171754c60b00.ctex
+[  83% ] savepack | Storing File: res://assets/v14_world/yard_boulder_cluster.png.import
+[  83% ] savepack | Storing File: res://.godot/imported/yard_fern.png-7223216bee416da69829cad345a82b57.ctex
+[  83% ] savepack | Storing File: res://assets/v14_world/yard_fern.png.import
+[  83% ] savepack | Storing File: res://.godot/imported/yard_flower_cluster.png-72ad75c7caa68e60928710e0636b8b2e.ctex
+[  83% ] savepack | Storing File: res://assets/v14_world/yard_flower_cluster.png.import
+[  84% ] savepack | Storing File: res://.godot/imported/bamboo.png-a8e027e9329185a24fdc35a3adae1ad9.ctex
+[  84% ] savepack | Storing File: res://assets/world/bamboo.png.import
+[  84% ] savepack | Storing File: res://.godot/imported/bank_left.png-7e6c41940765c0a68f02265ca885253a.ctex
+[  84% ] savepack | Storing File: res://assets/world/bank_left.png.import
+[  84% ] savepack | Storing File: res://.godot/imported/bank_right.png-fc7984a31b59fd1a4cba59891bba8eea.ctex
+[  84% ] savepack | Storing File: res://assets/world/bank_right.png.import
+[  84% ] savepack | Storing File: res://.godot/imported/barrel.png-ac215022036e127fbb47dec641e24975.ctex
+[  84% ] savepack | Storing File: res://assets/world/barrel.png.import
+[  84% ] savepack | Storing File: res://.godot/imported/bridge.png-443ee9ecaf0a2df3700992c0af161ee0.ctex
+[  84% ] savepack | Storing File: res://assets/world/bridge.png.import
+[  84% ] savepack | Storing File: res://.godot/imported/cabbage.png-e42102d1072a3584052ad0350ffe67bd.ctex
+[  84% ] savepack | Storing File: res://assets/world/cabbage.png.import
+[  85% ] savepack | Storing File: res://.godot/imported/crate.png-16437f6915cd4e0643bcb8ebfa6ddaac.ctex
+[  85% ] savepack | Storing File: res://assets/world/crate.png.import
+[  85% ] savepack | Storing File: res://.godot/imported/deadwood.png-59969ae6d9665410c5cdc93962b5f7d6.ctex
+[  85% ] savepack | Storing File: res://assets/world/deadwood.png.import
+[  85% ] savepack | Storing File: res://.godot/imported/fence_h.png-86dc451cb677275f9f89f33e10ab1831.ctex
+[  85% ] savepack | Storing File: res://assets/world/fence_h.png.import
+[  85% ] savepack | Storing File: res://.godot/imported/fence_v.png-bbd7278afd825884c679cfecf09e3625.ctex
+[  85% ] savepack | Storing File: res://assets/world/fence_v.png.import
+[  85% ] savepack | Storing File: res://.godot/imported/flowers.png-a86ae50646fb4e5390818c18dea84a61.ctex
+[  85% ] savepack | Storing File: res://assets/world/flowers.png.import
+[  85% ] savepack | Storing File: res://.godot/imported/grass_0.png-893fba55f7d5cf773eebc5f8da37502a.ctex
+[  85% ] savepack | Storing File: res://assets/world/grass_0.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/grass_1.png-33d62bd517de2673e5a9af27751b30c7.ctex
+[  86% ] savepack | Storing File: res://assets/world/grass_1.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/grass_2.png-584374a01baf34cb12302b083a798e54.ctex
+[  86% ] savepack | Storing File: res://assets/world/grass_2.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/grass_3.png-bb88dcff82e46caeef7dfe8ad44438ed.ctex
+[  86% ] savepack | Storing File: res://assets/world/grass_3.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/house.png-a2a8714e59bc171137459e5e56363d95.ctex
+[  86% ] savepack | Storing File: res://assets/world/house.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/jar.png-462979f40c5a6f451d34257a6cce4566.ctex
+[  86% ] savepack | Storing File: res://assets/world/jar.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/lantern.png-773a21549a16fe2fab020d4f3c5b25a1.ctex
+[  86% ] savepack | Storing File: res://assets/world/lantern.png.import
+[  86% ] savepack | Storing File: res://.godot/imported/lantern_glow.png-aed2b31d476fa3577a5462e8addc73b7.ctex
+[  86% ] savepack | Storing File: res://assets/world/lantern_glow.png.import
+[  87% ] savepack | Storing File: res://assets/world/manifest.json
+[  87% ] savepack | Storing File: res://.godot/imported/path_0.png-e0c4b0f93cd39201e8485b22c3f78079.ctex
+[  87% ] savepack | Storing File: res://assets/world/path_0.png.import
+[  87% ] savepack | Storing File: res://.godot/imported/path_1.png-f77d12c0bfcd1a4ad3e034d4fa905852.ctex
+[  87% ] savepack | Storing File: res://assets/world/path_1.png.import
+[  87% ] savepack | Storing File: res://.godot/imported/path_2.png-e838d6aa6ad04ee2a1442b42754db9d6.ctex
+[  87% ] savepack | Storing File: res://assets/world/path_2.png.import
+[  87% ] savepack | Storing File: res://.godot/imported/path_3.png-2046bb86e7fa9c7aeda42b3129c89fb7.ctex
+[  87% ] savepack | Storing File: res://assets/world/path_3.png.import
+[  87% ] savepack | Storing File: res://.godot/imported/path_edge_e.png-4df6b50217e3f1f9527880e15c592579.ctex
+[  87% ] savepack | Storing File: res://assets/world/path_edge_e.png.import
+[  88% ] savepack | Storing File: res://.godot/imported/path_edge_n.png-801c3d2849b2b42cb9612873d8688eb0.ctex
+[  88% ] savepack | Storing File: res://assets/world/path_edge_n.png.import
+[  88% ] savepack | Storing File: res://.godot/imported/path_edge_s.png-81f82ccb66aff6825f60e2391a7f7193.ctex
+[  88% ] savepack | Storing File: res://assets/world/path_edge_s.png.import
+[  88% ] savepack | Storing File: res://.godot/imported/path_edge_w.png-3c87474ff5acdac4576053bc164eec78.ctex
+[  88% ] savepack | Storing File: res://assets/world/path_edge_w.png.import
+[  88% ] savepack | Storing File: res://.godot/imported/peach_tree.png-d188bf56bd10b805cd8c5e835872bf88.ctex
+[  88% ] savepack | Storing File: res://assets/world/peach_tree.png.import
+[  88% ] savepack | Storing File: res://.godot/imported/petals.png-bf251c7f33c9698e26208244560383ac.ctex
+[  88% ] savepack | Storing File: res://assets/world/petals.png.import
+[  88% ] savepack | Storing File: res://.godot/imported/rock.png-32cb861fdcf6e5a629940086ab2bc183.ctex
+[  88% ] savepack | Storing File: res://assets/world/rock.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/rough_soil.png-dc6cac2d5c8e6484825a3ebf74d1654f.ctex
+[  89% ] savepack | Storing File: res://assets/world/rough_soil.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/sapling.png-8b92e3db2630c5546ecb111389f303d8.ctex
+[  89% ] savepack | Storing File: res://assets/world/sapling.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/seed.png-c99863941c63636d1b9aa5ba04e0be08.ctex
+[  89% ] savepack | Storing File: res://assets/world/seed.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/shelf.png-c00a217d63677d4bdd22e6deb73d7409.ctex
+[  89% ] savepack | Storing File: res://assets/world/shelf.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/soil_dry.png-886822defaadb5884eaae8e198abdc39.ctex
+[  89% ] savepack | Storing File: res://assets/world/soil_dry.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/soil_wet.png-198a5a8ee7e39d6aa9ae03a56b73e80e.ctex
+[  89% ] savepack | Storing File: res://assets/world/soil_wet.png.import
+[  89% ] savepack | Storing File: res://.godot/imported/stepping_stones.png-53454d2732803cb853d29506f2239b3b.ctex
+[  89% ] savepack | Storing File: res://assets/world/stepping_stones.png.import
+[  90% ] savepack | Storing File: res://.godot/imported/stool.png-9b65698e4a5f3d8983b185a0df7dac2e.ctex
+[  90% ] savepack | Storing File: res://assets/world/stool.png.import
+[  90% ] savepack | Storing File: res://.godot/imported/water_0.png-5b14b7c61b0b097a14661253b9cdae30.ctex
+[  90% ] savepack | Storing File: res://assets/world/water_0.png.import
+[  90% ] savepack | Storing File: res://.godot/imported/water_1.png-f29c5e029fce4614b2ac5e9f021af515.ctex
+[  90% ] savepack | Storing File: res://assets/world/water_1.png.import
+[  90% ] savepack | Storing File: res://.godot/imported/water_2.png-d1bfba79987aa274495047f1c86f8e4e.ctex
+[  90% ] savepack | Storing File: res://assets/world/water_2.png.import
+[  90% ] savepack | Storing File: res://.godot/imported/water_3.png-adb4ef627bcf77bdb002f416fe34292a.ctex
+[  90% ] savepack | Storing File: res://assets/world/water_3.png.import
+[  90% ] savepack | Storing File: res://.godot/imported/well.png-5600255680133a4d23433ea902786278.ctex
+[  90% ] savepack | Storing File: res://assets/world/well.png.import
+[  91% ] savepack | Storing File: res://data/buildings.json
+[  91% ] savepack | Storing File: res://data/business.json
+[  91% ] savepack | Storing File: res://data/calendar.json
+[  91% ] savepack | Storing File: res://data/crops.json
+[  91% ] savepack | Storing File: res://data/enemies.json
+[  91% ] savepack | Storing File: res://data/estate.json
+[  92% ] savepack | Storing File: res://data/festivals.json
+[  92% ] savepack | Storing File: res://data/forage.json
+[  92% ] savepack | Storing File: res://data/garden_v14.json
+[  92% ] savepack | Storing File: res://data/homestead_v13.json
+[  92% ] savepack | Storing File: res://data/items.json
+[  92% ] savepack | Storing File: res://data/life_v13.json
+[  92% ] savepack | Storing File: res://data/market_v12.json
+[  93% ] savepack | Storing File: res://data/npcs.json
+[  93% ] savepack | Storing File: res://data/progression.json
+[  93% ] savepack | Storing File: res://data/quests.json
+[  93% ] savepack | Storing File: res://data/recipes.json
+[  93% ] savepack | Storing File: res://data/shops.json
+[  93% ] savepack | Storing File: res://data/sidequests_v13.json
+[  94% ] savepack | Storing File: res://data/social.json
+[  94% ] savepack | Storing File: res://data/story.json
+[  94% ] savepack | Storing File: res://licenses/Godot-LICENSE.txt
+[  94% ] savepack | Storing File: res://scripts/tea_hills_world.gdc
+[  94% ] savepack | Storing File: res://scripts/world_expansion.gdc
+[  94% ] savepack | Storing File: res://scripts/hud.gdc
+[  95% ] savepack | Storing File: res://scripts/creek_valley_world.gdc
+[  95% ] savepack | Storing File: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+[  95% ] savepack | Storing File: res://licenses/NotoSerifCJK-copyright.txt
+[  95% ] savepack | Storing File: res://scripts/region_world.gdc
+[  95% ] savepack | Storing File: res://licenses/NotoSansCJK-copyright.txt
+[  95% ] savepack | Storing File: res://scripts/world_lighting.gdc
+[  95% ] savepack | Storing File: res://licenses/Godot-COPYRIGHT.txt
+[  96% ] savepack | Storing File: res://scripts/game.gdc
+[  96% ] savepack | Storing File: res://scripts/yard_world.gdc
+[  96% ] savepack | Storing File: res://scripts/garden_v14.gdc
+[  96% ] savepack | Storing File: res://scripts/shrine_world.gdc
+[  96% ] savepack | Storing File: res://scripts/market_v12.gdc
+[  96% ] savepack | Storing File: res://scripts/audio_manager.gdc
+[  97% ] savepack | Storing File: res://scripts/shop_world.gdc
+[  97% ] savepack | Storing File: res://scripts/world.gdc
+[  97% ] savepack | Storing File: res://scripts/homestead_v13.gdc
+[  97% ] savepack | Storing File: res://scripts/village_world.gdc
+[  97% ] savepack | Storing File: res://scripts/settings.gdc
+[  97% ] savepack | Storing File: res://scripts/main.gdc
+[  98% ] savepack | Storing File: res://scripts/estate_world.gdc
+[  98% ] savepack | Storing File: res://scripts/season_visual.gdc
+[  98% ] savepack | Storing File: res://scripts/forest_world.gdc
+[  98% ] savepack | Storing File: res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
+[  98% ] savepack | Storing File: res://scripts/life_v13.gdc
+[  98% ] savepack | Storing File: res://scripts/npc_routine.gdc
+[  98% ] savepack | Storing File: res://scripts/tea_hills_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/world_expansion.gd.remap
+[  98% ] savepack | Storing File: res://scripts/hud.gd.remap
+[  98% ] savepack | Storing File: res://scripts/creek_valley_world.gd.remap
+[  98% ] savepack | Storing File: res://scenes/main.tscn.remap
+[  98% ] savepack | Storing File: res://scripts/region_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/world_lighting.gd.remap
+[  98% ] savepack | Storing File: res://scripts/game.gd.remap
+[  98% ] savepack | Storing File: res://scripts/yard_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/garden_v14.gd.remap
+[  98% ] savepack | Storing File: res://scripts/shrine_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/market_v12.gd.remap
+[  98% ] savepack | Storing File: res://scripts/audio_manager.gd.remap
+[  98% ] savepack | Storing File: res://scripts/shop_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/homestead_v13.gd.remap
+[  98% ] savepack | Storing File: res://scripts/village_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/settings.gd.remap
+[  98% ] savepack | Storing File: res://scripts/main.gd.remap
+[  98% ] savepack | Storing File: res://scripts/estate_world.gd.remap
+[  98% ] savepack | Storing File: res://scripts/season_visual.gd.remap
+[  98% ] savepack | Storing File: res://scripts/forest_world.gd.remap
+[  98% ] savepack | Storing File: res://default_bus_layout.tres.remap
+[  98% ] savepack | Storing File: res://scripts/life_v13.gd.remap
+[  98% ] savepack | Storing File: res://scripts/npc_routine.gd.remap
+[  98% ] savepack | Storing File: res://.godot/global_script_class_cache.cfg
+[  98% ] savepack | Storing File: res://.godot/uid_cache.bin
+[  98% ] savepack | Storing File: res://project.binary
+[ DONE ] savepack
+

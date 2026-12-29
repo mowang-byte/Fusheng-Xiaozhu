@@ -1,0 +1,112 @@
+{
+  "cabbage": {
+    "seed": "cabbage_seed",
+    "harvest": "cabbage",
+    "growth": [
+      "seed",
+      "seedling",
+      "mature"
+    ],
+    "yield": 1,
+    "name": "白菜",
+    "days": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "water_cost": 1,
+    "description": "四季皆宜，浇水两日可收获。"
+  },
+  "radish": {
+    "name": "白萝卜",
+    "seed": "radish_seed",
+    "harvest": "radish",
+    "growth": [
+      "seed",
+      "seedling",
+      "mature"
+    ],
+    "days": 1,
+    "yield": 1,
+    "seasons": [
+      "spring",
+      "autumn"
+    ],
+    "water_cost": 1,
+    "description": "春秋快速收成，可生食或腌渍。"
+  },
+  "rice": {
+    "name": "稻米",
+    "seed": "rice_seed",
+    "harvest": "rice",
+    "growth": [
+      "seed",
+      "seedling",
+      "mature"
+    ],
+    "days": 4,
+    "yield": 3,
+    "seasons": [
+      "summer"
+    ],
+    "water_cost": 2,
+    "description": "夏季水田作物，每日需两份水，稻米可磨粉。"
+  },
+  "lotus_root": {
+    "name": "莲藕",
+    "seed": "lotus_seed",
+    "harvest": "lotus_root",
+    "growth": [
+      "seed",
+      "seedling",
+      "mature"
+    ],
+    "days": 3,
+    "yield": 2,
+    "seasons": [
+      "summer",
+      "autumn"
+    ],
+    "water_cost": 1,
+    "description": "夏秋莲藕，适合熬汤，亦可生食。"
+  },
+  "sweet_potato": {
+    "name": "红薯",
+    "seed": "sweet_potato_seed",
+    "harvest": "sweet_potato",
+    "growth": [
+      "seed",
+      "seedling",
+      "mature"
+    ],
+    "days": 3,
+    "yield": 3,
+    "seasons": [
+      "autumn"
+    ],
+    "water_cost": 1,
+    "description": "秋季耐储作物，多产，可烤制。"
+  },
+  "tea_leaf": {
+    "name": "茶叶",
+    "seed": "tea_seed",
+    "harvest": "tea_leaf",
+    "growth": [
+      "seed",
+      "seedling",
+      "mature"
+    ],
+    "days": 3,
+    "yield": 2,
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "water_cost": 1,
+    "description": "四季茶树，采茶后重新播种，可制茶包。"
+  }
+}

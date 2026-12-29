@@ -1,0 +1,266 @@
+{
+  "firewood": {
+    "id": "firewood",
+    "name": "柴火",
+    "station": "craft",
+    "ingredients": {
+      "wood": 1
+    },
+    "output": {
+      "id": "firewood",
+      "count": 2
+    },
+    "stamina": 2
+  },
+  "rope": {
+    "id": "rope",
+    "name": "草绳",
+    "station": "craft",
+    "ingredients": {
+      "fiber": 2
+    },
+    "output": {
+      "id": "rope",
+      "count": 1
+    },
+    "stamina": 2
+  },
+  "fishing_rod": {
+    "id": "fishing_rod",
+    "name": "钓竿",
+    "station": "craft",
+    "ingredients": {
+      "wood": 2,
+      "rope": 1
+    },
+    "output": {
+      "id": "fishing_rod",
+      "count": 1
+    },
+    "stamina": 4
+  },
+  "herbal_wrap": {
+    "id": "herbal_wrap",
+    "name": "草药包",
+    "station": "craft",
+    "ingredients": {
+      "herb": 1,
+      "fiber": 1
+    },
+    "output": {
+      "id": "herbal_wrap",
+      "count": 1
+    },
+    "stamina": 2
+  },
+  "grilled_fish": {
+    "id": "grilled_fish",
+    "name": "烤鱼",
+    "station": "cook",
+    "ingredients": {
+      "fish": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "grilled_fish",
+      "count": 1
+    },
+    "stamina": 2
+  },
+  "veggie_soup": {
+    "id": "veggie_soup",
+    "name": "菜汤",
+    "station": "cook",
+    "ingredients": {
+      "cabbage": 1,
+      "herb": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "veggie_soup",
+      "count": 1
+    },
+    "stamina": 2
+  },
+  "berry_dish": {
+    "id": "berry_dish",
+    "name": "烤野莓",
+    "station": "cook",
+    "ingredients": {
+      "berry": 2,
+      "firewood": 1
+    },
+    "output": {
+      "id": "berry_dish",
+      "count": 1
+    },
+    "stamina": 2
+  },
+  "wooden_blade": {
+    "id": "wooden_blade",
+    "name": "木剑",
+    "station": "craft",
+    "ingredients": {
+      "wood": 2,
+      "rope": 1
+    },
+    "output": {
+      "id": "wooden_blade",
+      "count": 1
+    },
+    "stamina": 4
+  },
+  "woven_vest": {
+    "id": "woven_vest",
+    "name": "护衣",
+    "station": "craft",
+    "ingredients": {
+      "wild_hide": 2,
+      "fiber": 2
+    },
+    "output": {
+      "id": "woven_vest",
+      "count": 1
+    },
+    "stamina": 4
+  },
+  "rice_flour": {
+    "id": "rice_flour",
+    "name": "米粉",
+    "station": "craft",
+    "ingredients": {
+      "rice": 1
+    },
+    "output": {
+      "id": "rice_flour",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "rice_cake": {
+    "id": "rice_cake",
+    "name": "桂香米糕",
+    "station": "cook",
+    "ingredients": {
+      "rice_flour": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "rice_cake",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "pickled_radish": {
+    "id": "pickled_radish",
+    "name": "腌萝卜",
+    "station": "craft",
+    "ingredients": {
+      "radish": 2,
+      "herb": 1
+    },
+    "output": {
+      "id": "pickled_radish",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "lotus_soup": {
+    "id": "lotus_soup",
+    "name": "莲藕羹",
+    "station": "cook",
+    "ingredients": {
+      "lotus_root": 1,
+      "herb": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "lotus_soup",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "roasted_sweet_potato": {
+    "id": "roasted_sweet_potato",
+    "name": "烤红薯",
+    "station": "cook",
+    "ingredients": {
+      "sweet_potato": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "roasted_sweet_potato",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "tea_packet": {
+    "id": "tea_packet",
+    "name": "青茶包",
+    "station": "craft",
+    "ingredients": {
+      "tea_leaf": 2
+    },
+    "output": {
+      "id": "tea_packet",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "tea_drink": {
+    "id": "tea_drink",
+    "name": "清茶",
+    "station": "cook",
+    "ingredients": {
+      "tea_packet": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "tea_drink",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "wild_tea_brew": {
+    "id": "wild_tea_brew",
+    "name": "野茶饮",
+    "station": "cook",
+    "ingredients": {
+      "wild_tea": 1,
+      "firewood": 1
+    },
+    "output": {
+      "id": "wild_tea_brew",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "reed_basket": {
+    "id": "reed_basket",
+    "name": "苇编篮",
+    "station": "craft",
+    "ingredients": {
+      "river_reed": 2,
+      "fiber": 1
+    },
+    "output": {
+      "id": "reed_basket",
+      "count": 1
+    },
+    "stamina": 3
+  },
+  "mountain_tonic": {
+    "id": "mountain_tonic",
+    "name": "山草药汤",
+    "station": "cook",
+    "ingredients": {
+      "mountain_medicine": 1,
+      "herb": 1
+    },
+    "output": {
+      "id": "mountain_tonic",
+      "count": 1
+    },
+    "stamina": 3
+  }
+}

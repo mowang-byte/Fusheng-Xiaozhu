@@ -1,0 +1,20 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home to yard correct spawn
+PASS begin build mode
+PASS first Esc cancels build only
+PASS second Esc opens pause
+PASS Esc resumes pause
+PASS build active before modal
+PASS opening bag cancels preview and freezes
+PASS Esc closes HUD modal before pause
+PASS second Esc after bag opens pause
+PASS third Esc resumes
+PASS build bench and coop with rotation
+PASS chicken state added and fed
+PASS title preview does not mutate yard state
+PASS continue rebuilds yard and exact buildings/animals
+PASS yard to home correct spawn
+PASS all four map route works
+PASS four-map round trip retains yard state
+V0.5 YARD MENU 17/17

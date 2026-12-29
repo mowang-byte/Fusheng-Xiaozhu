@@ -1,0 +1,29 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS actual Main initially home
+PASS bridge and E enter village
+PASS walk village entrance and middle lane into shop sign reach
+PASS E constructs actual shop map and correct spawn
+PASS unlicensed shop visit accurately displays no fabricated staff/customers
+PASS walk actual indoor aisle to counter
+PASS counter foundation physically blocks movement
+PASS E at counter opens actual shop page and freezes
+PASS shop modal freezes indoor physics and time
+PASS actual license button spends exactly 80 once
+PASS actual inventory placement updates visible item rack
+PASS actual hourly sale updates both Game and displayed stock
+PASS real committed sale signal creates exact customer visual and price
+PASS customer expires visually without fabricated sales
+PASS worktable base physically blocks movement
+PASS E at worktable opens production page
+PASS actual worktable UI queues two-hour production
+PASS E staff board opens actual staffing page
+PASS actual hire/assign UI updates both visible employee roles
+PASS employees use independent authored sprite sheets
+PASS return E restores correct village middle-lane spawn
+PASS paid sales/production employees operate while player away
+PASS reenter reconstructs hired staff, completed warehouse product and state
+PASS reentry never replays historic sales as fake customer
+PASS save legal shop position and business state
+PASS continue rebuilds exact shop position plus business visuals
+V0.6 WORLD 26/26 passed

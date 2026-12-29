@@ -1,0 +1,48 @@
+{
+  "lin": {
+    "name": "林婶杂货铺",
+    "buy": {
+      "cabbage_seed": 4,
+      "wood": 5,
+      "fish": 10,
+      "herb": 6,
+      "bun": 8,
+      "firewood": 4,
+      "chick": 20,
+      "feed": 3,
+      "radish_seed": 3,
+      "rice_seed": 7,
+      "lotus_seed": 6,
+      "sweet_potato_seed": 5,
+      "tea_seed": 6
+    },
+    "sell": {
+      "cabbage": 12,
+      "wood": 3,
+      "fish": 6,
+      "berry": 3,
+      "grilled_fish": 15,
+      "stone": 3,
+      "herbal_wrap": 12,
+      "egg": 6,
+      "radish": 9,
+      "rice": 12,
+      "lotus_root": 14,
+      "sweet_potato": 10,
+      "tea_leaf": 13,
+      "rice_flour": 16,
+      "rice_cake": 24,
+      "pickled_radish": 22,
+      "lotus_soup": 30,
+      "roasted_sweet_potato": 18,
+      "tea_packet": 29,
+      "tea_drink": 38,
+      "wild_tea": 5,
+      "river_reed": 4,
+      "mountain_medicine": 7,
+      "wild_tea_brew": 12,
+      "reed_basket": 16,
+      "mountain_tonic": 19
+    }
+  }
+}

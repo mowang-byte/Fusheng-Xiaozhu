@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "base_water": 6,
+  "tracks": {
+    "tools": {
+      "name": "农具整修",
+      "description": "磨刃、固柄与改良农具，降低真实耗力。饥饿或缺水仍会令劳动更吃力，旧存档未购置不受影响。",
+      "tiers": [
+        {
+          "level": 1,
+          "name": "精磨农具",
+          "benefits": "每次基础体力消耗减少1，最低1；饥渴惩罚仍保留。",
+          "min_day": 5,
+          "home_level": 1,
+          "cost_coins": 180,
+          "materials": {
+            "wood": 3,
+            "stone": 2
+          },
+          "energy_reduction": 1
+        },
+        {
+          "level": 2,
+          "name": "精工农具",
+          "benefits": "每次基础体力消耗共减少2，最低1；长期耕作、采集更轻松。",
+          "min_day": 12,
+          "home_level": 2,
+          "cost_coins": 360,
+          "materials": {
+            "wood": 8,
+            "stone": 6
+          },
+          "energy_reduction": 2
+        }
+      ]
+    },
+    "reservoir": {
+      "name": "蓄水设施",
+      "description": "扩充院内蓄水容量，减少每日井边往返。第二级在降雨的清晨自动补满。",
+      "tiers": [
+        {
+          "level": 1,
+          "name": "木框大水缸",
+          "benefits": "井饮不变；打水储量从6份扩至9份，可多浇几畦田。",
+          "min_day": 5,
+          "home_level": 1,
+          "cost_coins": 180,
+          "materials": {
+            "wood": 4,
+            "stone": 3
+          },
+          "water_capacity": 9,
+          "rain_refill": false
+        },
+        {
+          "level": 2,
+          "name": "檐下雨水槽",
+          "benefits": "容量升至12份，降雨日清晨自动补满；晴天仍需井边打水。",
+          "min_day": 12,
+          "home_level": 2,
+          "cost_coins": 320,
+          "materials": {
+            "wood": 6,
+            "stone": 5
+          },
+          "water_capacity": 12,
+          "rain_refill": true
+        }
+      ]
+    }
+  }
+}

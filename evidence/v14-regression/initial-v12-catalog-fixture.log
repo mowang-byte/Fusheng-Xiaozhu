@@ -1,0 +1,52 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS normal V1.2 survival title entry
+PASS water goal real
+PASS water reward provides natural seed funds
+PASS real E home to village
+PASS real E Lin merchant
+PASS 13 buy choices, paginated
+PASS next page exposes radish seeds
+PASS three seeds actual quote 9
+PASS real seed purchase from earned funds
+PASS 26 sell choices
+PASS sell list real paging no clipped rows
+PASS real E return farm
+PASS bag seed assignment not edible
+PASS assign seed no inventory consumption
+PASS three real mouse radish plantings
+PASS C six crop calendar
+PASS calendar assign cabbage without consuming
+PASS field detail 12 plots
+PASS field actual crop and growth progress
+PASS second crop real mouse planting
+PASS all planted crops really watered
+PASS radish/cabbage real different growth
+PASS real harvest three radish
+PASS expanded ten recipes
+PASS actual paging exposes pickled radish recipe
+PASS actual gathered/harvested ingredients ready
+PASS processing real two-radish recipe
+PASS first cabbage ripe day3
+PASS second cabbage harvest before weekly deadline
+PASS return to market village after harvest
+PASS real expanded village board E
+PASS market preview real crop price
+PASS actual quote matches current core price
+PASS actual market sale records supply and coins
+PASS market price page next
+PASS processed product price selected
+PASS processed sale actual dynamic market
+PASS real rotating 18 order catalog
+PASS weekly cabbage delivery eligible with actual harvest
+PASS delivery consumes real crops and pays once
+PASS duplicate contract payout prohibited
+PASS all order pages accessible
+PASS market Esc unfreezes
+FAIL 11 construction choices
+PASS new garden page actual input
+PASS expanded shop stock 22 goods
+PASS business stock second page
+PASS five production choices
+PASS production and warehouse second page
+HUD_V12 passes=48 failures=1

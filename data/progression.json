@@ -1,0 +1,492 @@
+{
+  "start": {
+    "day": 1,
+    "minute": 360,
+    "coins": 8,
+    "hunger": 55,
+    "thirst": 65,
+    "health": 85,
+    "stamina": 70,
+    "seeds": 2
+  },
+  "homes": [
+    {
+      "level": 0,
+      "name": "漏雨草屋",
+      "stamina_floor": 55,
+      "hunger_floor": 25,
+      "thirst_floor": 35,
+      "heal": 4,
+      "hour_hunger": 5,
+      "hour_thirst": 5
+    },
+    {
+      "level": 1,
+      "name": "遮风小屋",
+      "stamina_floor": 75,
+      "hunger_floor": 30,
+      "thirst_floor": 40,
+      "heal": 7,
+      "hour_hunger": 4,
+      "hour_thirst": 4,
+      "repair": {
+        "name": "补屋顶与草床",
+        "description": "先有一处不漏雨的住处。次日体力至少75，饥渴消耗减缓。",
+        "min_day": 2,
+        "cost": {
+          "wood": 3,
+          "stone": 2
+        },
+        "coins": 0
+      }
+    },
+    {
+      "level": 2,
+      "name": "温暖居所",
+      "stamina_floor": 90,
+      "hunger_floor": 40,
+      "thirst_floor": 50,
+      "heal": 10,
+      "hour_hunger": 3,
+      "hour_thirst": 3,
+      "repair": {
+        "name": "添灶台与木床",
+        "description": "改善休息与储水；次日体力至少90，饥渴减缓。",
+        "min_day": 4,
+        "cost": {
+          "wood": 5,
+          "stone": 4
+        },
+        "coins": 12
+      }
+    },
+    {
+      "level": 3,
+      "name": "安稳小筑",
+      "stamina_floor": 100,
+      "hunger_floor": 55,
+      "thirst_floor": 60,
+      "heal": 15,
+      "hour_hunger": 2,
+      "hour_thirst": 3,
+      "repair": {
+        "name": "修缮院墙与生活设施",
+        "description": "终于安家。日常生存压力明显下降，可专注经营、造园。",
+        "min_day": 7,
+        "cost": {
+          "wood": 8,
+          "stone": 6
+        },
+        "coins": 35
+      }
+    }
+  ],
+  "locks": {
+    "build": {
+      "min_day": 4,
+      "home_level": 1,
+      "name": "后院建造"
+    },
+    "shop": {
+      "min_day": 7,
+      "home_level": 1,
+      "name": "商铺开业"
+    },
+    "estate": {
+      "min_day": 12,
+      "home_level": 1,
+      "name": "山庄购置"
+    }
+  },
+  "discoveries": {
+    "home_blossom": {
+      "map": "home",
+      "name": "桃花溪畔"
+    },
+    "village_market": {
+      "map": "village",
+      "name": "旧集水井"
+    },
+    "forest_falls": {
+      "map": "forest",
+      "name": "林间瀑布"
+    }
+  },
+  "goals": [
+    {
+      "id": "water",
+      "name": "一口清水",
+      "description": "在井边饮水一次；空水壶可打水浇田。",
+      "track": "生存",
+      "metric": "drinks",
+      "target": 1,
+      "reward": {
+        "coins": 2
+      }
+    },
+    {
+      "id": "gather",
+      "name": "山野拾荒",
+      "description": "采集三次野外资源或砍取木材。",
+      "track": "生存",
+      "metric": "gathers",
+      "target": 3,
+      "reward": {
+        "items": {
+          "cabbage_seed": 1
+        }
+      }
+    },
+    {
+      "id": "meal",
+      "name": "填饱肚子",
+      "description": "实际吃下一份食物，或在草屋喝救急粥。",
+      "track": "生存",
+      "metric": "meals",
+      "target": 1,
+      "reward": {
+        "items": {
+          "bun": 1
+        }
+      }
+    },
+    {
+      "id": "plant",
+      "name": "两畦新苗",
+      "description": "播种两次。初始没有任何成熟作物。",
+      "track": "农耕",
+      "metric": "planted",
+      "target": 2,
+      "reward": {
+        "items": {
+          "cabbage_seed": 2
+        }
+      }
+    },
+    {
+      "id": "shelter",
+      "name": "一处栖身",
+      "description": "第2日起修好漏雨屋顶。",
+      "track": "安家",
+      "metric": "home_level",
+      "target": 1,
+      "reward": {
+        "coins": 8
+      }
+    },
+    {
+      "id": "harvest",
+      "name": "初次丰收",
+      "description": "亲手收获至少两份作物。",
+      "track": "农耕",
+      "metric": "harvested",
+      "target": 2,
+      "reward": {
+        "items": {
+          "cabbage_seed": 2
+        }
+      }
+    },
+    {
+      "id": "trade",
+      "name": "挣钱糊口",
+      "description": "通过货箱或林婶杂货铺实际卖出4件商品。",
+      "track": "经营",
+      "metric": "sold",
+      "target": 4,
+      "reward": {
+        "coins": 8
+      }
+    },
+    {
+      "id": "craft",
+      "name": "自己的手艺",
+      "description": "工坊或灶台成功制作两次。",
+      "track": "安家",
+      "metric": "crafted",
+      "target": 2,
+      "reward": {
+        "items": {
+          "wood": 2
+        }
+      }
+    },
+    {
+      "id": "warm_home",
+      "name": "灶火温暖",
+      "description": "第4日起修缮至温暖居所。",
+      "track": "安家",
+      "metric": "home_level",
+      "target": 2,
+      "reward": {
+        "coins": 12
+      }
+    },
+    {
+      "id": "neighbor",
+      "name": "熟悉的邻居",
+      "description": "任一村民好感达到10。",
+      "track": "人情",
+      "metric": "relation",
+      "target": 10,
+      "reward": {
+        "items": {
+          "bun": 2
+        }
+      }
+    },
+    {
+      "id": "commission",
+      "name": "互助相识",
+      "description": "完成任意一份村民委托。",
+      "track": "人情",
+      "metric": "quests",
+      "target": 1,
+      "reward": {
+        "coins": 10
+      }
+    },
+    {
+      "id": "story_first",
+      "name": "归来之人",
+      "description": "完成浮生日记第一章，不影响经营解锁。",
+      "track": "故事",
+      "metric": "story",
+      "target": 1,
+      "reward": {
+        "items": {
+          "cabbage_seed": 3
+        }
+      }
+    },
+    {
+      "id": "home_blossom",
+      "name": "桃花溪畔",
+      "description": "前往家园拓展区域寻找溪畔景点。",
+      "track": "探索",
+      "metric": "discover_home_blossom",
+      "target": 1,
+      "reward": {
+        "items": {
+          "berry": 2
+        }
+      }
+    },
+    {
+      "id": "village_market",
+      "name": "旧集水井",
+      "description": "探索村庄的新区域并查看旧集水井。",
+      "track": "探索",
+      "metric": "discover_village_market",
+      "target": 1,
+      "reward": {
+        "coins": 5
+      }
+    },
+    {
+      "id": "forest_falls",
+      "name": "林间瀑布",
+      "description": "探访林地新区域的瀑布。",
+      "track": "探索",
+      "metric": "discover_forest_falls",
+      "target": 1,
+      "reward": {
+        "items": {
+          "herb": 2
+        }
+      }
+    },
+    {
+      "id": "homestead",
+      "name": "终于安家",
+      "description": "第7日起将自家修缮至安稳小筑。",
+      "track": "安家",
+      "metric": "home_level",
+      "target": 3,
+      "reward": {
+        "coins": 18
+      }
+    },
+    {
+      "id": "yard",
+      "name": "一方庭院",
+      "description": "后院亲手建成三座设施。",
+      "track": "造园",
+      "metric": "buildings",
+      "target": 3,
+      "reward": {
+        "items": {
+          "wood": 3,
+          "stone": 2
+        }
+      }
+    },
+    {
+      "id": "shop",
+      "name": "独立商户",
+      "description": "第7日起购置自己的店铺；不要求剧情进度。",
+      "track": "经营",
+      "metric": "shop",
+      "target": 1,
+      "reward": {
+        "coins": 10
+      }
+    },
+    {
+      "id": "sales",
+      "name": "客似云来",
+      "description": "自家商铺真实售出20件货物。",
+      "track": "经营",
+      "metric": "business_sales",
+      "target": 20,
+      "reward": {
+        "coins": 25
+      }
+    },
+    {
+      "id": "estate",
+      "name": "开辟山庄",
+      "description": "第12日起购买独立山庄，不要求拥有商铺或完成剧情。",
+      "track": "经营",
+      "metric": "estate",
+      "target": 1,
+      "reward": {
+        "items": {
+          "wood": 4
+        }
+      }
+    },
+    {
+      "id": "estate_facility",
+      "name": "山庄兴造",
+      "description": "山庄建成两个设施。",
+      "track": "经营",
+      "metric": "facilities",
+      "target": 2,
+      "reward": {
+        "coins": 20
+      }
+    },
+    {
+      "id": "story_finish",
+      "name": "浮生有记",
+      "description": "完成三章独立故事与分支。",
+      "track": "故事",
+      "metric": "story",
+      "target": 3,
+      "reward": {
+        "items": {
+          "herbal_wrap": 2
+        }
+      }
+    },
+    {
+      "id": "encounters",
+      "name": "三段奇缘",
+      "description": "在古渡祠经历三次不同时段的奇遇。",
+      "track": "故事",
+      "metric": "encounters",
+      "target": 3,
+      "reward": {
+        "coins": 30
+      }
+    },
+    {
+      "id": "season",
+      "name": "四季起居",
+      "description": "从新开局存活经过28日。",
+      "track": "生存",
+      "metric": "days",
+      "target": 28,
+      "reward": {
+        "items": {
+          "bun": 3
+        },
+        "coins": 15
+      }
+    },
+    {
+      "id": "market_first",
+      "name": "首份市集订货",
+      "description": "完成一份市集真实订货，交付后逐步积累信誉。",
+      "track": "经营",
+      "metric": "market_orders",
+      "target": 1,
+      "reward": {
+        "items": {
+          "tea_seed": 2
+        }
+      }
+    },
+    {
+      "id": "market_regular",
+      "name": "市集常客",
+      "description": "累计完成八份订货。每周轮换，不可重复领取。",
+      "track": "经营",
+      "metric": "market_orders",
+      "target": 8,
+      "reward": {
+        "items": {
+          "wood": 4,
+          "stone": 3
+        }
+      }
+    },
+    {
+      "id": "market_reputation",
+      "name": "守信商户",
+      "description": "市集信誉达到20，逐步开放高阶订货。",
+      "track": "经营",
+      "metric": "market_rep",
+      "target": 20,
+      "reward": {
+        "items": {
+          "tea_seed": 3,
+          "rice_seed": 3
+        }
+      }
+    },
+    {
+      "id": "crop_diversity",
+      "name": "多样农产上市",
+      "description": "最近十四日或今日实际出售/交付三种新农产品。",
+      "track": "农耕",
+      "metric": "market_crop_variety",
+      "target": 3,
+      "reward": {
+        "items": {
+          "radish_seed": 2,
+          "tea_seed": 2
+        }
+      }
+    },
+    {
+      "id": "product_diversity",
+      "name": "乡间工艺",
+      "description": "最近十四日或今日实际出售/交付三种新加工商品。",
+      "track": "经营",
+      "metric": "market_product_variety",
+      "target": 3,
+      "reward": {
+        "items": {
+          "firewood": 3,
+          "herb": 2
+        }
+      }
+    },
+    {
+      "id": "garden_landscape",
+      "name": "雅致庭院",
+      "description": "庭院保留三种新增中式景观设施。",
+      "track": "造园",
+      "metric": "landscape_variety",
+      "target": 3,
+      "reward": {
+        "items": {
+          "fiber": 3,
+          "stone": 2
+        }
+      }
+    }
+  ]
+}

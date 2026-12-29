@@ -1,0 +1,14 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home world constructed
+PASS deferred travel rebuilds world and HUD once
+PASS village world constructed
+PASS village spawn valid
+PASS travel preserves game state
+PASS queued travel rejected while paused
+PASS village save menu accessible
+PASS title preview does not alter current map/position
+PASS continue restores village and saved position
+PASS return home rebuilds with correct spawn
+PASS roundtrip retains prior home progression
+MAP MENU SMOKE 11/11

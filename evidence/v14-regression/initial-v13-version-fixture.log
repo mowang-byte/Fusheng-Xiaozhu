@@ -1,0 +1,23 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+FAIL title version and actual default entry
+PASS actual intro
+PASS fresh survival no grants
+PASS new real data catalogs
+PASS non-adjacent region rejected
+PASS tea hills actual route and spawn
+PASS tea season/camera lifecycle
+PASS actual tea harvest daily limit
+PASS actual tea scenic discovery reward
+FAIL new tea save/title continued exact region
+PASS tea return negative village coordinate
+FAIL negative-coordinate actual save/title reload
+PASS creek actual route/spawn
+PASS creek actual region resource
+PASS creek real discovery reward
+FAIL new creek save/title reload
+PASS creek return expanded forest coordinate
+PASS old forest estate shrine route retained
+PASS old shop indoors retained
+PASS all nine map route retains discoveries
+V1.3 MAIN REGIONS 16/20

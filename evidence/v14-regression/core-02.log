@@ -1,0 +1,59 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new game water and all daily flags
+PASS ten crafting and nine cooking recipes
+PASS one hour hunger -3, thirst -4, healthy
+PASS drink +35 without affecting watering can
+PASS drink caps at 100
+PASS full hydration drink does not change state
+PASS modal freezes drink and gather
+PASS modal freezes hunger/thirst/health/time
+PASS gather herb gives two and exact stamina
+PASS duplicate herb is atomic failure
+PASS gather fiber gives two and exact stamina
+PASS duplicate fiber is atomic failure
+PASS gather berry gives two and exact stamina
+PASS duplicate berry is atomic failure
+PASS gather stone gives two and exact stamina
+PASS duplicate stone is atomic failure
+PASS fishing requires crafted rod
+PASS unknown resource does not consume
+PASS craft while modal: firewood transaction
+PASS rope consumes both fiber
+PASS rod consumes wood and rope, unique output
+PASS repeat rod without resources no loss
+PASS fish only with rod and costs four
+PASS fishing only once daily
+PASS cook grilled fish
+PASS grilled fish restore capped during bag modal
+PASS cannot eat raw fish
+PASS cook berry dish
+PASS berry dish restores exactly
+PASS sleep resets all daily resource flags
+PASS after sleep fiber and fishing restored
+PASS herbal wrap recipe
+PASS herbal wrap heals capped
+PASS soup from gathered herb, cabbage, firewood
+PASS soup restores hunger and water
+PASS berry raw food and water
+PASS fully satisfied food not wasted
+PASS hunger AND thirst zero doubles, not quadruples
+PASS zero stamina gathering no loss
+PASS duplicate rod rejected with full ingredients
+PASS full bag gather preserves node and energy
+PASS full bag craft fails atomically if output slot unavailable
+PASS consumed ingredient slot can hold crafted output
+PASS insufficient material/stamina does not change state
+PASS adequate ingredients but low stamina preserves inventory
+PASS thirst only doubles crafting stamina cost
+PASS empty hunger damages health by 5
+PASS empty water damages health by 5
+PASS both exhausted damage 10
+PASS faint settles exactly once even huge time step
+PASS faint never loses items, autosaves
+PASS faint does not repeat next tick
+PASS normal sleep heals ten plus minima
+PASS normal sleep health capped
+PASS v13 envelope (intended upgrade)
+PASS faint at midnight does not double settle
+RESULT 56/56 passed

@@ -1,0 +1,370 @@
+{
+  "source": "原创程序化像素绘制，参考 A.png 国风色彩与透视，不裁剪/重采样/合成 A图",
+  "generation": "Python3 + Pillow; deterministic original native pixel grid",
+  "tile_size": 32,
+  "sprites": {
+    "estate_ground": {
+      "file": "estate_ground.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄草地32像素变体",
+      "collision_hint": null
+    },
+    "estate_ground_1": {
+      "file": "estate_ground_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄草地32像素变体",
+      "collision_hint": null
+    },
+    "estate_ground_2": {
+      "file": "estate_ground_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄草地32像素变体",
+      "collision_hint": null
+    },
+    "estate_ground_3": {
+      "file": "estate_ground_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄草地32像素变体",
+      "collision_hint": null
+    },
+    "estate_path": {
+      "file": "estate_path.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "老青石板路铺装",
+      "collision_hint": null
+    },
+    "estate_path_1": {
+      "file": "estate_path_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "老青石板路铺装",
+      "collision_hint": null
+    },
+    "estate_path_2": {
+      "file": "estate_path_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "老青石板路铺装",
+      "collision_hint": null
+    },
+    "estate_path_3": {
+      "file": "estate_path_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "老青石板路铺装",
+      "collision_hint": null
+    },
+    "estate_water": {
+      "file": "estate_water.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄水道清波四帧",
+      "collision_hint": null
+    },
+    "estate_water_1": {
+      "file": "estate_water_1.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄水道清波四帧",
+      "collision_hint": null
+    },
+    "estate_water_2": {
+      "file": "estate_water_2.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄水道清波四帧",
+      "collision_hint": null
+    },
+    "estate_water_3": {
+      "file": "estate_water_3.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄水道清波四帧",
+      "collision_hint": null
+    },
+    "estate_canal_bank": {
+      "file": "estate_canal_bank.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄水岸石苔透明过渡",
+      "collision_hint": null
+    },
+    "estate_canal_bank_right": {
+      "file": "estate_canal_bank_right.png",
+      "size": [
+        32,
+        32
+      ],
+      "anchor": "top-left",
+      "description": "山庄水岸石苔透明过渡",
+      "collision_hint": null
+    },
+    "estate_hall_1": {
+      "file": "estate_hall_1.png",
+      "size": [
+        200,
+        132
+      ],
+      "anchor": "bottom-center",
+      "description": "一级山庄朴素小堂与单檐",
+      "collision_hint": [
+        -73,
+        -23,
+        146,
+        20
+      ]
+    },
+    "estate_hall_2": {
+      "file": "estate_hall_2.png",
+      "size": [
+        200,
+        132
+      ],
+      "anchor": "bottom-center",
+      "description": "二级主堂扩建，双侧厢房和青匾",
+      "collision_hint": [
+        -87,
+        -23,
+        174,
+        20
+      ]
+    },
+    "estate_hall_3": {
+      "file": "estate_hall_3.png",
+      "size": [
+        200,
+        132
+      ],
+      "anchor": "bottom-center",
+      "description": "三级双层重檐正厅、翼屋、金色装饰",
+      "collision_hint": [
+        -96,
+        -23,
+        192,
+        20
+      ]
+    },
+    "estate_gate": {
+      "file": "estate_gate.png",
+      "size": [
+        96,
+        78
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄入口雕花木牌楼，灰瓦正檐、青匾金纹、红灯",
+      "collision_hint": [
+        [
+          -46,
+          -11,
+          24,
+          10
+        ],
+        [
+          23,
+          -11,
+          24,
+          10
+        ]
+      ]
+    },
+    "estate_wall": {
+      "file": "estate_wall.png",
+      "size": [
+        64,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "青砖灰瓦白粉院墙横向段",
+      "collision_hint": [
+        -32,
+        -9,
+        64,
+        8
+      ]
+    },
+    "estate_wall_v": {
+      "file": "estate_wall_v.png",
+      "size": [
+        28,
+        64
+      ],
+      "anchor": "bottom-center",
+      "description": "青砖灰瓦白粉院墙纵向段",
+      "collision_hint": [
+        -10,
+        -57,
+        20,
+        56
+      ]
+    },
+    "estate_post": {
+      "file": "estate_post.png",
+      "size": [
+        36,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄地契公告台，木架、旧契纸和朱红印章",
+      "collision_hint": [
+        -12,
+        -8,
+        24,
+        7
+      ]
+    },
+    "estate_plot": {
+      "file": "estate_plot.png",
+      "size": [
+        64,
+        48
+      ],
+      "anchor": "bottom-center",
+      "description": "未建设施预留地，木桩和透明划线",
+      "collision_hint": null
+    },
+    "estate_farm": {
+      "file": "estate_farm.png",
+      "size": [
+        104,
+        72
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄农田固定设施，木篱与空耕地",
+      "collision_hint": [
+        -46,
+        -13,
+        92,
+        12
+      ]
+    },
+    "estate_farm_planted": {
+      "file": "estate_farm_planted.png",
+      "size": [
+        104,
+        72
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄农田固定设施，木篱、耕作纹、已播种幼苗",
+      "collision_hint": [
+        -46,
+        -13,
+        92,
+        12
+      ]
+    },
+    "estate_lumber": {
+      "file": "estate_lumber.png",
+      "size": [
+        100,
+        80
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄采伐工棚：木柱、灰瓦、横堆原木与砍伐台",
+      "collision_hint": [
+        -43,
+        -16,
+        86,
+        14
+      ]
+    },
+    "estate_coop": {
+      "file": "estate_coop.png",
+      "size": [
+        90,
+        76
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄养殖鸡舍：瓦棚、鸡口、斜坡、附属围栏与谷槽",
+      "collision_hint": [
+        -41,
+        -15,
+        82,
+        13
+      ]
+    },
+    "estate_mill": {
+      "file": "estate_mill.png",
+      "size": [
+        104,
+        92
+      ],
+      "anchor": "bottom-center",
+      "description": "山庄加工水磨坊：灰瓦木屋、木制辐条水轮与小水槽",
+      "collision_hint": [
+        -47,
+        -21,
+        94,
+        18
+      ]
+    },
+    "estate_stone": {
+      "file": "estate_stone.png",
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "园林青石，灰绿断面与苔痕",
+      "collision_hint": [
+        -15,
+        -8,
+        30,
+        7
+      ]
+    },
+    "estate_bush": {
+      "file": "estate_bush.png",
+      "size": [
+        40,
+        32
+      ],
+      "anchor": "bottom-center",
+      "description": "园林独立花灌木，桃粉与暖白花簇",
+      "collision_hint": null
+    }
+  }
+}

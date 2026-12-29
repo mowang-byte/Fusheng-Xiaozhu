@@ -1,0 +1,334 @@
+{
+  "routines": {
+    "lin": {
+      "name": "林婶",
+      "map": "village",
+      "positions": [
+        [
+          144,
+          194
+        ],
+        [
+          222,
+          228
+        ],
+        [
+          101,
+          276
+        ]
+      ],
+      "status": [
+        "开铺准备货品",
+        "整理集市杂货",
+        "村口闲谈"
+      ],
+      "rain_status": "铺檐下避雨",
+      "dialogue": [
+        "早市前，我先把种子数好。",
+        "想买东西就来集市，婶子在。",
+        "忙一天啦，留把椅子给你。"
+      ]
+    },
+    "lu": {
+      "name": "陆木匠",
+      "map": "village",
+      "positions": [
+        [
+          474,
+          196
+        ],
+        [
+          532,
+          226
+        ],
+        [
+          516,
+          280
+        ]
+      ],
+      "status": [
+        "整理木料",
+        "巡看木器",
+        "庭前歇息"
+      ],
+      "rain_status": "木工棚避雨",
+      "dialogue": [
+        "木料先挑直的，慢慢来。",
+        "我看看哪件木器该补了。",
+        "收工了，今天的活明日再做。"
+      ]
+    },
+    "yue": {
+      "name": "阿月",
+      "map": "village",
+      "positions": [
+        [
+          315,
+          262
+        ],
+        [
+          359,
+          231
+        ],
+        [
+          278,
+          311
+        ]
+      ],
+      "status": [
+        "查验草药",
+        "晾晒药草",
+        "溪边回望"
+      ],
+      "rain_status": "屋檐下护药",
+      "dialogue": [
+        "露水没干，辨草容易。",
+        "药草晾在这里，别捂住。",
+        "沿溪看看，记下今日新芽。"
+      ]
+    },
+    "storyteller": {
+      "name": "说书人",
+      "map": "village",
+      "positions": [
+        [
+          450,
+          265
+        ],
+        [
+          395,
+          226
+        ],
+        [
+          450,
+          304
+        ]
+      ],
+      "status": [
+        "翻看旧书",
+        "集市说书",
+        "整理故事"
+      ],
+      "rain_status": "亭下说书",
+      "dialogue": [
+        "旧书翻一遍，故事又有新意思。",
+        "集市热闹，来听两句。",
+        "我把今日见闻收进书页。"
+      ]
+    },
+    "tea_master": {
+      "name": "茶师顾青",
+      "map": "tea_hills",
+      "positions": [
+        [
+          468,
+          223
+        ],
+        [
+          540,
+          288
+        ],
+        [
+          438,
+          333
+        ]
+      ],
+      "status": [
+        "察看茶园",
+        "晾晒茶青",
+        "亭边品茶"
+      ],
+      "rain_status": "茶棚护青",
+      "dialogue": [
+        "趁露还在，看看茶青。",
+        "晴时晒青，雨时护叶。",
+        "山风落了，正好慢品一盏茶。"
+      ]
+    },
+    "boatman": {
+      "name": "舟人许渡",
+      "map": "creek_valley",
+      "positions": [
+        [
+          720,
+          314
+        ],
+        [
+          721,
+          383
+        ],
+        [
+          680,
+          450
+        ]
+      ],
+      "status": [
+        "检查渡舟",
+        "岸边理缆",
+        "溪湾歇息"
+      ],
+      "rain_status": "渡棚避雨",
+      "dialogue": [
+        "先看看绳结与船板。",
+        "岸边的水浅，过桥慢些。",
+        "把渡舟系牢，就能歇息啦。"
+      ]
+    },
+    "herbalist": {
+      "name": "草医闻竹",
+      "map": "creek_valley",
+      "positions": [
+        [
+          190,
+          235
+        ],
+        [
+          252,
+          315
+        ],
+        [
+          177,
+          405
+        ]
+      ],
+      "status": [
+        "辨认药材",
+        "沿溪巡药",
+        "整理草药"
+      ],
+      "rain_status": "药棚避雨",
+      "dialogue": [
+        "山草晨露未干，先辨叶。",
+        "溪边这几味药要分清。",
+        "把今天的药草理好，明早再出门。"
+      ]
+    }
+  },
+  "nodes": {
+    "tea_shoot": {
+      "map": "tea_hills",
+      "name": "山间野茶",
+      "position": [
+        205,
+        237
+      ],
+      "item_id": "wild_tea",
+      "quantity": 2,
+      "stamina": 3
+    },
+    "tea_bamboo": {
+      "map": "tea_hills",
+      "name": "山中竹篱",
+      "position": [
+        720,
+        217
+      ],
+      "item_id": "fiber",
+      "quantity": 2,
+      "stamina": 2
+    },
+    "tea_stone": {
+      "map": "tea_hills",
+      "name": "茶坡碎石",
+      "position": [
+        754,
+        471
+      ],
+      "item_id": "stone",
+      "quantity": 2,
+      "stamina": 3
+    },
+    "creek_reed": {
+      "map": "creek_valley",
+      "name": "溪边芦苇",
+      "position": [
+        166,
+        475
+      ],
+      "item_id": "river_reed",
+      "quantity": 2,
+      "stamina": 3
+    },
+    "creek_fish": {
+      "map": "creek_valley",
+      "name": "溪池钓点",
+      "position": [
+        612,
+        399
+      ],
+      "item_id": "fish",
+      "quantity": 2,
+      "stamina": 4,
+      "requires": "fishing_rod"
+    },
+    "creek_medicine": {
+      "map": "creek_valley",
+      "name": "山间药草",
+      "position": [
+        191,
+        152
+      ],
+      "item_id": "mountain_medicine",
+      "quantity": 2,
+      "stamina": 3
+    }
+  },
+  "discoveries": {
+    "tea_view": {
+      "map": "tea_hills",
+      "name": "茶岭望远",
+      "position": [
+        125,
+        111
+      ],
+      "description": "层层茶垄随山势展开，远处云烟浮动。",
+      "reward": {
+        "items": {
+          "tea_seed": 2
+        }
+      }
+    },
+    "tea_pavilion": {
+      "map": "tea_hills",
+      "name": "听风茶亭",
+      "position": [
+        485,
+        166
+      ],
+      "description": "竹木茶亭留着淡淡的茶香。",
+      "reward": {
+        "items": {
+          "wild_tea": 1
+        }
+      }
+    },
+    "creek_bridge": {
+      "map": "creek_valley",
+      "name": "溪谷古桥",
+      "position": [
+        482,
+        311
+      ],
+      "description": "旧石桥连起两岸，溪流在脚下响着。",
+      "reward": {
+        "items": {
+          "stone": 2
+        }
+      }
+    },
+    "creek_ferry": {
+      "map": "creek_valley",
+      "name": "小溪渡口",
+      "position": [
+        763,
+        205
+      ],
+      "description": "渡舟泊在浅湾，芦苇映着水光。",
+      "reward": {
+        "items": {
+          "river_reed": 2
+        }
+      }
+    }
+  }
+}

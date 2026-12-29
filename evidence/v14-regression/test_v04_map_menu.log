@@ -1,0 +1,18 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS home created
+PASS village spawned
+PASS forest created
+PASS safe forest ingress retains prior state
+PASS pause prevents travel
+PASS title does not rewrite forest save location
+PASS continue recreates saved forest
+PASS forest return correct village spawn
+PASS village return correct home spawn
+PASS combat damage triggers core faint
+PASS core committed respawn and old world immediately disabled
+PASS deferred home rebuild restores committed coordinate; stale travel rejected
+PASS faint next day once and inventory preserved
+PASS core faint autosave retains correct home data
+PASS dehydration faint also rebuilds home safely
+V0.4 MAP MENU 15/15

@@ -1,0 +1,519 @@
+{
+  "quests": [
+    {
+      "id": "lin_shared_tea",
+      "npc_id": "lin",
+      "name": "门槛边的一壶茶",
+      "description": "林婶总在铺门口留一把椅子。她想给来赶集的人备一壶山茶。",
+      "steps": [
+        {
+          "id": "hear",
+          "name": "听一回家常",
+          "description": "先和林婶说句话，听她提起赶集的人。",
+          "action": "talk",
+          "reward": {
+            "relation": 1
+          }
+        },
+        {
+          "id": "find",
+          "name": "带回山茶香",
+          "description": "去茶山看一眼茶坡，亲手采一份野茶，再带回来。",
+          "discover": "tea_view",
+          "action": "tea_shoot",
+          "items": {
+            "wild_tea": 1
+          },
+          "reward": {
+            "coins": 5,
+            "relation": 2
+          }
+        },
+        {
+          "id": "share",
+          "name": "茶桌留给谁",
+          "description": "山茶备好了。你想让这壶茶留在哪儿？",
+          "choices": [
+            {
+              "id": "travellers",
+              "name": "留给赶路人",
+              "description": "交一份野茶饮，让歇脚的人有热茶。",
+              "items": {
+                "wild_tea_brew": 1
+              },
+              "reward": {
+                "items": {
+                  "tea_seed": 2
+                },
+                "relation": 3
+              }
+            },
+            {
+              "id": "neighbors",
+              "name": "送给邻里尝鲜",
+              "description": "交一份野茶，让林婶分给相熟的邻居。",
+              "items": {
+                "wild_tea": 1
+              },
+              "reward": {
+                "items": {
+                  "radish_seed": 3
+                },
+                "relation": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lu_bridge_knots",
+      "npc_id": "lu",
+      "name": "桥头的旧绳结",
+      "description": "陆木匠听说溪桥扶手上的绳结松了，想请你先去看看，而不是贸然换木头。",
+      "steps": [
+        {
+          "id": "inspect",
+          "name": "看看溪桥",
+          "description": "到溪谷辨认古桥景点，再回来告诉陆木匠。",
+          "discover": "creek_bridge",
+          "reward": {
+            "relation": 2
+          }
+        },
+        {
+          "id": "reed",
+          "name": "从水边认芦苇",
+          "description": "亲手采一次溪苇，交一份溪苇和一份木材作为试样。",
+          "action": "creek_reed",
+          "items": {
+            "river_reed": 1,
+            "wood": 1
+          },
+          "reward": {
+            "coins": 8,
+            "relation": 1
+          }
+        },
+        {
+          "id": "design",
+          "name": "留一处手艺",
+          "description": "陆木匠喜欢把剩下材料做成实用的小物。选一种做法。",
+          "choices": [
+            {
+              "id": "basket",
+              "name": "编一个篮子",
+              "description": "交一个苇编篮，学会用纤维与芦苇互相加固。",
+              "items": {
+                "reed_basket": 1
+              },
+              "reward": {
+                "items": {
+                  "rope": 2,
+                  "plank": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "stone",
+              "name": "收妥工具备料",
+              "description": "交两份石材，留给工坊做压绳的重物。",
+              "items": {
+                "stone": 2
+              },
+              "reward": {
+                "items": {
+                  "plank": 2
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yue_herb_atlas",
+      "npc_id": "yue",
+      "name": "不认错的那一株",
+      "description": "阿月想把不同坡地、溪岸的草木记入同一本图册。她请你先去实地观察，而不是把草药一股脑采回来。",
+      "steps": [
+        {
+          "id": "observe",
+          "name": "记下溪岸的形状",
+          "description": "去溪谷发现古桥，亲手采一次山药草。交一份溪苇作图册的水岸样本。",
+          "discover": "creek_bridge",
+          "action": "creek_medicine",
+          "items": {
+            "river_reed": 1
+          },
+          "reward": {
+            "relation": 2,
+            "coins": 5
+          }
+        },
+        {
+          "id": "choice",
+          "name": "借茶山竹篱装订",
+          "description": "再到茶山亲手取一次竹纤维。阿月想用它装订图册，请你决定保留哪一类样本。",
+          "action": "tea_bamboo",
+          "choices": [
+            {
+              "id": "medicine",
+              "name": "保留山草叶脉",
+              "description": "交一份山药草，让图册记住溪边的草叶形状。",
+              "items": {
+                "mountain_medicine": 1
+              },
+              "reward": {
+                "items": {
+                  "herbal_wrap": 1,
+                  "tea_seed": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "labels",
+              "name": "装成便携观察册",
+              "description": "交两份竹纤维，让图册能带去坡地和溪旁。",
+              "items": {
+                "fiber": 2
+              },
+              "reward": {
+                "items": {
+                  "herbal_wrap": 1,
+                  "radish_seed": 2
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea_first_cup",
+      "npc_id": "tea_master",
+      "name": "一盏山春",
+      "description": "顾青不急着谈钱。他希望来茶山的人先认出山坡、风向和嫩叶。",
+      "steps": [
+        {
+          "id": "meet",
+          "name": "坐下说话",
+          "description": "与顾青交谈一次，听一听怎样不让茶叶失去香气。",
+          "action": "talk",
+          "reward": {
+            "relation": 2
+          }
+        },
+        {
+          "id": "sample",
+          "name": "看山，采茶",
+          "description": "发现茶坡观景处并采一次野茶；带一份嫩叶给顾青。",
+          "discover": "tea_view",
+          "action": "tea_shoot",
+          "items": {
+            "wild_tea": 1
+          },
+          "reward": {
+            "coins": 8,
+            "relation": 2
+          }
+        },
+        {
+          "id": "taste",
+          "name": "茶亭里的选择",
+          "description": "发现茶亭。顾青问你，想学茶席里的哪一种安排？",
+          "discover": "tea_pavilion",
+          "choices": [
+            {
+              "id": "pure",
+              "name": "清饮山茶",
+              "description": "交一份野茶饮，把香味留在茶杯里。",
+              "items": {
+                "wild_tea_brew": 1
+              },
+              "reward": {
+                "items": {
+                  "tea_seed": 2,
+                  "herb": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "fresh",
+              "name": "保留原叶",
+              "description": "交两份野茶叶，专心辨认叶形与香气。",
+              "items": {
+                "wild_tea": 2
+              },
+              "reward": {
+                "items": {
+                  "tea_seed": 1,
+                  "fiber": 2
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea_winter_gift",
+      "npc_id": "tea_master",
+      "name": "留给冬日的茶",
+      "description": "认识一阵之后，顾青开始想起冬日来访的朋友。茶叶可以久存，心意却要预先准备。",
+      "steps": [
+        {
+          "id": "prepare",
+          "name": "留些青茶",
+          "description": "熟悉顾青（好感10），并在第6日起送来一份自己的青茶包。",
+          "min_day": 6,
+          "min_relation": 10,
+          "items": {
+            "tea_packet": 1
+          },
+          "reward": {
+            "relation": 3
+          }
+        },
+        {
+          "id": "pack",
+          "name": "包装也有心意",
+          "description": "选择朴素编篮或再留一份茶包，作为冬日赠礼。",
+          "choices": [
+            {
+              "id": "woven",
+              "name": "用苇编篮装茶",
+              "description": "交一只苇编篮，山水的物产就能一同保存。",
+              "items": {
+                "reed_basket": 1
+              },
+              "reward": {
+                "items": {
+                  "tea_seed": 3,
+                  "wild_tea_brew": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "paper",
+              "name": "再留一份茶包",
+              "description": "交一份青茶包，方便转赠给远来的客人。",
+              "items": {
+                "tea_packet": 1
+              },
+              "reward": {
+                "items": {
+                  "tea_seed": 2,
+                  "bun": 2
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boat_ferry_rope",
+      "npc_id": "boatman",
+      "name": "渡口不只渡人",
+      "description": "许渡留着祖父的旧船绳，常把修补经历讲给停下来歇脚的人。",
+      "steps": [
+        {
+          "id": "visit",
+          "name": "到渡头听水",
+          "description": "亲自找到溪谷渡口，再与许渡交谈。",
+          "discover": "creek_ferry",
+          "action": "talk",
+          "reward": {
+            "relation": 2
+          }
+        },
+        {
+          "id": "material",
+          "name": "试一试芦编",
+          "description": "采一次溪苇，准备一份溪苇和一份竹纤维，交给许渡。",
+          "action": "creek_reed",
+          "items": {
+            "river_reed": 1,
+            "fiber": 1
+          },
+          "reward": {
+            "coins": 8,
+            "relation": 2
+          }
+        },
+        {
+          "id": "keep",
+          "name": "旧物怎样留下",
+          "description": "许渡愿意用新的材料照顾旧物，而不把旧绳随意丢掉。",
+          "choices": [
+            {
+              "id": "reed",
+              "name": "编一只装绳的小篮",
+              "description": "交一只苇编篮，使旧绳有地方妥善放置。",
+              "items": {
+                "reed_basket": 1
+              },
+              "reward": {
+                "items": {
+                  "fish": 2,
+                  "rope": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "wood",
+              "name": "留些修补用木",
+              "description": "交两份木材，添补渡口的修理储备。",
+              "items": {
+                "wood": 2
+              },
+              "reward": {
+                "items": {
+                  "fish": 1,
+                  "plank": 1
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boat_listen_water",
+      "npc_id": "boatman",
+      "name": "水声里的饭点",
+      "description": "许渡说钓鱼不能靠运气久等，要观察水面，再与邻人分享收获。",
+      "steps": [
+        {
+          "id": "fish",
+          "name": "随水下钩",
+          "description": "第5日起，拿上钓竿亲手在溪谷钓一次鱼。",
+          "min_day": 5,
+          "action": "creek_fish",
+          "min_relation": 4,
+          "reward": {
+            "items": {
+              "firewood": 1
+            },
+            "relation": 2
+          }
+        },
+        {
+          "id": "meal",
+          "name": "一餐溪谷风味",
+          "description": "有鱼获就留下片刻。你想送热食，还是留给渡口煮汤？",
+          "choices": [
+            {
+              "id": "grill",
+              "name": "趁热送一尾烤鱼",
+              "description": "交一尾烤鱼给许渡。",
+              "items": {
+                "grilled_fish": 1
+              },
+              "reward": {
+                "items": {
+                  "lotus_seed": 2,
+                  "bun": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "fresh",
+              "name": "留一尾鲜鱼",
+              "description": "交一尾鲜鱼，等晚些时候大家煮汤。",
+              "items": {
+                "fish": 1
+              },
+              "reward": {
+                "items": {
+                  "lotus_seed": 1,
+                  "firewood": 2
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herbalist_slow_pace",
+      "npc_id": "herbalist",
+      "name": "山药要慢慢认",
+      "description": "闻竹最在意山野草木是否还能生长。他愿请肯耐心观察的人喝一盏药饮。",
+      "steps": [
+        {
+          "id": "meet",
+          "name": "先认识草医",
+          "description": "与闻竹聊一会儿，听他谈采药的分寸。",
+          "action": "talk",
+          "reward": {
+            "relation": 2
+          }
+        },
+        {
+          "id": "look",
+          "name": "辨认溪边草药",
+          "description": "亲手在溪谷采一次山药草、带一份回来请闻竹辨认。",
+          "action": "creek_medicine",
+          "items": {
+            "mountain_medicine": 1
+          },
+          "reward": {
+            "relation": 2,
+            "coins": 8
+          }
+        },
+        {
+          "id": "lesson",
+          "name": "留下采药的分寸",
+          "description": "闻竹愿讲一件实用的经验。选择药饮或替山里人补齐药料。",
+          "choices": [
+            {
+              "id": "brew",
+              "name": "一起议一议药饮",
+              "description": "交一份山草药汤，记下合适的休息方法。",
+              "items": {
+                "mountain_tonic": 1
+              },
+              "reward": {
+                "items": {
+                  "herbal_wrap": 2,
+                  "tea_seed": 1
+                },
+                "relation": 4
+              }
+            },
+            {
+              "id": "care",
+              "name": "补两份普通草药",
+              "description": "交两份普通草药，留存山药草。",
+              "items": {
+                "herb": 2
+              },
+              "reward": {
+                "items": {
+                  "mountain_tonic": 1,
+                  "herbal_wrap": 1
+                },
+                "relation": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

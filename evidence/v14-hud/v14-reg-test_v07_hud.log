@@ -1,0 +1,31 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS initial date weather year
+PASS ledger absolute days map to seasonal dates and years
+PASS sunny night moon icon
+PASS L global social book
+PASS social detail read-only birthday and relation
+PASS Esc detail returns book
+PASS Esc social unfreezes
+PASS E home enters village
+PASS E off-day festival shows future date
+PASS day seven rain updates icon calendar
+PASS spring14 cloud festival active
+PASS active festival needs materials
+PASS festival actual click rewards once and relation
+PASS repeat participation prevented
+PASS birthday gift bonus and label visible
+PASS birthday gift real +8 once
+PASS NPC actual milestone reward claim
+PASS duplicate milestone prevented
+PASS ordinary gift UI shows +4
+PASS ordinary gift actual +4
+PASS summer birthday and high relation
+PASS 林婶 birthday gift +8 after talking
+PASS all three milestone claims visible and once-only
+PASS winter snow date and icon
+PASS cross-year calendar
+PASS next-year festival claim resets
+PASS year two festival rewards again once
+PASS Esc festival unfreezes
+HUD_V07 passes=28 failures=0

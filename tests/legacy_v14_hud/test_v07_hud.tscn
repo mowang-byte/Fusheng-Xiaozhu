@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://tests/legacy_v14_hud/test_v07_hud.gd" id="1"]
+[node name="HudV07" type="Node"]
+script = ExtResource("1")

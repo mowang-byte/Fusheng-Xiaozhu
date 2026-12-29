@@ -1,0 +1,77 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS fresh no-injection Lin sidequest with actual tea trip/gather/one-time branch
+PASS completed branch cannot switch or repeat
+PASS another fresh no-injection tea master multi-step discovery branch
+PASS seven scheduled characters, six social residents
+PASS three deterministic time blocks lin
+PASS three deterministic time blocks lu
+PASS three deterministic time blocks yue
+PASS three deterministic time blocks storyteller
+PASS three deterministic time blocks tea_master
+PASS three deterministic time blocks boatman
+PASS three deterministic time blocks herbalist
+PASS rainy schedule retreats to designated shelter anchors
+PASS village tea hills adjacency and exact arrival
+PASS nonadjacent route denied
+PASS tea hill activities and discoveries
+PASS independent daily tea harvest limit
+PASS separate tea hill bamboo and stone yields
+PASS first discovery real reward once
+PASS next day resets regional node; ever flag retained
+PASS tea return expanded village negative coordinate
+PASS negative valid old-map coordinates save
+PASS forest creek adjacency and exact arrival
+PASS fishing without rod no resource/stamina mutation
+PASS distinct creek gathering/discoveries
+PASS cannot gather remote region
+PASS invalid new-map coordinate rejected atomically
+PASS current new region saved
+PASS exact new map/regions/rewards reload without rewrite
+PASS restart retains daily/one-time limits
+PASS creek return exact forest coords
+PASS actual new regional materials produce three original craft goods
+PASS new regional products sold at real established shop prices
+PASS actual transaction lin_shared_tea/hear
+PASS actual transaction lin_shared_tea/find
+PASS actual transaction lin_shared_tea/share
+PASS line completed once lin_shared_tea
+PASS actual transaction lu_bridge_knots/inspect
+PASS actual transaction lu_bridge_knots/reed
+PASS actual transaction lu_bridge_knots/design
+PASS line completed once lu_bridge_knots
+PASS actual transaction yue_herb_atlas/observe
+PASS actual transaction yue_herb_atlas/choice
+PASS line completed once yue_herb_atlas
+PASS actual transaction tea_first_cup/meet
+PASS actual transaction tea_first_cup/sample
+PASS actual transaction tea_first_cup/taste
+PASS line completed once tea_first_cup
+PASS actual transaction tea_winter_gift/prepare
+PASS actual transaction tea_winter_gift/pack
+PASS line completed once tea_winter_gift
+PASS actual transaction boat_ferry_rope/visit
+PASS actual transaction boat_ferry_rope/material
+PASS actual transaction boat_ferry_rope/keep
+PASS line completed once boat_ferry_rope
+PASS actual transaction boat_listen_water/fish
+PASS actual transaction boat_listen_water/meal
+PASS line completed once boat_listen_water
+PASS actual transaction herbalist_slow_pace/meet
+PASS actual transaction herbalist_slow_pace/look
+PASS actual transaction herbalist_slow_pace/lesson
+PASS line completed once herbalist_slow_pace
+PASS all 8 configured quest lines complete
+PASS all completed sidequest histories valid and saved
+PASS all quest steps/choices/rewards exact reload
+PASS reject fabricated choice history
+PASS reject missing actual action proof
+PASS sidequest cannot be advanced remotely
+PASS full bag preserves both discovery and node reward
+PASS discovery retried after freeing slot
+PASS region gather retried after freeing slot
+PASS unknown branch rejects without changes
+PASS full pack branch leaves input/output/history unchanged
+PASS branch succeeds after freeing space, no duplicate
+PASS impossible early upgrade rejected by schema12
+RESULT 74/74 passed

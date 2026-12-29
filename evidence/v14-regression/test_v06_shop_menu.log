@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS non-adjacent shop travel rejected
+PASS village to shop exact map/spawn
+PASS counter signal opens business HUD and freezes
+PASS cannot travel with modal open
+PASS own business from shop
+PASS toggle shop open
+PASS deposit inventory
+PASS hire and assign worker
+PASS enqueue production
+PASS Esc closes business modal before pause
+PASS Esc opens pause
+PASS pause menu saves shop
+PASS title does not mutate shop
+PASS title continues shop exact business
+PASS shop to village exact return spawn
+PASS forest still reachable
+PASS yard still reachable
+PASS five-map round trip retains business
+V0.6 SHOP MENU 18/18

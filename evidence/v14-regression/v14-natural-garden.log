@@ -1,0 +1,433 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS natural hard start, no injected resources
+PASS no faint/midnight auto-skipping day 1
+DAY 1 spring health=85 hunger=40 thirst=100 stamina=60 copper=10 home=0
+PASS sleep day 1
+PASS no faint/midnight auto-skipping day 2
+DAY 2 spring health=89 hunger=41 thirst=88 stamina=48 copper=18 home=1
+PASS sleep day 2
+PASS no faint/midnight auto-skipping day 3
+PASS actual village path day 3
+PASS contract exact payment and materials 1:cabbage_crate
+PASS duplicate contract atomic denial 1:cabbage_crate
+DELIVERY 1:cabbage_crate copper=28
+PASS actual return home day 3
+DAY 3 spring health=96 hunger=43 thirst=84 stamina=33 copper=25 home=1
+PASS sleep day 3
+PASS no faint/midnight auto-skipping day 4
+PASS actual village path day 4
+PASS contract exact payment and materials 1:pickled_radish_single
+PASS duplicate contract atomic denial 1:pickled_radish_single
+DELIVERY 1:pickled_radish_single copper=28
+PASS actual return home day 4
+DAY 4 spring health=100 hunger=81 thirst=91 stamina=50 copper=28 home=2
+PASS sleep day 4
+PASS no faint/midnight auto-skipping day 5
+PASS actual village path day 5
+PASS contract exact payment and materials 1:radish_basket
+PASS duplicate contract atomic denial 1:radish_basket
+DELIVERY 1:radish_basket copper=24
+PASS actual return home day 5
+PASS actual garden return day 5
+DAY 5 spring health=100 hunger=90 thirst=85 stamina=61 copper=67 home=2
+PASS sleep day 5
+PASS no faint/midnight auto-skipping day 6
+PASS actual village path day 6
+PASS actual return home day 6
+PASS natural theme exact cash payout moon_path
+PASS natural theme exact material award stone
+PASS natural theme exact material award fiber
+PASS natural theme reward not repeatable moon_path
+PASS natural removal restores exact material and breaks spatial theme
+PASS natural rebuild returns same material balance and geometry
+PASS natural rebuild does not mint second reward
+PASS no same-day visit or duplicate invite
+PASS actual garden return day 6
+DAY 6 spring health=100 hunger=99 thirst=90 stamina=55 copper=58 home=2
+PASS sleep day 6
+PASS no faint/midnight auto-skipping day 7
+PASS actual village path day 7
+PASS actual return home day 7
+PASS actual invited visitor reward wood
+PASS actual visitor repeat rejected
+PASS actual garden return day 7
+DAY 7 spring health=100 hunger=83 thirst=98 stamina=61 copper=84 home=2
+PASS sleep day 7
+PASS no faint/midnight auto-skipping day 8
+PASS actual village path day 8
+PASS contract exact payment and materials 2:radish_basket
+PASS duplicate contract atomic denial 2:radish_basket
+DELIVERY 2:radish_basket copper=24
+PASS actual return home day 8
+PASS actual garden return day 8
+DAY 8 spring health=100 hunger=92 thirst=100 stamina=63 copper=133 home=2
+PASS sleep day 8
+PASS no faint/midnight auto-skipping day 9
+PASS actual village path day 9
+PASS contract exact payment and materials 2:tea_leaf_basket
+PASS duplicate contract atomic denial 2:tea_leaf_basket
+DELIVERY 2:tea_leaf_basket copper=32
+PASS contract exact payment and materials 2:tea_drink_bulk
+PASS duplicate contract atomic denial 2:tea_drink_bulk
+DELIVERY 2:tea_drink_bulk copper=96
+PASS actual return home day 9
+PASS actual garden return day 9
+DAY 9 spring health=100 hunger=76 thirst=90 stamina=47 copper=274 home=2
+PASS sleep day 9
+PASS no faint/midnight auto-skipping day 10
+PASS actual village path day 10
+PASS actual return home day 10
+PASS actual garden return day 10
+DAY 10 spring health=100 hunger=96 thirst=94 stamina=63 copper=282 home=3
+PASS sleep day 10
+PASS no faint/midnight auto-skipping day 11
+PASS actual village path day 11
+PASS actual return home day 11
+PASS actual garden return day 11
+DAY 11 spring health=100 hunger=82 thirst=93 stamina=61 copper=318 home=3
+PASS sleep day 11
+PASS no faint/midnight auto-skipping day 12
+PASS actual village path day 12
+PASS actual return home day 12
+PASS actual garden return day 12
+DAY 12 spring health=100 hunger=78 thirst=90 stamina=57 copper=345 home=3
+PASS sleep day 12
+PASS no faint/midnight auto-skipping day 13
+PASS actual village path day 13
+PASS actual return home day 13
+PASS actual garden return day 13
+DAY 13 spring health=100 hunger=99 thirst=97 stamina=67 copper=435 home=3
+PASS sleep day 13
+PASS no faint/midnight auto-skipping day 14
+PASS actual village path day 14
+PASS actual return home day 14
+PASS actual garden return day 14
+DAY 14 spring health=100 hunger=75 thirst=88 stamina=61 copper=463 home=3
+PASS sleep day 14
+PASS no faint/midnight auto-skipping day 15
+PASS actual village path day 15
+PASS contract exact payment and materials 3:cabbage_crate
+PASS duplicate contract atomic denial 3:cabbage_crate
+DELIVERY 3:cabbage_crate copper=28
+PASS contract exact payment and materials 3:tea_leaf_basket
+PASS duplicate contract atomic denial 3:tea_leaf_basket
+DELIVERY 3:tea_leaf_basket copper=32
+PASS contract exact payment and materials 3:tea_drink_single
+PASS duplicate contract atomic denial 3:tea_drink_single
+DELIVERY 3:tea_drink_single copper=47
+PASS actual return home day 15
+PASS natural expansion exact real cost
+PASS expanded actual legal area
+PASS duplicate expansion costs unchanged
+PASS actual garden return day 15
+DAY 15 spring health=100 hunger=81 thirst=97 stamina=57 copper=161 home=3
+PASS sleep day 15
+PASS no faint/midnight auto-skipping day 16
+PASS actual village path day 16
+PASS actual return home day 16
+PASS actual garden return day 16
+DAY 16 spring health=100 hunger=77 thirst=94 stamina=63 copper=197 home=3
+PASS sleep day 16
+PASS no faint/midnight auto-skipping day 17
+PASS actual village path day 17
+PASS actual return home day 17
+PASS natural theme exact cash payout tea_retreat
+PASS natural theme exact material award tea_seed
+PASS natural theme exact material award wild_tea
+PASS natural theme reward not repeatable tea_retreat
+PASS actual garden return day 17
+DAY 17 spring health=100 hunger=98 thirst=100 stamina=73 copper=241 home=3
+PASS sleep day 17
+PASS no faint/midnight auto-skipping day 18
+PASS actual village path day 18
+PASS actual return home day 18
+DAY 18 spring health=100 hunger=84 thirst=93 stamina=57 copper=315 home=3
+PASS sleep day 18
+PASS no faint/midnight auto-skipping day 19
+PASS actual village path day 19
+PASS actual return home day 19
+DAY 19 spring health=100 hunger=80 thirst=94 stamina=55 copper=406 home=3
+PASS sleep day 19
+PASS no faint/midnight auto-skipping day 20
+PASS actual village path day 20
+PASS actual return home day 20
+DAY 20 spring health=100 hunger=76 thirst=91 stamina=63 copper=445 home=3
+PASS sleep day 20
+PASS no faint/midnight auto-skipping day 21
+PASS actual village path day 21
+PASS actual return home day 21
+PASS actual optional household investment reservoir:1
+DAY 21 spring health=100 hunger=97 thirst=94 stamina=83 copper=349 home=3
+PASS sleep day 21
+PASS no faint/midnight auto-skipping day 22
+PASS actual village path day 22
+PASS contract exact payment and materials 4:cabbage_crate
+PASS duplicate contract atomic denial 4:cabbage_crate
+DELIVERY 4:cabbage_crate copper=28
+PASS contract exact payment and materials 4:radish_basket
+PASS duplicate contract atomic denial 4:radish_basket
+DELIVERY 4:radish_basket copper=24
+PASS contract exact payment and materials 4:pickled_radish_single
+PASS duplicate contract atomic denial 4:pickled_radish_single
+DELIVERY 4:pickled_radish_single copper=28
+PASS contract exact payment and materials 4:tea_drink_bulk
+PASS duplicate contract atomic denial 4:tea_drink_bulk
+DELIVERY 4:tea_drink_bulk copper=96
+PASS actual return home day 22
+DAY 22 spring health=100 hunger=83 thirst=93 stamina=55 copper=504 home=3
+PASS sleep day 22
+PASS no faint/midnight auto-skipping day 23
+PASS actual village path day 23
+PASS actual return home day 23
+DAY 23 spring health=100 hunger=79 thirst=94 stamina=63 copper=531 home=3
+PASS sleep day 23
+PASS no faint/midnight auto-skipping day 24
+PASS actual village path day 24
+PASS actual return home day 24
+DAY 24 spring health=100 hunger=75 thirst=100 stamina=57 copper=573 home=3
+PASS sleep day 24
+PASS no faint/midnight auto-skipping day 25
+PASS actual village path day 25
+PASS actual return home day 25
+PASS actual optional household investment tools:1
+DAY 25 spring health=100 hunger=96 thirst=94 stamina=65 copper=489 home=3
+PASS sleep day 25
+PASS no faint/midnight auto-skipping day 26
+PASS actual village path day 26
+PASS actual return home day 26
+DAY 26 spring health=100 hunger=82 thirst=90 stamina=78 copper=517 home=3
+PASS sleep day 26
+PASS no faint/midnight auto-skipping day 27
+PASS actual village path day 27
+PASS actual return home day 27
+DAY 27 spring health=100 hunger=78 thirst=94 stamina=74 copper=610 home=3
+PASS sleep day 27
+PASS no faint/midnight auto-skipping day 28
+PASS actual village path day 28
+PASS actual return home day 28
+DAY 28 spring health=100 hunger=99 thirst=100 stamina=83 copper=696 home=3
+PASS sleep day 28
+PASS no faint/midnight auto-skipping day 29
+PASS actual village path day 29
+PASS contract exact payment and materials 5:cabbage_crate
+PASS duplicate contract atomic denial 5:cabbage_crate
+DELIVERY 5:cabbage_crate copper=28
+PASS actual return home day 29
+DAY 29 summer health=100 hunger=75 thirst=88 stamina=76 copper=761 home=3
+PASS sleep day 29
+PASS no faint/midnight auto-skipping day 30
+PASS actual village path day 30
+PASS contract exact payment and materials 5:tea_leaf_basket
+PASS duplicate contract atomic denial 5:tea_leaf_basket
+DELIVERY 5:tea_leaf_basket copper=32
+PASS actual return home day 30
+DAY 30 summer health=100 hunger=81 thirst=99 stamina=70 copper=877 home=3
+PASS sleep day 30
+PASS no faint/midnight auto-skipping day 31
+PASS actual village path day 31
+PASS actual return home day 31
+DAY 31 summer health=100 hunger=77 thirst=91 stamina=75 copper=899 home=3
+PASS sleep day 31
+PASS no faint/midnight auto-skipping day 32
+PASS actual village path day 32
+PASS contract exact payment and materials 5:lotus_soup_order
+PASS duplicate contract atomic denial 5:lotus_soup_order
+DELIVERY 5:lotus_soup_order copper=38
+PASS actual return home day 32
+DAY 32 summer health=100 hunger=98 thirst=97 stamina=80 copper=980 home=3
+PASS sleep day 32
+PASS no faint/midnight auto-skipping day 33
+PASS actual village path day 33
+PASS actual return home day 33
+PASS actual optional household investment reservoir:2
+DAY 33 summer health=100 hunger=84 thirst=93 stamina=67 copper=728 home=3
+PASS sleep day 33
+PASS no faint/midnight auto-skipping day 34
+PASS actual village path day 34
+PASS actual return home day 34
+DAY 34 summer health=100 hunger=80 thirst=96 stamina=69 copper=733 home=3
+PASS sleep day 34
+PASS no faint/midnight auto-skipping day 35
+PASS actual village path day 35
+PASS actual return home day 35
+DAY 35 summer health=100 hunger=76 thirst=91 stamina=81 copper=834 home=3
+PASS sleep day 35
+PASS no faint/midnight auto-skipping day 36
+PASS actual village path day 36
+PASS contract exact payment and materials 6:tea_drink_bulk
+PASS duplicate contract atomic denial 6:tea_drink_bulk
+DELIVERY 6:tea_drink_bulk copper=96
+PASS actual return home day 36
+DAY 36 summer health=100 hunger=97 thirst=97 stamina=79 copper=986 home=3
+PASS sleep day 36
+PASS no faint/midnight auto-skipping day 37
+PASS actual village path day 37
+PASS contract exact payment and materials 6:rice_sack
+PASS duplicate contract atomic denial 6:rice_sack
+DELIVERY 6:rice_sack copper=44
+PASS actual return home day 37
+DAY 37 summer health=100 hunger=83 thirst=93 stamina=65 copper=1109 home=3
+PASS sleep day 37
+PASS no faint/midnight auto-skipping day 38
+PASS actual village path day 38
+PASS contract exact payment and materials 6:tea_packet_single
+PASS duplicate contract atomic denial 6:tea_packet_single
+DELIVERY 6:tea_packet_single copper=36
+PASS actual return home day 38
+PASS actual optional household investment tools:2
+DAY 38 summer health=100 hunger=79 thirst=94 stamina=67 copper=845 home=3
+PASS sleep day 38
+PASS no faint/midnight auto-skipping day 39
+PASS actual village path day 39
+PASS actual return home day 39
+DAY 39 summer health=100 hunger=75 thirst=100 stamina=77 copper=931 home=3
+PASS sleep day 39
+PASS no faint/midnight auto-skipping day 40
+PASS actual village path day 40
+PASS actual return home day 40
+DAY 40 summer health=100 hunger=96 thirst=97 stamina=86 copper=989 home=3
+PASS sleep day 40
+PASS no faint/midnight auto-skipping day 41
+PASS actual village path day 41
+PASS actual return home day 41
+DAY 41 summer health=100 hunger=82 thirst=93 stamina=77 copper=1054 home=3
+PASS sleep day 41
+PASS no faint/midnight auto-skipping day 42
+PASS actual village path day 42
+PASS actual return home day 42
+DAY 42 summer health=100 hunger=78 thirst=91 stamina=87 copper=1156 home=3
+PASS sleep day 42
+PASS no faint/midnight auto-skipping day 43
+PASS actual village path day 43
+PASS contract exact payment and materials 7:lotus_basket
+PASS duplicate contract atomic denial 7:lotus_basket
+DELIVERY 7:lotus_basket copper=35
+PASS contract exact payment and materials 7:tea_drink_single
+PASS duplicate contract atomic denial 7:tea_drink_single
+DELIVERY 7:tea_drink_single copper=47
+PASS contract exact payment and materials 7:rice_cake_bulk
+PASS duplicate contract atomic denial 7:rice_cake_bulk
+DELIVERY 7:rice_cake_bulk copper=93
+PASS actual return home day 43
+DAY 43 summer health=100 hunger=99 thirst=100 stamina=86 copper=1412 home=3
+PASS sleep day 43
+PASS no faint/midnight auto-skipping day 44
+PASS actual village path day 44
+PASS actual return home day 44
+DAY 44 summer health=100 hunger=75 thirst=85 stamina=77 copper=1410 home=3
+PASS sleep day 44
+PASS no faint/midnight auto-skipping day 45
+PASS actual village path day 45
+PASS contract exact payment and materials 7:rice_sack
+PASS duplicate contract atomic denial 7:rice_sack
+DELIVERY 7:rice_sack copper=44
+PASS actual return home day 45
+DAY 45 summer health=100 hunger=81 thirst=99 stamina=77 copper=1496 home=3
+PASS sleep day 45
+PASS no faint/midnight auto-skipping day 46
+PASS actual village path day 46
+PASS actual return home day 46
+DAY 46 summer health=100 hunger=77 thirst=91 stamina=79 copper=1525 home=3
+PASS sleep day 46
+PASS no faint/midnight auto-skipping day 47
+PASS actual village path day 47
+PASS actual return home day 47
+DAY 47 summer health=100 hunger=98 thirst=100 stamina=86 copper=1605 home=3
+PASS sleep day 47
+PASS no faint/midnight auto-skipping day 48
+PASS actual village path day 48
+PASS actual return home day 48
+DAY 48 summer health=100 hunger=84 thirst=93 stamina=77 copper=1676 home=3
+PASS sleep day 48
+PASS no faint/midnight auto-skipping day 49
+PASS actual village path day 49
+PASS actual return home day 49
+DAY 49 summer health=100 hunger=80 thirst=96 stamina=87 copper=1803 home=3
+PASS sleep day 49
+PASS no faint/midnight auto-skipping day 50
+PASS actual village path day 50
+PASS contract exact payment and materials 8:lotus_soup_bulk
+PASS duplicate contract atomic denial 8:lotus_soup_bulk
+DELIVERY 8:lotus_soup_bulk copper=77
+PASS actual return home day 50
+DAY 50 summer health=100 hunger=76 thirst=100 stamina=76 copper=1936 home=3
+PASS sleep day 50
+PASS no faint/midnight auto-skipping day 51
+PASS actual village path day 51
+PASS contract exact payment and materials 8:cabbage_crate
+PASS duplicate contract atomic denial 8:cabbage_crate
+DELIVERY 8:cabbage_crate copper=28
+PASS contract exact payment and materials 8:lotus_basket
+PASS duplicate contract atomic denial 8:lotus_basket
+DELIVERY 8:lotus_basket copper=35
+PASS actual return home day 51
+DAY 51 summer health=100 hunger=97 thirst=94 stamina=89 copper=2032 home=3
+PASS sleep day 51
+PASS no faint/midnight auto-skipping day 52
+PASS actual village path day 52
+PASS actual return home day 52
+DAY 52 summer health=100 hunger=83 thirst=90 stamina=77 copper=2090 home=3
+PASS sleep day 52
+PASS no faint/midnight auto-skipping day 53
+PASS actual village path day 53
+PASS actual return home day 53
+DAY 53 summer health=100 hunger=79 thirst=94 stamina=77 copper=2190 home=3
+PASS sleep day 53
+PASS no faint/midnight auto-skipping day 54
+PASS actual village path day 54
+PASS actual return home day 54
+DAY 54 summer health=100 hunger=75 thirst=100 stamina=76 copper=2296 home=3
+PASS sleep day 54
+PASS no faint/midnight auto-skipping day 55
+PASS actual village path day 55
+PASS actual return home day 55
+DAY 55 summer health=100 hunger=96 thirst=97 stamina=88 copper=2405 home=3
+PASS sleep day 55
+PASS no faint/midnight auto-skipping day 56
+PASS actual village path day 56
+PASS actual return home day 56
+DAY 56 summer health=100 hunger=82 thirst=93 stamina=84 copper=2454 home=3
+PASS sleep day 56
+PASS no faint/midnight auto-skipping day 57
+PASS actual village path day 57
+PASS contract exact payment and materials 9:lotus_basket
+PASS duplicate contract atomic denial 9:lotus_basket
+DELIVERY 9:lotus_basket copper=35
+PASS contract exact payment and materials 9:tea_packet_single
+PASS duplicate contract atomic denial 9:tea_packet_single
+DELIVERY 9:tea_packet_single copper=36
+PASS contract exact payment and materials 9:lotus_soup_bulk
+PASS duplicate contract atomic denial 9:lotus_soup_bulk
+DELIVERY 9:lotus_soup_bulk copper=77
+PASS actual return home day 57
+DAY 57 autumn health=100 hunger=78 thirst=91 stamina=86 copper=2651 home=3
+PASS sleep day 57
+PASS no faint/midnight auto-skipping day 58
+PASS actual village path day 58
+PASS actual return home day 58
+DAY 58 autumn health=100 hunger=99 thirst=97 stamina=91 copper=2706 home=3
+PASS sleep day 58
+PASS no faint/midnight auto-skipping day 59
+PASS actual village path day 59
+PASS actual return home day 59
+DAY 59 autumn health=100 hunger=75 thirst=85 stamina=82 copper=2748 home=3
+PASS sleep day 59
+PASS no faint/midnight auto-skipping day 60
+PASS actual village path day 60
+PASS actual return home day 60
+DAY 60 autumn health=100 hunger=81 thirst=97 stamina=81 copper=2819 home=3
+PASS sleep day 60
+PASS 60 real nights include first summer and autumn harvest
+PASS multiple naturally harvested species
+PASS multiple real new recipes
+PASS earned copper covers seed spend
+PASS sustainable money, full home repair and safe health
+PASS naturally grown/processed contract delivery
+PASS natural land expansion after real costs
+PASS two independently completed spatial garden themes
+PASS actual invited visitor received and claimed
+PASS natural long-term tool/reservoir investments have actual tier benefits
+PASS natural autumn save roundtrip
+NATURAL_METRICS harvests={"cabbage":73,"lotus_root":36,"radish":80,"rice":36,"tea_leaf":68} planted={"cabbage":75,"lotus_root":20,"radish":81,"rice":13,"sweet_potato":1,"tea_leaf":35} recipes={"firewood":35,"fishing_rod":1,"lotus_soup":26,"pickled_radish":28,"rice_cake":21,"rice_flour":21,"rope":1,"tea_drink":24,"tea_packet":31,"veggie_soup":2} sales={"berry":14,"cabbage":60,"lotus_root":4,"lotus_soup":19,"pickled_radish":24,"radish":17,"rice":9,"rice_cake":16,"stone":65,"tea_drink":14,"tea_packet":3,"wood":16} sale_gold=3955 seeds_cost=860 deliveries=29 repairs=[2, 4, 10] ending_gold=2819 lowest_health=85 modeled_active_minutes=43200 expansion_day=15 garden_spend=420 theme_claim_days={ "moon_path": 6, "tea_retreat": 17 } visitor_days=[7] homestead_purchases={ "reservoir:1": { "day": 21, "cost": 180 }, "tools:1": { "day": 25, "cost": 180 }, "reservoir:2": { "day": 33, "cost": 320 }, "tools:2": { "day": 38, "cost": 360 } }
+NATURAL RESULT 340/340

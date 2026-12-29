@@ -1,0 +1,68 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new business defaults and all catalog IDs
+PASS catalog counts
+PASS outside-shop operations rejected without state change
+PASS village shop entrance spawn
+PASS visit shop preserves all gameplay
+PASS license required for business
+PASS insufficient license money no debit
+PASS frozen UI open business once costs 80
+PASS license cannot buy twice
+PASS shop open switch works
+PASS integer price bounds
+PASS invalid price unchanged
+PASS valid upper price
+PASS deposit stock consumes source inventory
+PASS invalid/insufficient deposit or withdrawal atomic
+PASS real stock withdrawal
+PASS HUD snapshot deep copy
+PASS frozen modal prevents all hourly work
+PASS 09 odd hour skips premium cabbage, sells lower eligible stock
+PASS 10 even hour sells premium first item
+PASS 11 odd hour no premium sale
+PASS 18 last eligible hour sells
+PASS 19 no sale
+PASS closed shop no sale
+PASS withdraw sales revenue exactly once
+PASS empty revenue no duplicate
+PASS three recipes queued, consume exact materials
+PASS queue consumes all required materials
+PASS full queue no debit
+PASS shop exit spawn
+PASS without staff, absent player means no production or sales
+PASS player presence advances first order even store closed
+PASS first order completes then next starts next hour
+PASS missing ingredients atomic despite queue space
+PASS warehouse product collected
+PASS collected output cannot repeat
+PASS produced item enters shop stock
+PASS hire insufficient wallet untouched
+PASS two hires priced 25/30 and paid current day
+PASS no repeated hire/pay or invalid role
+PASS assign independent staffed roles
+PASS 09 off-map sale/production performed by paid staff
+PASS off-map paid staff handle one sale and production per hour
+PASS two sales staff still sell only one item/hour; no production worker
+PASS daily wage debits 5, insufficient 6 stops second
+PASS sleep does not backfill business hours
+PASS unpaid production employee does not work
+PASS cannot pay wage without money, no ledger debit
+PASS manual wage payment restores work once
+PASS manual wage duplicate rejected
+PASS idle employee not charged, active paid
+PASS reassignment does not automatically debit wage
+PASS newly reassigned formerly idle can explicitly pay
+PASS player production completes
+PASS full bag preserves both stock and warehouse
+PASS freed slot allows product collection
+PASS ledger capped at last 30
+PASS save valid schema13 with business
+PASS reload exact persisted business/ledger/employees/queue/warehouse
+PASS schema rejects price outside allowed
+PASS schema rejects invalid order progress
+PASS schema rejects future wage
+PASS schema rejects unowned open shop
+PASS schema rejects negative income
+PASS forest faint at midnight charges next-day wage once, no extra sales
+RESULT 65/65 passed

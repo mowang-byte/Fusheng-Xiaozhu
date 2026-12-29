@@ -1,0 +1,19 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS eight shortcut slots
+PASS initial HUD currency
+PASS HUD clock
+PASS number shortcut changes slot
+PASS backpack 24 slots and modal freeze
+PASS clock cannot advance in backpack
+PASS world action blocked in backpack
+PASS backpack closes and unfreezes
+PASS world trade signal freezes HUD
+PASS trade shows price
+PASS sale plus first reward UI
+PASS buy seed UI
+PASS world sleep signal
+PASS sleep cancel preserves day
+PASS pause freezes world
+PASS pause closes
+HUD_SMOKE failures=0

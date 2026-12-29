@@ -1,0 +1,67 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS new story exact default state
+PASS chapter one visible in journal with real gate
+PASS all story/encounter/log status reads do not mutate
+PASS wrong location denied; shrine not adjacent to home
+PASS village route preserved
+PASS correct location without real prerequisites denied
+PASS actual harvested cabbage sale + stone gather + NPC talk unlock chapter1
+PASS prerequisites actual old actions
+PASS chapter reward capacity failure no coin/state loss
+PASS future/unknown choice rejected
+PASS chapter1 actual chosen reward in frozen dialog
+PASS completed branch cannot repeat or switch
+PASS next chapter available only after prior progression
+PASS complete real wood/stone NPC commission
+PASS commission alone without shop/10 relation insufficient
+PASS buy original business to satisfy chapter2
+PASS chapter2 reward not collectable at shop
+PASS chapter2 neighbor branch actual reward
+PASS neighbors boosts all NPC relations
+PASS chapter3 cannot claim in village
+PASS actual estate-shrine adjacency sets visit flag
+PASS shrine only adjacent to estate
+PASS arrival alone does not bypass estate ownership
+PASS 05:59 too early
+PASS 12:00 closes spring encounter
+PASS 11:59 last spring minute permitted
+PASS full pack blocks healing and herb together
+PASS 06:00 springs heal capped and grant herb once in modal
+PASS spring complete text remains and no duplicate
+PASS 11:59 letter not open
+PASS 17:59 last letter minute permitted
+PASS 12:00 letter grants 25 copper
+PASS letter all residents +2
+PASS letter one-time
+PASS 17:59 traveler unavailable
+PASS 23:59 last traveler minute permitted
+PASS 00:00 traveler closed
+PASS traveler missing bun no coins or gift
+PASS full backpack with partially consumed bun stack blocks all rewards
+PASS 18:00 traveler uses freed bun slot for herb, exact reward
+PASS all three encounter claims unique
+PASS shrine returns estate then forest/village
+PASS actual shop purchase and new-day stone gathering supplies estate
+PASS buy estate through real previous gameplay
+PASS chapter3 now genuinely unlocked
+PASS ending repair ferry material reward
+PASS completed journal shows three choices and ending
+PASS ending stored distinct record
+PASS alternate ending cannot overwrite completed ending
+PASS save story schema13
+PASS exact completed story/choices/encounter persistent
+PASS schema rejects out-of-order chapter seen
+PASS schema rejects choice not in chapter
+PASS schema rejects completed/encounter without shrine visit
+PASS schema rejects impossible historical chapter gate
+PASS letter cannot bypass chapter1
+PASS traveler cannot bypass chapter2
+PASS alternate chapter1 wood branch
+PASS alternate real commission
+PASS real daily gift/talk unlocks chapter2 via alternate relation gate
+PASS alternate chapter2 plank reward
+PASS alternate path naturally acquires estate
+PASS alternate final branch grants herbs, independent ending
+PASS alternate ending distinct story text
+RESULT 64/64 passed
